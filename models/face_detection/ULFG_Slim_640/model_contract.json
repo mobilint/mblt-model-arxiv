@@ -1,0 +1,123 @@
+{
+  "calibration": {
+    "public_dataset_folder": "widerface"
+  },
+  "compile": {
+    "adapter": "qbcompiler-preprocessed.v1",
+    "config_version": "1.0.0",
+    "target_device": "aries-rb"
+  },
+  "evaluation": {
+    "comparison_key": {
+      "kind": "set_path",
+      "value": "widerface/val/all-3226"
+    },
+    "dataset": "widerface",
+    "dataset_code": "../../../datasets/widerface",
+    "legacy": false,
+    "onnx": {
+      "comparison_key": {
+        "kind": "set_path",
+        "value": "widerface/val/all-3226"
+      },
+      "evaluation_set": "widerface/val/all-3226",
+      "primary": {
+        "hard_ap": 0.50219
+      },
+      "quality_protocol": {
+        "benchmark": "widerface",
+        "name": "widerface-hard-ap",
+        "task": "face_detection",
+        "version": 1
+      },
+      "sample_count": 3226,
+      "secondary": {
+        "easy_ap": 0.84592,
+        "medium_ap": 0.80237
+      }
+    },
+    "primary": {
+      "hard_ap": 0.49927
+    },
+    "quality_protocol": {
+      "benchmark": "widerface",
+      "name": "widerface-hard-ap",
+      "task": "face_detection",
+      "version": 1
+    },
+    "recorded_with": null,
+    "sample_count": 3226,
+    "secondary": {
+      "easy_ap": 0.84433,
+      "medium_ap": 0.80119
+    },
+    "task": "face_detection"
+  },
+  "export": {
+    "checkpoint_sha256": "02ca778098127c46d2b2680f1c398c7b993c12a424e94c34e6d608beb73481e4",
+    "opset": 13,
+    "weights": "https://github.com/linzaer/ultra-light-fast-generic-face-detector-1mb/raw/dffdddda9794a50607cba8f318507a28c1c27cab/models/pretrained/version-slim-640.pth"
+  },
+  "inference": {
+    "params": {
+      "candidate_size": 200,
+      "center_variance": 0.1,
+      "conf_thres": 0.001,
+      "iou_thres": 0.3,
+      "size": [
+        480,
+        640
+      ],
+      "size_variance": 0.2
+    }
+  },
+  "input": {
+    "dtype": "float32",
+    "dynamic_axes": {},
+    "layout": "NCHW",
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      480,
+      640
+    ]
+  },
+  "model": "ULFG_Slim_640",
+  "outputs": [
+    {
+      "name": "logits",
+      "semantics": "ssd-two-class-logits",
+      "shape": null
+    },
+    {
+      "name": "locations",
+      "semantics": "ssd-center-size-regressions",
+      "shape": null
+    }
+  ],
+  "preprocessing": {
+    "params": {
+      "interpolation": "opencv-linear",
+      "mean": [
+        127.0,
+        127.0,
+        127.0
+      ],
+      "normalization": "external",
+      "size": [
+        480,
+        640
+      ],
+      "std": [
+        128.0,
+        128.0,
+        128.0
+      ]
+    }
+  },
+  "profile": {
+    "target_device": "aries-rb"
+  },
+  "task": "face_detection"
+}

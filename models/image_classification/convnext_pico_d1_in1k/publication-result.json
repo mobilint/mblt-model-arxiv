@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T16:41:40.239986Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.80288,
+    "floating_score": 0.80418,
+    "run_id": "20261205T111608Z-e0e9f5ff"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/convnext_pico_d1_in1k",
+    "path": "aries-rb/convnext_pico_d1_in1k.mxq",
+    "sha256": "b549161848a8c08832937d7d7cc7e951902442845a87de2f8eda4cd68e000da7"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "6972ebd3bb699e4e4895137bb1b0eaf25754d66ebf1d9c5b9a5fabead5ba6cf9"
+  }
+}

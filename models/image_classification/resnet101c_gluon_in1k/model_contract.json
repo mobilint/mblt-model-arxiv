@@ -1,0 +1,109 @@
+{
+  "calibration": {
+    "public_dataset_folder": "imagenet"
+  },
+  "compile": {
+    "adapter": "qbcompiler-preprocessed.v1",
+    "config_version": "1.0.0",
+    "target_device": "aries-rb"
+  },
+  "evaluation": {
+    "comparison_key": {
+      "kind": "set_path",
+      "value": "imagenet/val/all-50000"
+    },
+    "dataset": "imagenet",
+    "dataset_code": "../../../datasets/imagenet",
+    "legacy": false,
+    "onnx": {
+      "comparison_key": {
+        "kind": "set_path",
+        "value": "imagenet/val/all-50000"
+      },
+      "evaluation_set": "imagenet/val/all-50000",
+      "primary": {
+        "top1_accuracy": 0.79548
+      },
+      "quality_protocol": {
+        "benchmark": "imagenet",
+        "name": "imagenet-top1",
+        "task": "image_classification",
+        "version": 1
+      },
+      "sample_count": 50000,
+      "secondary": {
+        "top5_accuracy": 0.94592
+      }
+    },
+    "primary": {
+      "top1_accuracy": 0.79464
+    },
+    "quality_protocol": {
+      "benchmark": "imagenet",
+      "name": "imagenet-top1",
+      "task": "image_classification",
+      "version": 1
+    },
+    "recorded_with": null,
+    "sample_count": 50000,
+    "secondary": {
+      "top5_accuracy": 0.94504
+    },
+    "task": "image_classification"
+  },
+  "export": {
+    "architecture": "resnet101c.gluon_in1k",
+    "checkpoint_sha256": "cb45d7d578809d3a4a3755f1bba7ecc30fbaf8cf2ec129a2d62f5f0344b0ce30",
+    "opset": 17,
+    "weights": "https://huggingface.co/timm/resnet101c.gluon_in1k/resolve/3e0c5fa83e10bcbcc146118b59eed5fa70436450/model.safetensors"
+  },
+  "inference": {
+    "params": {
+      "topk": 5
+    }
+  },
+  "input": {
+    "dtype": "float32",
+    "dynamic_axes": {},
+    "layout": "NCHW",
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ]
+  },
+  "model": "resnet101c_gluon_in1k",
+  "outputs": [
+    {
+      "name": "logits",
+      "semantics": "class-logits",
+      "shape": [
+        1,
+        1000
+      ]
+    }
+  ],
+  "preprocessing": {
+    "params": {
+      "crop": [
+        224,
+        224
+      ],
+      "interpolation": "bicubic",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "resize_shorter_side": 256,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  },
+  "task": "image_classification"
+}

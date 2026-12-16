@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T15:28:57.207239Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "map",
+    "evaluation_set": "market1501/test/query-gallery-19281",
+    "score": 0.89559,
+    "floating_score": 0.89652,
+    "run_id": "20261205T091501Z-a0778b41"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/CLIP_ReID_ViT_B_16_Market1501",
+    "path": "aries-rb/clip_reid_vit_b_16_market1501.mxq",
+    "sha256": "a9b30ab43c19ed2889f6d42ac657109cead57fbe046fc6c8233c26ea0d852d2f"
+  },
+  "code": {
+    "group_key": "f5fb695f0c883de04ed4e19d8c2b56a64f54772ec7ec826669f79172629a0350",
+    "content_sha256": "e246eba33d9e6f44a368b1b7b97870a805c1876ea657819d8e52db1ab57a3f90"
+  },
+  "reproduced_score": 0.89539
+}

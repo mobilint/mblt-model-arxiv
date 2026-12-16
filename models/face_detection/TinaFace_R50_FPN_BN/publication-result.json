@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T15:30:31.087914Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "hard_ap",
+    "evaluation_set": "widerface/val/all-3226",
+    "score": 0.77903,
+    "floating_score": 0.77944,
+    "run_id": "20261205T091501Z-e6f2ecad"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/TinaFace_R50_FPN_BN",
+    "path": "aries-rb/tinaface_r50_fpn_bn.mxq",
+    "sha256": "d5455189b62dbe6428f0d66573b84a7d7796bfa45c7b2aa5f51a2543e0bf9909"
+  },
+  "code": {
+    "group_key": "00dda2745867b53321fef0a3df8105a767a17bc74b0c818f3773bd2706d8321c",
+    "content_sha256": "4a403eb3c14a32a173958028342e6ea26c13a13ee8a367de1242b597a6c4c567"
+  },
+  "reproduced_score": 0.77903
+}

@@ -1,0 +1,102 @@
+{
+  "calibration": {
+    "public_dataset_folder": "pascal-voc2012"
+  },
+  "compile": {
+    "config_version": "1.0.0",
+    "target_device": "aries-rb"
+  },
+  "evaluation": {
+    "comparison_key": {
+      "kind": "set_path",
+      "value": "pascal_voc2012/val/all-1449"
+    },
+    "dataset": "pascal-voc2012",
+    "dataset_code": "../../../datasets/pascal-voc2012",
+    "legacy": false,
+    "onnx": {
+      "comparison_key": {
+        "kind": "set_path",
+        "value": "pascal_voc2012/val/all-1449"
+      },
+      "evaluation_set": "pascal_voc2012/val/all-1449",
+      "primary": {
+        "miou": 0.70071
+      },
+      "quality_protocol": {
+        "benchmark": "pascal-voc2012",
+        "name": "voc2012-crop513-miou",
+        "task": "semantic_segmentation",
+        "version": 1
+      },
+      "sample_count": 1449,
+      "secondary": {
+        "pixel_accuracy": 0.91914
+      }
+    },
+    "primary": {
+      "miou": 0.70084
+    },
+    "quality_protocol": {
+      "benchmark": "pascal-voc2012",
+      "name": "voc2012-crop513-miou",
+      "task": "semantic_segmentation",
+      "version": 1
+    },
+    "recorded_with": null,
+    "sample_count": 1449,
+    "secondary": {
+      "pixel_accuracy": 0.91908
+    },
+    "task": "semantic_segmentation"
+  },
+  "export": {
+    "checkpoint_sha256": "dc90d395bd2d99c8e02e20c82311bc04282d9ca7bbc1b88f4410b7cf29f56a0b",
+    "opset": 17,
+    "weights": "https://www.dropbox.com/s/uhksxwfcim3nkpo/best_deeplabv3_mobilenet_voc_os16.pth?dl=1"
+  },
+  "inference": {
+    "params": {}
+  },
+  "input": {
+    "dtype": "float32",
+    "dynamic_axes": {},
+    "layout": "NCHW",
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      513,
+      513
+    ]
+  },
+  "model": "deeplabv3_mobilenet_voc",
+  "outputs": [
+    {
+      "name": "logits",
+      "semantics": "semantic-label-map",
+      "shape": [
+        1,
+        21,
+        513,
+        513
+      ]
+    }
+  ],
+  "preprocessing": {
+    "params": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "size": 513,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  },
+  "task": "semantic_segmentation"
+}

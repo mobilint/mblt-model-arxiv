@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T17:27:02.373524Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.7386,
+    "floating_score": 0.73848,
+    "run_id": "20261205T111608Z-8d54d396"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/regnetx_006_pycls_in1k",
+    "path": "aries-rb/regnetx_006_pycls_in1k.mxq",
+    "sha256": "a06fe896fbdd77153176a8834630476794847fabe9fb9b9065ebad5b8784e858"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "009dccfe1d9f908497732c7906236363c4cd377cb59a9e8d6a3de8aab2d7fa0b"
+  }
+}

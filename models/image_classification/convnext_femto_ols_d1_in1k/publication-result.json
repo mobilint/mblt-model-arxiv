@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T16:41:40.105687Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.78794,
+    "floating_score": 0.78912,
+    "run_id": "20261205T111608Z-a2f59857"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/convnext_femto_ols_d1_in1k",
+    "path": "aries-rb/convnext_femto_ols_d1_in1k.mxq",
+    "sha256": "31d0a9290560f087cb219e34ac82fadda1902ec3998a86ae878d6a4fbbaebb2d"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "87c57954c0a61e58b999a6db4a9f731aacff24c4a06f522777b5f60fd4f0fbba"
+  }
+}

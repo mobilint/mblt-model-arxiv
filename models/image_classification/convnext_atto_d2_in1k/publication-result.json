@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T16:41:40.006234Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.76856,
+    "floating_score": 0.77008,
+    "run_id": "20261205T111608Z-f97d4a34"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/convnext_atto_d2_in1k",
+    "path": "aries-rb/convnext_atto_d2_in1k.mxq",
+    "sha256": "f8e8ffa1da96231238ffd1d979b1d830a2513c91ffe0eeb883aaa4f4f5857f2d"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "63b0aa7803320abd5b65710a535be4f61719a1745a197bb9acc693a38429ae39"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T12:40:09.784014Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "map50_95",
+    "evaluation_set": "coco/val2017/all",
+    "score": 0.4032,
+    "floating_score": 0.40744,
+    "run_id": "20261205T091459Z-9e68aef8"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/YOLO12n",
+    "path": "aries-rb/yolo12n.mxq",
+    "sha256": "f94201d0240d42704dbb9488985bcad5c4cbfba028597feed6362e681f95bde8"
+  },
+  "code": {
+    "group_key": "9475887da22348298f0bf342f563af5c7e2efb21067bba9046500bec97d23be0",
+    "content_sha256": "2669ecc34f424e638a70b76249c038f5906df663ac652cda9515c44af5e16c74"
+  }
+}

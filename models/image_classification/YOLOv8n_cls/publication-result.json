@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T20:07:31.516836Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.68752,
+    "floating_score": 0.68938,
+    "run_id": "20261205T091459Z-a3bce727"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/YOLOv8n_cls",
+    "path": "aries-rb/yolov8n_cls.mxq",
+    "sha256": "2792bd6a562aee202a0678e226c6d775257001f50cdaa20d092f37c8b4dd922f"
+  },
+  "code": {
+    "group_key": "a1e6e28a8b6646ca2b0677a982247510f2bad5897d78231850694ef035f3e6ec",
+    "content_sha256": "2b9128e6534f97af5016cdaef9c117437234a51db67e4768d09b46d6814c36cc"
+  }
+}

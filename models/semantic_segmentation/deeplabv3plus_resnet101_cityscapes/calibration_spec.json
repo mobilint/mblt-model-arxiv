@@ -1,0 +1,534 @@
+{
+  "dataset": "cityscapes",
+  "expected_sample_count": 128,
+  "layout": {
+    "adapter": "flat-directory.v1",
+    "image_suffixes": [
+      ".png"
+    ]
+  },
+  "profile": "train/seed0-128",
+  "selection": {
+    "adapter": "fixed-files.v1",
+    "files": [
+      {
+        "name": "hanover/hanover_000000_052013_leftImg8bit.png",
+        "sha256": "9ce55126541ee18fb0cacd23498f8891338be0239e1078fbb818078eebebb0d5"
+      },
+      {
+        "name": "krefeld/krefeld_000000_001566_leftImg8bit.png",
+        "sha256": "3277fdd653f7752353ae6c120785563186bdb340198fffd00ade7d0619c64fcb"
+      },
+      {
+        "name": "aachen/aachen_000165_000019_leftImg8bit.png",
+        "sha256": "7a31b6a25050c51b980d267c69189db8753fe7497df282172a5d1892fdbc700a"
+      },
+      {
+        "name": "erfurt/erfurt_000014_000019_leftImg8bit.png",
+        "sha256": "c74829bd4d1452b9f5dab54e82c671942a36541d449cb9e080c514ad3f4696ca"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_009333_leftImg8bit.png",
+        "sha256": "b880bd7228a3d4bf50cbb3e82c37924c334af5d29f4e463db58b1225336ab5e4"
+      },
+      {
+        "name": "strasbourg/strasbourg_000000_022489_leftImg8bit.png",
+        "sha256": "68fadc866892c8d05211a1e0a4df999f341bb7dbfa40f0dcdc22857964f83de7"
+      },
+      {
+        "name": "jena/jena_000059_000019_leftImg8bit.png",
+        "sha256": "9e410fd166dd92ab0bebcb6ef8fc4ade7a6f70849a1c74dc0a89a1278e4f0077"
+      },
+      {
+        "name": "hamburg/hamburg_000000_047057_leftImg8bit.png",
+        "sha256": "3348e66c0c84a716688828bd9505b2188182a594ad5910f041541eb020e586e2"
+      },
+      {
+        "name": "strasbourg/strasbourg_000000_013944_leftImg8bit.png",
+        "sha256": "d22349357a2b214e045bc4bae53c7f2c8bda972ec4618687dd1b09b88e910ee8"
+      },
+      {
+        "name": "hanover/hanover_000000_023881_leftImg8bit.png",
+        "sha256": "557d22d65f5c7078f4143ee9d44ef421e297efa007bef709319fe543be0720eb"
+      },
+      {
+        "name": "stuttgart/stuttgart_000113_000019_leftImg8bit.png",
+        "sha256": "fb17be22e35fbe357231dfe8e6205c78f67eb2676a9ade08844b447f547be71b"
+      },
+      {
+        "name": "dusseldorf/dusseldorf_000069_000019_leftImg8bit.png",
+        "sha256": "fac0503be76d1d3b8afee7c1064feb2667a85479e33a95e7066d96a9fc3bf683"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_002644_leftImg8bit.png",
+        "sha256": "df615d19dd483cb48bd96ed761c16c4f82e85100d4555bf7441a31f025723c6a"
+      },
+      {
+        "name": "bremen/bremen_000300_000019_leftImg8bit.png",
+        "sha256": "c30e96f3c07ce6b79e5beb7b76323088d1b1a1b3c833591c2ea42c8fba29a3ce"
+      },
+      {
+        "name": "erfurt/erfurt_000108_000019_leftImg8bit.png",
+        "sha256": "d3be2c99fe8a9071364b578fe5e2cf4953b450f92df559140e44742b45e71be7"
+      },
+      {
+        "name": "bremen/bremen_000302_000019_leftImg8bit.png",
+        "sha256": "95a00916c7985b2223133811cd4f93d83dfc925554a18fb04620f4a73ed6e4bd"
+      },
+      {
+        "name": "bremen/bremen_000118_000019_leftImg8bit.png",
+        "sha256": "788fad470e95f18159cd43016d2a000f28d7abdc405fa7cc8773499021341704"
+      },
+      {
+        "name": "tubingen/tubingen_000060_000019_leftImg8bit.png",
+        "sha256": "72649b29261d31aed80925178ac891932e4170cf130083b3ff3ec0d55567134e"
+      },
+      {
+        "name": "dusseldorf/dusseldorf_000201_000019_leftImg8bit.png",
+        "sha256": "8774b30c145c8e8177f02e66755ec6a79e34ff89f5ee223202d0c40c36d7ff35"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_037090_leftImg8bit.png",
+        "sha256": "2797b85cd97e01f9188abd15ff6e25b6775fd1b30424d8d3bd3a641081db6814"
+      },
+      {
+        "name": "zurich/zurich_000035_000019_leftImg8bit.png",
+        "sha256": "b8d009ebda2ffbf11012a0490b2356e0d6572a8d2a20f820db7da797b6801037"
+      },
+      {
+        "name": "stuttgart/stuttgart_000189_000019_leftImg8bit.png",
+        "sha256": "f38619f296ec39f40dd481f84d9cbac4b716482ead55cffc472de4fb4ebeb537"
+      },
+      {
+        "name": "cologne/cologne_000015_000019_leftImg8bit.png",
+        "sha256": "25018cb03e07ba74c0223f4821293b88963244d0696929fcd42521244f1803e6"
+      },
+      {
+        "name": "hamburg/hamburg_000000_057487_leftImg8bit.png",
+        "sha256": "d89e82b903bbc8f1b37f8d0d2907a251ad02282739445d638798f4c368046440"
+      },
+      {
+        "name": "bremen/bremen_000134_000019_leftImg8bit.png",
+        "sha256": "b9725e4295168d131e62d17daff36766a3d1836d1cc05a07c9819e00f99a121b"
+      },
+      {
+        "name": "bremen/bremen_000032_000019_leftImg8bit.png",
+        "sha256": "a0cf5525bf921201c86ab55cbc5a8701bc23b115b53fdcfbd605a5f4b1164b1f"
+      },
+      {
+        "name": "weimar/weimar_000090_000019_leftImg8bit.png",
+        "sha256": "602edae55d8e63e1b81b6940380a19d08988286a077933ae90d37495711e45dc"
+      },
+      {
+        "name": "hamburg/hamburg_000000_086636_leftImg8bit.png",
+        "sha256": "e2b984c66b122d3add7f8fd10634cc5597b04b4a5e8b64d8c099cc9db0c01e4a"
+      },
+      {
+        "name": "strasbourg/strasbourg_000000_007727_leftImg8bit.png",
+        "sha256": "0f15585ac8dcc9bfd27fd007c10c7a02b83b5e35bd2048f774964299cacb010b"
+      },
+      {
+        "name": "stuttgart/stuttgart_000016_000019_leftImg8bit.png",
+        "sha256": "acce268db11a779d149c5db45b0c1ef34cd41297dd3b6b259af0c636f14c982b"
+      },
+      {
+        "name": "bremen/bremen_000142_000019_leftImg8bit.png",
+        "sha256": "734c6a24acb03f15217fe420902329a0a270e1adf4f9c51fa5891890f7b04781"
+      },
+      {
+        "name": "hanover/hanover_000000_016558_leftImg8bit.png",
+        "sha256": "4684e394d52cecc5a177341d7e1685bbefb9bdaae93a5bd7e25174dcb80caed4"
+      },
+      {
+        "name": "krefeld/krefeld_000000_021814_leftImg8bit.png",
+        "sha256": "fc90cdddbbc73c9c491f850fa09009e047c4385b686fa74c36f0c471746a0be2"
+      },
+      {
+        "name": "hamburg/hamburg_000000_066706_leftImg8bit.png",
+        "sha256": "ab564df3b2a92f0cf0270c7c9867152395904dfc97ff4fade1fff240f8fedfcc"
+      },
+      {
+        "name": "tubingen/tubingen_000030_000019_leftImg8bit.png",
+        "sha256": "6ae01a9125e5cf6179290414c262cf7870da0767ddd1ee18c49b4889faaf46d1"
+      },
+      {
+        "name": "ulm/ulm_000007_000019_leftImg8bit.png",
+        "sha256": "99f75095b052c7c8053042415717a6cdf3b10bd92eb4dda0443ed31f261029c3"
+      },
+      {
+        "name": "dusseldorf/dusseldorf_000012_000019_leftImg8bit.png",
+        "sha256": "e67ca1fab33faa9d7d322543819b5e5ec32819981783fe68095991c0d7b6710a"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_061285_leftImg8bit.png",
+        "sha256": "3c2e4b0b89911a717c23db620ccd080884b980b8b44b2745b361d05486cf0616"
+      },
+      {
+        "name": "strasbourg/strasbourg_000000_014066_leftImg8bit.png",
+        "sha256": "08367ede6a827fc013ba07bf63bd265e41eec4c57a111c587ad5af8bbb34efc0"
+      },
+      {
+        "name": "krefeld/krefeld_000000_034686_leftImg8bit.png",
+        "sha256": "0440bb54d20d53977c20e9d31ed316b4700a7dba294a2ae65ece84aed5f46df1"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_022836_leftImg8bit.png",
+        "sha256": "f5d85705c01d1ca8e3a932215150248311584820eeab9f8a1617d362e1aa7832"
+      },
+      {
+        "name": "erfurt/erfurt_000020_000019_leftImg8bit.png",
+        "sha256": "19bb2ba60fa351071d5e6f6af7971714be102b80a58831885b7032cd2d6e597a"
+      },
+      {
+        "name": "bochum/bochum_000000_031687_leftImg8bit.png",
+        "sha256": "2d28933a73db4f6ce341165457bf391dd81e1d42b4b5c11492e918df33da5a0e"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_056330_leftImg8bit.png",
+        "sha256": "bb5eb9f34699544ba7e9df89cde39b742d62026529f194345fe115d077a8f49b"
+      },
+      {
+        "name": "aachen/aachen_000057_000019_leftImg8bit.png",
+        "sha256": "44c15c8fcb2adb6871630ba7f07f515729de4dbbc01d7d1ad0a9bea3072c3f47"
+      },
+      {
+        "name": "bremen/bremen_000112_000019_leftImg8bit.png",
+        "sha256": "d902b6a7073819db811b9f8b0e9938e04f668fb872365e079673f8e6be101f1a"
+      },
+      {
+        "name": "zurich/zurich_000094_000019_leftImg8bit.png",
+        "sha256": "9ab92b1abc0539791f05ca93121a9750633b34d1657e2e4f742ff0e8712ef17c"
+      },
+      {
+        "name": "jena/jena_000034_000019_leftImg8bit.png",
+        "sha256": "863eedecbbd814dca2b25a6a8b5a3ee34abf5612dbc9c0ecaa99d0087e13fe3d"
+      },
+      {
+        "name": "zurich/zurich_000056_000019_leftImg8bit.png",
+        "sha256": "ae608467ea68a0ba0d2618397ebbb1689c218480cbb2137cf55b740464bc357d"
+      },
+      {
+        "name": "weimar/weimar_000025_000019_leftImg8bit.png",
+        "sha256": "6ad123f5cdc3c1795bf6c96509e313ada76a131b7f9dabb0ca77bd45c00aadcf"
+      },
+      {
+        "name": "tubingen/tubingen_000089_000019_leftImg8bit.png",
+        "sha256": "2351b8d822dfb2e59b0ac982d7dca1544d6cef3e6cf53979e567f47d8ee4d621"
+      },
+      {
+        "name": "aachen/aachen_000004_000019_leftImg8bit.png",
+        "sha256": "e710ef1da0fabeb5c54ae6191d85dcc706fe74759b191221f3f865c9e378c927"
+      },
+      {
+        "name": "tubingen/tubingen_000034_000019_leftImg8bit.png",
+        "sha256": "1bf1e1d9a73ab9c20d066d0874687c53dd921614a6a8486e8d8a0f372425cd9e"
+      },
+      {
+        "name": "strasbourg/strasbourg_000000_029400_leftImg8bit.png",
+        "sha256": "2aa18289a4d28ec2966b1a0fb2609b55969bc2cbca96fd9f36490af891485679"
+      },
+      {
+        "name": "hamburg/hamburg_000000_090742_leftImg8bit.png",
+        "sha256": "7ec73dc737916e0627f2fae107acb13df5f2a860fd8dd2da4ca74568d06bc577"
+      },
+      {
+        "name": "dusseldorf/dusseldorf_000174_000019_leftImg8bit.png",
+        "sha256": "b91e9366be3eae4f94d7036c332173f9b946cb58484b846d0dce368f726b8096"
+      },
+      {
+        "name": "hamburg/hamburg_000000_078842_leftImg8bit.png",
+        "sha256": "0153a67911bd36d93ea79c4eb6d005fc95f49fab204751893cf0dd3ff72152b4"
+      },
+      {
+        "name": "zurich/zurich_000029_000019_leftImg8bit.png",
+        "sha256": "353bf647241bed720348aaa10487a3654d194832e7a70d7ec5aa0e130cb816bc"
+      },
+      {
+        "name": "bochum/bochum_000000_032169_leftImg8bit.png",
+        "sha256": "897e618ba7cd17a31cb0c0ef3de286bc384c418ae1e705eafe70560483d5994c"
+      },
+      {
+        "name": "darmstadt/darmstadt_000042_000019_leftImg8bit.png",
+        "sha256": "d4cfa698fa0e0b2856cc60d56a6f6e4e33022e2215aa6327a6ab1a4f52124657"
+      },
+      {
+        "name": "stuttgart/stuttgart_000048_000019_leftImg8bit.png",
+        "sha256": "66c63a69ea1c0792c08d2f902aacdd97f75a766ef2e7fcf442967a45a0ea32ba"
+      },
+      {
+        "name": "dusseldorf/dusseldorf_000083_000019_leftImg8bit.png",
+        "sha256": "9aa9565b304ff1353838fa240cb30ca2ea2d89e7effba1e4d211a070d0aecc34"
+      },
+      {
+        "name": "dusseldorf/dusseldorf_000152_000019_leftImg8bit.png",
+        "sha256": "aa3e5b848c6b398b2cb545c595a6beebc569c1b8b3de057b82aefe32fa84f631"
+      },
+      {
+        "name": "bremen/bremen_000313_000019_leftImg8bit.png",
+        "sha256": "455eca4ed2d364fc252b24e74f7173ed5f9e54a422ce38f0b46a294d176b4634"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_051448_leftImg8bit.png",
+        "sha256": "679eaf7cb8c2a9bbad11d348271221595c56873376fe37c9b04ba3278854f0eb"
+      },
+      {
+        "name": "monchengladbach/monchengladbach_000000_009191_leftImg8bit.png",
+        "sha256": "c88e3dacb54396cc94186b925fb55bf3f906ea0912a2a7d7f70128bbab03e172"
+      },
+      {
+        "name": "bremen/bremen_000103_000019_leftImg8bit.png",
+        "sha256": "627289c7c8af751644713f2be85a309e4bebfe4ebf5fd0259f868bbec0ae259d"
+      },
+      {
+        "name": "bremen/bremen_000059_000019_leftImg8bit.png",
+        "sha256": "cfa80d542ba63cc16ccb0f8a176223a63e5980240d793d47e67b68beb3c7c90e"
+      },
+      {
+        "name": "hamburg/hamburg_000000_071150_leftImg8bit.png",
+        "sha256": "e00a0ccd0fda8cb67b3cc79fb727e88836730f61793efdd24ba23cccc668b824"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_005876_leftImg8bit.png",
+        "sha256": "d88e972e98d888fc4074b4596f7062f77aed0303dc7c7756d063cc86292280d9"
+      },
+      {
+        "name": "strasbourg/strasbourg_000000_026611_leftImg8bit.png",
+        "sha256": "29e851ac7d30fe637573eab64ae22d11860289f329cf604fceb22d8992a74510"
+      },
+      {
+        "name": "bremen/bremen_000176_000019_leftImg8bit.png",
+        "sha256": "df47c934d0585478365cea165c6ad7cd06932af4266665868f5ea4d2614efbd7"
+      },
+      {
+        "name": "hamburg/hamburg_000000_045437_leftImg8bit.png",
+        "sha256": "79193ffab320ff4d5534eef721b53081b5d913293be46d0223c54ef2020fc061"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_059433_leftImg8bit.png",
+        "sha256": "635f083d4b42cf2ac78fec86bef5170639f93e4423ed291538bb3569368d38db"
+      },
+      {
+        "name": "hamburg/hamburg_000000_026675_leftImg8bit.png",
+        "sha256": "05dc5eeab11df435da6841711d795640b0d4c51716edbdfa3c963db86b4610e3"
+      },
+      {
+        "name": "zurich/zurich_000041_000019_leftImg8bit.png",
+        "sha256": "71e42c09c1f0f1770d5e973797a7839e15a16fd9f343c95ab332e9f3b6187da8"
+      },
+      {
+        "name": "bremen/bremen_000241_000019_leftImg8bit.png",
+        "sha256": "2656ff0f15b302c4d3949d170d1dc96663db4b4eb238b6259f049dc48d5be5ce"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_055273_leftImg8bit.png",
+        "sha256": "c0af462afaafbde947b9176fed4653771f8ff889698ca42422ed2a321dada862"
+      },
+      {
+        "name": "hamburg/hamburg_000000_089696_leftImg8bit.png",
+        "sha256": "09dd8af65a02ab54b562405ca492be9f755d191595668377bcec0ed5a271584d"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_047755_leftImg8bit.png",
+        "sha256": "251aca25a08b91d5cda7db37a3264224fda1c961fca1c7f09447b40be4153603"
+      },
+      {
+        "name": "dusseldorf/dusseldorf_000007_000019_leftImg8bit.png",
+        "sha256": "74e60075c7e40c24725927800d2a466a41782d4496d70c6c1e533d945d62cf43"
+      },
+      {
+        "name": "stuttgart/stuttgart_000194_000019_leftImg8bit.png",
+        "sha256": "2aa766c15de62ce1d2cdf4f26f254de7a3727299243537cc3ed4dd611721fea4"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_054639_leftImg8bit.png",
+        "sha256": "014f0669843a92a61636dd6ab8eebf8dfc87ff3e298f825a2c1baf4b35b45d62"
+      },
+      {
+        "name": "stuttgart/stuttgart_000130_000019_leftImg8bit.png",
+        "sha256": "9288444df846f790f85f83cdee87e74ea39601c676352ff661f2fd49275f1290"
+      },
+      {
+        "name": "hamburg/hamburg_000000_018592_leftImg8bit.png",
+        "sha256": "ef14ae17410c5044cfbf72e928daf5fdd2ce06fb085c7c576bdd1ff53b81ab2d"
+      },
+      {
+        "name": "monchengladbach/monchengladbach_000000_002478_leftImg8bit.png",
+        "sha256": "6941775ae116a5c4332ebbad50279856b6e7c9dbb884d7065f39fb4b80818ba9"
+      },
+      {
+        "name": "bremen/bremen_000105_000019_leftImg8bit.png",
+        "sha256": "17ad3b63264545761e925991d8cefba8df8ab7ff1425e52fb2f6868adeaaa9bc"
+      },
+      {
+        "name": "stuttgart/stuttgart_000166_000019_leftImg8bit.png",
+        "sha256": "afbcc38b7ab14e998286b8834608b94ebf06e790abc5b5af3015c2e3c16c457e"
+      },
+      {
+        "name": "hanover/hanover_000000_051842_leftImg8bit.png",
+        "sha256": "7f910beb51f964c309eccedd2f92c0cb0cd8bf46c63cdab779149c6375faa9fa"
+      },
+      {
+        "name": "hamburg/hamburg_000000_067338_leftImg8bit.png",
+        "sha256": "250f4e6137409a0f28dd0f5c1be6ee5b6edede201f62f9c13da7dde3e39141e5"
+      },
+      {
+        "name": "stuttgart/stuttgart_000081_000019_leftImg8bit.png",
+        "sha256": "ab13af7f773a2390049a6761b31f58e64977be8b63ba9c62fb54361898341ac7"
+      },
+      {
+        "name": "dusseldorf/dusseldorf_000166_000019_leftImg8bit.png",
+        "sha256": "df9caf7eec96c1fd393e1ca0a90556fb4499bee3a6cf877771282bd70023e531"
+      },
+      {
+        "name": "hamburg/hamburg_000000_024251_leftImg8bit.png",
+        "sha256": "8c1dbc02ba2115d69560a3fe299391ebe5b0a7023aafee6ec6d5cc8db66ba566"
+      },
+      {
+        "name": "darmstadt/darmstadt_000013_000019_leftImg8bit.png",
+        "sha256": "1add60114b06e58c63645a57719c84d41f45ace7d54e1e08473d9f20ec5858c3"
+      },
+      {
+        "name": "darmstadt/darmstadt_000035_000019_leftImg8bit.png",
+        "sha256": "c3870a8a7438df43ba7ef371378e7ede1bfa5ff4580acba079d6a54eaeca42ad"
+      },
+      {
+        "name": "darmstadt/darmstadt_000024_000019_leftImg8bit.png",
+        "sha256": "6f2f0dab9083503c926f30ba448b581f620d6a2743799db3bfdcdcd47a7fb841"
+      },
+      {
+        "name": "aachen/aachen_000135_000019_leftImg8bit.png",
+        "sha256": "dabee4d67197d52d6a019d6fd6bd869008fbaaa216f12c528fc17048dc6db780"
+      },
+      {
+        "name": "tubingen/tubingen_000037_000019_leftImg8bit.png",
+        "sha256": "8b6d7e15064453fb737c64e572c2492e6686e702cf8dfb0a2d68334f5afc41d4"
+      },
+      {
+        "name": "ulm/ulm_000073_000019_leftImg8bit.png",
+        "sha256": "4ea92731bd752942183e1bdb2debe7f75d29694625dc788f9887f48d012e617a"
+      },
+      {
+        "name": "erfurt/erfurt_000019_000019_leftImg8bit.png",
+        "sha256": "f218702b1335056d8b50ac40d056fea1c4b6430e600ff33c8b8069a2e87324cb"
+      },
+      {
+        "name": "strasbourg/strasbourg_000000_013863_leftImg8bit.png",
+        "sha256": "e35f4dab823fb3c6fc8f601ff107c75e3ea3e59d3b501a0b40e19e32e6bf92e2"
+      },
+      {
+        "name": "bremen/bremen_000012_000019_leftImg8bit.png",
+        "sha256": "9715fe3424c198b0b4a6eb40ca1971e8bcf828816bc71a9bee82c1974f311695"
+      },
+      {
+        "name": "bremen/bremen_000097_000019_leftImg8bit.png",
+        "sha256": "c50ad0df37a13021ac9c6b56342b1268821d723551a53e40b9a9f9343183ff8d"
+      },
+      {
+        "name": "weimar/weimar_000069_000019_leftImg8bit.png",
+        "sha256": "88280cf2d4ae387795c1a0f5177fba480234ff59679586e77098ae1eeae53002"
+      },
+      {
+        "name": "bremen/bremen_000263_000019_leftImg8bit.png",
+        "sha256": "084d078a2b247591aa4fa3e79e5b71834cd3d589af53480f0a55132c83443f4c"
+      },
+      {
+        "name": "cologne/cologne_000026_000019_leftImg8bit.png",
+        "sha256": "3666604016cfce98b87e36b8700847f64ec3ddc5b032c5c4d8940e1e01a5c2f7"
+      },
+      {
+        "name": "aachen/aachen_000158_000019_leftImg8bit.png",
+        "sha256": "39c880c70a64ac86284a41cbf2f24811642ea6ae6421a060770eaf3e01e14397"
+      },
+      {
+        "name": "bremen/bremen_000058_000019_leftImg8bit.png",
+        "sha256": "3ddd672abf662ce0af33f987e60d1790cafd9f4d9859c1c42eabf96ca315dcbe"
+      },
+      {
+        "name": "zurich/zurich_000011_000019_leftImg8bit.png",
+        "sha256": "d5ae087f92e6694f72b07aec6c3ee9dd94a30fa56fb3db81b25077f0f009a6a0"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_047955_leftImg8bit.png",
+        "sha256": "b1f707ed80a06adc44434191ef942c7eac825ee86a9729976efd9e3f1edda184"
+      },
+      {
+        "name": "weimar/weimar_000088_000019_leftImg8bit.png",
+        "sha256": "1491ea18a6299af77fe5949ae1ec31cfa72684bdbb4d5eebfa592d17ab35b011"
+      },
+      {
+        "name": "jena/jena_000003_000019_leftImg8bit.png",
+        "sha256": "d85190da26cc6adb85add66f3844bc9c37edafce118e967920e1e6b4adfdd874"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_028379_leftImg8bit.png",
+        "sha256": "3d29fdbc3c8e5047170371424a075396c6c6487776a9d7e704ccc9c01387e680"
+      },
+      {
+        "name": "erfurt/erfurt_000082_000019_leftImg8bit.png",
+        "sha256": "0cfe753e5061f9cd6e64e4ffa8fe243022f2ae030d44ff92601345ab3b91e9e3"
+      },
+      {
+        "name": "strasbourg/strasbourg_000001_023515_leftImg8bit.png",
+        "sha256": "657943c977d1f6637b116de47098df834b928354788f62fbe8855dbcdf083a6d"
+      },
+      {
+        "name": "dusseldorf/dusseldorf_000139_000019_leftImg8bit.png",
+        "sha256": "52cee5aa9dfc1bb1a226619a9dc181f59127943cc0b660370b067bb0641a60bd"
+      },
+      {
+        "name": "dusseldorf/dusseldorf_000056_000019_leftImg8bit.png",
+        "sha256": "d52f2fbd55684ed2f7a6bf114589466c66dc1db795dd37015c7e303f3759826d"
+      },
+      {
+        "name": "weimar/weimar_000072_000019_leftImg8bit.png",
+        "sha256": "405a243e7e95bd2a17ec393b83c9447736c9d95102e41d954b177b05adfaf78f"
+      },
+      {
+        "name": "stuttgart/stuttgart_000139_000019_leftImg8bit.png",
+        "sha256": "03dc887e2022d55452ce629abd3e5611e1956ce2ada298c61e888a686938d95e"
+      },
+      {
+        "name": "jena/jena_000118_000019_leftImg8bit.png",
+        "sha256": "e12c6f0b25715209c839a5b6b2c84a7c5a043491462f4b4869c8658cc61ba0b5"
+      },
+      {
+        "name": "stuttgart/stuttgart_000098_000019_leftImg8bit.png",
+        "sha256": "7acbe4803ab456e7053afd4ca2c91fc1d56b0d9e6b8fb92d2dceb98381db82e1"
+      },
+      {
+        "name": "erfurt/erfurt_000081_000019_leftImg8bit.png",
+        "sha256": "5acc8de0e094116ccf7c46a4fec9474e4f3372237d8baa8e137c6acd10b3bbe1"
+      },
+      {
+        "name": "monchengladbach/monchengladbach_000000_013228_leftImg8bit.png",
+        "sha256": "dabccb8577721e5f585192756c649b80f88958c5705e4407214b5d7e832b958c"
+      },
+      {
+        "name": "strasbourg/strasbourg_000000_029051_leftImg8bit.png",
+        "sha256": "55fe9a3a5e3494b331206760b0c077121df1ec0b0c819c4bc04d6f3b86eadc5a"
+      },
+      {
+        "name": "ulm/ulm_000088_000019_leftImg8bit.png",
+        "sha256": "efe4f0600a5c359c99b496ee57cc61c42b1607d61e3fb6c9f3ffba797f17c62a"
+      },
+      {
+        "name": "ulm/ulm_000010_000019_leftImg8bit.png",
+        "sha256": "1a39b89718b60b2729a589b789f4c46957850436e32a068a8732f993520d8799"
+      },
+      {
+        "name": "zurich/zurich_000015_000019_leftImg8bit.png",
+        "sha256": "02d2a8433301d310ce304014c341d4c9abc3a43a4caa05e8fe2d4e6c2db23fce"
+      },
+      {
+        "name": "hanover/hanover_000000_023239_leftImg8bit.png",
+        "sha256": "091e7abcdcb760404bc8bfc7012a03a655d7a176bde0a9bd3e9acd2b72faff97"
+      }
+    ],
+    "sample_size": 128,
+    "seed": 0
+  },
+  "source": {
+    "description": "Licensed original cityscapes source images for cityscapes/train/seed0-128",
+    "redistributable": false
+  }
+}

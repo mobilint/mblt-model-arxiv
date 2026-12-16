@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T15:08:13.432975Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "map50_95",
+    "evaluation_set": "coco/val2017/all",
+    "score": 0.32114,
+    "floating_score": 0.32198,
+    "run_id": "20261205T101836Z-d88a4a9e"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/tf_efficientdet_lite1",
+    "path": "aries-rb/tf_efficientdet_lite1.mxq",
+    "sha256": "9f5b0c2064969a99b0beae0efd468190e0a284fe5a21aa08fcdf1470f8fede68"
+  },
+  "code": {
+    "group_key": "38379f0596d66c3a2cbc6c781c97bc8597d2da1af36f9c9f79c1707ddec5747d",
+    "content_sha256": "d35b280d6146fbd87f033b87c04fbe5b35c52e126f3ebd6497992748442eba24"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T15:29:07.915188Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.83714,
+    "floating_score": 0.84076,
+    "run_id": "20261205T091501Z-57e2b56b"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/ConvFormer_S36",
+    "path": "aries-rb/convformer_s36.mxq",
+    "sha256": "b34b7ac93e1b4e8d5afd4ffec3c12252c01ad502fbe2618861782b3e8a4ead10"
+  },
+  "code": {
+    "group_key": "7fa789b767e2397f51017772f9dd083aa05a9d58feb579a41f4a9a1f98cd7e26",
+    "content_sha256": "b685d3238d083233e24f17cfb6d834d9dd03fbe4f77b5a18c7a648fdfb55e0c3"
+  }
+}

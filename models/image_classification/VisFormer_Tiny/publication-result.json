@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T19:05:26.758944Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.78096,
+    "floating_score": 0.78158,
+    "run_id": "20261205T102028Z-f36dd78f"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/VisFormer_Tiny",
+    "path": "aries-rb/visformer_tiny.mxq",
+    "sha256": "d25e86640bc972a72cc072883b118cee304f74baa650af1527491686325b1b0d"
+  },
+  "code": {
+    "group_key": "7fa789b767e2397f51017772f9dd083aa05a9d58feb579a41f4a9a1f98cd7e26",
+    "content_sha256": "1a17db792024e10d07fe4c41cab396a76fd218a2d8966e18719736492f45507d"
+  }
+}

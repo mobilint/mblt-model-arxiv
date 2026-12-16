@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T17:27:00.288650Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.79954,
+    "floating_score": 0.80304,
+    "run_id": "20261205T111608Z-1dec3984"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/poolformer_s24_sail_in1k",
+    "path": "aries-rb/poolformer_s24_sail_in1k.mxq",
+    "sha256": "435150de721c2c2882caa0a5c65217736a145f4cc95a9c1d1f20a645a15f0162"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "6a25e6a633ad6d9691a4c14fb828a7739a7987edf28113d12c93aa32844c7e81"
+  }
+}

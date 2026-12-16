@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T19:05:43.162024Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "miou",
+    "evaluation_set": "cityscapes/val/all-500",
+    "score": 0.75696,
+    "floating_score": 0.7621,
+    "run_id": "20261205T091501Z-2c96f5b5"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/deeplabv3plus_resnet101_cityscapes",
+    "path": "aries-rb/deeplabv3plus_resnet101_cityscapes.mxq",
+    "sha256": "651034cc2c64d94d4295521efe0c7f7babc6ea09c48f1b1da0b796e2f358cb37"
+  },
+  "code": {
+    "group_key": "60adc8a63dbe7eb5acacb3602f5eb77c1028c1e08401a287cdacf222ae7ac284",
+    "content_sha256": "a9ca8662f42913d4ced013caa1daa7e7b6430e6e5cc3fb8685c5bbb23375379c"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "calibration": {
+    "public_dataset_folder": "widerface"
+  },
+  "compile": {
+    "adapter": "qbcompiler-preprocessed.v1",
+    "config_version": "1.0.0",
+    "target_device": "aries-rb"
+  },
+  "evaluation": {
+    "comparison_key": {
+      "kind": "set_path",
+      "value": "widerface/val/all-3226"
+    },
+    "dataset": "widerface",
+    "dataset_code": "../../../datasets/widerface",
+    "legacy": false,
+    "onnx": {
+      "primary": {
+        "hard_ap": 0.58823
+      },
+      "sample_count": 3226,
+      "secondary": {
+        "easy_ap": 0.89253,
+        "medium_ap": 0.86696
+      }
+    },
+    "primary": {
+      "hard_ap": 0.58407
+    },
+    "quality_protocol": {
+      "benchmark": "widerface",
+      "name": "widerface-hard-ap",
+      "task": "face_detection",
+      "version": 1
+    },
+    "recorded_with": null,
+    "sample_count": 3226,
+    "secondary": {
+      "easy_ap": 0.88902,
+      "medium_ap": 0.86303
+    },
+    "task": "face_detection"
+  },
+  "export": {
+    "checkpoint_sha256": "77e394b51108381b4c4f7b4baf1c64ca9f4aba73e5e803b2636419578913b5fe",
+    "opset": 9,
+    "weights": "https://github.com/Star-Clouds/CenterFace/raw/b82ec0c4844e89fd5a0305986aed9bdf33c72585/models/onnx/centerface.onnx"
+  },
+  "inference": {
+    "params": {
+      "conf_thres": 0.05,
+      "decoder": "centerface_heatmap",
+      "iou_thres": 0.3,
+      "size": [
+        480,
+        640
+      ]
+    }
+  },
+  "input": {
+    "dtype": "float32",
+    "dynamic_axes": {},
+    "layout": "NCHW",
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      480,
+      640
+    ]
+  },
+  "model": "CenterFace",
+  "outputs": [
+    {
+      "name": "heatmap",
+      "semantics": "centerface-heatmap",
+      "shape": [
+        1,
+        1,
+        120,
+        160
+      ]
+    },
+    {
+      "name": "box",
+      "semantics": "centerface-scale-offset",
+      "shape": [
+        1,
+        4,
+        120,
+        160
+      ]
+    },
+    {
+      "name": "landmark",
+      "semantics": "centerface-landmarks",
+      "shape": [
+        1,
+        10,
+        120,
+        160
+      ]
+    }
+  ],
+  "preprocessing": {
+    "params": {
+      "interpolation": "opencv-linear",
+      "mean": [
+        127.0,
+        127.0,
+        127.0
+      ],
+      "normalization": "external",
+      "size": [
+        480,
+        640
+      ],
+      "std": [
+        128.0,
+        128.0,
+        128.0
+      ]
+    }
+  },
+  "task": "face_detection"
+}

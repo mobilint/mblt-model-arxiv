@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T17:27:10.730753Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.7855,
+    "floating_score": 0.78808,
+    "run_id": "20261205T111608Z-3a330c2d"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/repghostnet_200_in1k",
+    "path": "aries-rb/repghostnet_200_in1k.mxq",
+    "sha256": "fb8c9ecf121ee8c5afea07bf5e681bbfc7838d83f7a3e2e13da9b8803d21ecc8"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "51381bae869031f60a9572d8125e020c0126c43a4ab4de69ed4738b15e50512a"
+  }
+}

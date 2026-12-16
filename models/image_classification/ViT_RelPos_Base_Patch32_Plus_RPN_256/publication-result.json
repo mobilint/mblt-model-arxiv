@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T19:05:20.733124Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.79342,
+    "floating_score": 0.79492,
+    "run_id": "20261205T091501Z-6a286a33"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/ViT_RelPos_Base_Patch32_Plus_RPN_256",
+    "path": "aries-rb/vit_relpos_base_patch32_plus_rpn_256.mxq",
+    "sha256": "0c932e89e06978b14f8cbce9fa847ba70638f00d1f0236cbf74665bdc2a82734"
+  },
+  "code": {
+    "group_key": "7fa789b767e2397f51017772f9dd083aa05a9d58feb579a41f4a9a1f98cd7e26",
+    "content_sha256": "ecb42b709fad07f1b84785f5c6983223121d9ddce078b26af50e406951a596da"
+  }
+}

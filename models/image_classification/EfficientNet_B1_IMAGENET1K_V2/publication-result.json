@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T13:08:24.282781Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.7845,
+    "floating_score": 0.79854,
+    "run_id": "20261205T091500Z-6c4fd25a"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/EfficientNet_B1_IMAGENET1K_V2",
+    "path": "aries-rb/efficientnet_b1_imagenet1k_v2.mxq",
+    "sha256": "9e9ebfbdbdeec5ddb6ba4c182b861c78c7c48e06acf064d1f5d6d9e00a16ca73"
+  },
+  "code": {
+    "group_key": "4cf774d6e95a0022a9d043558eb61eba99bd78404768fc81186ca223e7d21c70",
+    "content_sha256": "244c13469559ba4f8fb26c36fe0e24006c260e5d056ad02941ab8bf75143a7e2"
+  }
+}

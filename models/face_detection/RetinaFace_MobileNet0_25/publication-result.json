@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T15:30:28.894223Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "hard_ap",
+    "evaluation_set": "widerface/val/all-3226",
+    "score": 0.54212,
+    "floating_score": 0.54796,
+    "run_id": "20261205T091459Z-841af1e0"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/RetinaFace_MobileNet0_25",
+    "path": "aries-rb/retinaface_mobilenet0_25.mxq",
+    "sha256": "a6b6e358fc1388baf20ed7c4d509603742632b6f5c38bec03892cad1c568430c"
+  },
+  "code": {
+    "group_key": "ac47013dd92ab54f8117b80da5cb259229aa7be44c896e19ecdc4c0045043d9e",
+    "content_sha256": "213d5741afbbf615c6b6a4d753db4ad894e63874ca98cd4729ba0a345929d11c"
+  },
+  "reproduced_score": 0.54182
+}

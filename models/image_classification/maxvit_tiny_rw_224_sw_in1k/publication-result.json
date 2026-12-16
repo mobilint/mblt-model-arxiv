@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T17:09:13.302868Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.83494,
+    "floating_score": 0.83512,
+    "run_id": "20261205T111608Z-66f06e73"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/maxvit_tiny_rw_224_sw_in1k",
+    "path": "aries-rb/maxvit_tiny_rw_224_sw_in1k.mxq",
+    "sha256": "c461f3525d10c292ffb4aca7553dbaef46a8c7683b1bb4a8ff00979445c49c4b"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "ffe25c1e231568f08e199f79a65d2c1c4c2d8cc121d3fd2ff45d25e582fcf149"
+  }
+}

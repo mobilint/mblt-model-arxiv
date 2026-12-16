@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T20:07:24.196994Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "map50_95",
+    "evaluation_set": "coco/val2017/all",
+    "score": 0.52222,
+    "floating_score": 0.5229,
+    "run_id": "20261205T091500Z-bdff05ce"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/GELANc",
+    "path": "aries-rb/gelanc.mxq",
+    "sha256": "efe84cef7b64a0985fd6494049876a802acf88cf4ee1df79e2f1544eacff38ac"
+  },
+  "code": {
+    "group_key": "b03bcc93974f77201610c22c2c221faf85f08b948d5bd16dcfe4f5bfd6d1e45b",
+    "content_sha256": "19c42e89ac6ecabb93c349128428f5e1372ab024c627db1eef584410e5e0c83b"
+  }
+}

@@ -1,0 +1,1046 @@
+{
+  "schema_version": 2,
+  "reproduction_id": "c79c63aed8d2d3cdd65c48fc20964122c957964510f2e8023995ef2a4a16af7f",
+  "model": "ResNet50_IMAGENET1K_V2",
+  "task": "image_classification",
+  "device": "aries-rb",
+  "variant": "baseline",
+  "reproduced_at": "2026-12-14T02:29:08.119704Z",
+  "reproduction_source_commit": "0dd497ed48f50fd1ec939150cd2a3d9a6497e49d",
+  "content_sha256": "3e34fd2129064a28e8d7599998f362141d422d0800bdaf4835d9fa34b9c7b0e3",
+  "comparison": {
+    "metric": "top1_accuracy",
+    "direction": "max",
+    "sample_count": 50000,
+    "internal_score": 0.80514,
+    "floating_score": 0.80852,
+    "reproduced_score": 0.80536,
+    "internal_retention_percentage": 99.58195220897441,
+    "reproduced_retention_percentage": 99.6091624202246,
+    "retention_difference_percentage_points": 0.027210211250197926,
+    "tolerance_percentage_points": 0.5,
+    "task_threshold_percentage": 98.0,
+    "calibration_set": "imagenet/train/class-balanced-1000-seed0-v2",
+    "evaluation_set": "imagenet/val/all-50000",
+    "benchmark": "imagenet",
+    "scoring_protocol": "imagenet/imagenet-top1@1",
+    "eval_data_identity": {
+      "annotation_sha256": "f80f13d594e35ebdd744f5102c447f8d01099c8ef7ae802be868935c3fb80673",
+      "sample_list_sha256": "3d4b3ee17da81102ed92f797cefcba6379ac9507419ca8048dab3c0dd8c990c6"
+    }
+  },
+  "sdk": {
+    "compiler_version": "1.5.1",
+    "qbruntime_version": "1.6.0",
+    "toolchain_commits": {
+      "compiler-backend": "9459d0e5f0ad1188dda0d532a5151635fa19ce5c",
+      "compiler-common": "d69acf609e340c2ffcb0ef710fa2b8261e14919d",
+      "compiler-middle-end": "dd86eb6df1699a48b6e3c7676e34321858f9a8f5",
+      "hwdep": "3969a8825163ce5822e740f4fdd166468c7803f7",
+      "mblt-graph": "1523e70a39d2f6d102a3b84b81f01969c8c280b2",
+      "mobilint-compiler": "e8c8bc81379889f81a196853e9e05ec144468dce",
+      "qbcompiler": "aeb5a0e7d60617a91ca97129e8e4a500a80dbad4",
+      "qbruntime": "4978e1246e0b7768012087b175dbea2a63edbad8",
+      "quantizer": "8aa1af4a3aa8303c42fbf8a78b1461e653dcf755"
+    },
+    "toolchain_hash": "3a269046c04c",
+    "build_profile": {
+      "nde_api": false,
+      "target_platform": "linux_x86_64",
+      "cross_sdk_version": null
+    },
+    "wheels": [
+      {
+        "distribution": "qbcompiler",
+        "file_name": "qbcompiler-1.5.1-cp310-cp310-manylinux_2_35_x86_64.whl",
+        "sha256": "2e3d00321a3ac93f94648bd3ce9762d5808ed35a16c731c923f339c54e8a2be3"
+      },
+      {
+        "distribution": "mobilint_qb_runtime",
+        "file_name": "mobilint_qb_runtime-1.6.0-cp310-cp310-manylinux_2_35_x86_64.whl",
+        "sha256": "e369bd8904bd0415a9649e1417a5979a5f3140e8ffd63bbc499666abab233e35"
+      },
+      {
+        "distribution": "mblt_graph",
+        "file_name": "mblt_graph-0.2.1-cp310-cp310-linux_x86_64.whl",
+        "sha256": "5946f2f87c3de7df5193696de2510a202609d64f488004958b7883d5eb31bf6f"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "phase": "compile",
+      "image_tag": "1.5-cpu-ubuntu22.04",
+      "image_digest": "sha256:62b5bc714571dffd94fb561275767ca80d15337a433630a3ae7936305d531a7b",
+      "device": "cpu",
+      "installed_packages": [
+        {
+          "name": "absl-py",
+          "version": "2.5.1"
+        },
+        {
+          "name": "annotated-doc",
+          "version": "0.0.6"
+        },
+        {
+          "name": "annotated-types",
+          "version": "0.8.0"
+        },
+        {
+          "name": "anyio",
+          "version": "4.16.0"
+        },
+        {
+          "name": "astunparse",
+          "version": "1.6.3"
+        },
+        {
+          "name": "certifi",
+          "version": "2026.11.20"
+        },
+        {
+          "name": "charset-normalizer",
+          "version": "3.5.3"
+        },
+        {
+          "name": "click",
+          "version": "8.5.1"
+        },
+        {
+          "name": "coloredlogs",
+          "version": "15.0.1"
+        },
+        {
+          "name": "exceptiongroup",
+          "version": "1.3.2"
+        },
+        {
+          "name": "filelock",
+          "version": "4.1.0"
+        },
+        {
+          "name": "flatbuffers",
+          "version": "25.12.19"
+        },
+        {
+          "name": "fsspec",
+          "version": "2026.9.0"
+        },
+        {
+          "name": "gast",
+          "version": "0.7.0"
+        },
+        {
+          "name": "google-pasta",
+          "version": "0.2.0"
+        },
+        {
+          "name": "grpcio",
+          "version": "1.86.0"
+        },
+        {
+          "name": "h11",
+          "version": "0.16.0"
+        },
+        {
+          "name": "h5py",
+          "version": "3.14.0"
+        },
+        {
+          "name": "hf-xet",
+          "version": "1.8.2"
+        },
+        {
+          "name": "httpcore2",
+          "version": "2.14.0"
+        },
+        {
+          "name": "httpx2",
+          "version": "2.14.0"
+        },
+        {
+          "name": "huggingface_hub",
+          "version": "2.7.0"
+        },
+        {
+          "name": "humanfriendly",
+          "version": "10.1"
+        },
+        {
+          "name": "idna",
+          "version": "3.22"
+        },
+        {
+          "name": "Jinja2",
+          "version": "3.1.6"
+        },
+        {
+          "name": "keras",
+          "version": "3.12.4"
+        },
+        {
+          "name": "libclang",
+          "version": "18.1.1"
+        },
+        {
+          "name": "markdown-it-py",
+          "version": "4.3.0"
+        },
+        {
+          "name": "MarkupSafe",
+          "version": "3.0.4"
+        },
+        {
+          "name": "mblt-graph",
+          "version": "0.2.1"
+        },
+        {
+          "name": "mdurl",
+          "version": "0.1.2"
+        },
+        {
+          "name": "ml_dtypes",
+          "version": "0.7.0"
+        },
+        {
+          "name": "mobilint-qb-runtime",
+          "version": "1.6.0"
+        },
+        {
+          "name": "mpmath",
+          "version": "1.3.0"
+        },
+        {
+          "name": "msgpack",
+          "version": "1.2.4"
+        },
+        {
+          "name": "namex",
+          "version": "0.1.0"
+        },
+        {
+          "name": "networkx",
+          "version": "3.4.2"
+        },
+        {
+          "name": "numpy",
+          "version": "2.2.6"
+        },
+        {
+          "name": "nvidia-cublas-cu12",
+          "version": "12.8.3.14"
+        },
+        {
+          "name": "nvidia-cuda-cupti-cu12",
+          "version": "12.8.57"
+        },
+        {
+          "name": "nvidia-cuda-nvrtc-cu12",
+          "version": "12.8.61"
+        },
+        {
+          "name": "nvidia-cuda-runtime-cu12",
+          "version": "12.8.57"
+        },
+        {
+          "name": "nvidia-cudnn-cu12",
+          "version": "9.7.1.26"
+        },
+        {
+          "name": "nvidia-cufft-cu12",
+          "version": "11.3.3.41"
+        },
+        {
+          "name": "nvidia-cufile-cu12",
+          "version": "1.13.0.11"
+        },
+        {
+          "name": "nvidia-curand-cu12",
+          "version": "10.3.9.55"
+        },
+        {
+          "name": "nvidia-cusolver-cu12",
+          "version": "11.7.2.55"
+        },
+        {
+          "name": "nvidia-cusparse-cu12",
+          "version": "12.5.7.53"
+        },
+        {
+          "name": "nvidia-cusparselt-cu12",
+          "version": "0.6.3"
+        },
+        {
+          "name": "nvidia-nccl-cu12",
+          "version": "2.26.2"
+        },
+        {
+          "name": "nvidia-nvjitlink-cu12",
+          "version": "12.8.61"
+        },
+        {
+          "name": "nvidia-nvtx-cu12",
+          "version": "12.8.55"
+        },
+        {
+          "name": "onnx",
+          "version": "1.23.2"
+        },
+        {
+          "name": "onnxruntime",
+          "version": "1.23.2"
+        },
+        {
+          "name": "opencv-python",
+          "version": "5.1.0.95"
+        },
+        {
+          "name": "opt_einsum",
+          "version": "3.4.0"
+        },
+        {
+          "name": "optree",
+          "version": "0.20.0"
+        },
+        {
+          "name": "packaging",
+          "version": "26.4"
+        },
+        {
+          "name": "pillow",
+          "version": "12.3.0"
+        },
+        {
+          "name": "pip",
+          "version": "26.3"
+        },
+        {
+          "name": "protobuf",
+          "version": "7.37.0"
+        },
+        {
+          "name": "pyarrow",
+          "version": "25.0.1"
+        },
+        {
+          "name": "pycocotools",
+          "version": "2.0.11"
+        },
+        {
+          "name": "pydantic",
+          "version": "2.14.4"
+        },
+        {
+          "name": "pydantic_core",
+          "version": "2.50.5"
+        },
+        {
+          "name": "pydantic-settings",
+          "version": "2.15.0"
+        },
+        {
+          "name": "Pygments",
+          "version": "2.21.0"
+        },
+        {
+          "name": "python-dotenv",
+          "version": "1.2.4"
+        },
+        {
+          "name": "PyYAML",
+          "version": "6.0.4"
+        },
+        {
+          "name": "qbcompiler",
+          "version": "1.5.1"
+        },
+        {
+          "name": "regex",
+          "version": "2026.9.29"
+        },
+        {
+          "name": "requests",
+          "version": "2.34.2"
+        },
+        {
+          "name": "rich",
+          "version": "15.0.0"
+        },
+        {
+          "name": "safetensors",
+          "version": "0.8.0"
+        },
+        {
+          "name": "setuptools",
+          "version": "84.2.1"
+        },
+        {
+          "name": "shellingham",
+          "version": "1.5.4"
+        },
+        {
+          "name": "six",
+          "version": "1.17.0"
+        },
+        {
+          "name": "sympy",
+          "version": "1.14.0"
+        },
+        {
+          "name": "tensorflow",
+          "version": "2.22.0"
+        },
+        {
+          "name": "termcolor",
+          "version": "3.3.0"
+        },
+        {
+          "name": "thrift",
+          "version": "0.22.0"
+        },
+        {
+          "name": "tokenizers",
+          "version": "0.23.3"
+        },
+        {
+          "name": "tomli",
+          "version": "2.5.0"
+        },
+        {
+          "name": "torch",
+          "version": "2.7.1+cu128"
+        },
+        {
+          "name": "torchvision",
+          "version": "0.22.1+cu128"
+        },
+        {
+          "name": "tqdm",
+          "version": "4.70.1"
+        },
+        {
+          "name": "transformers",
+          "version": "5.20.2"
+        },
+        {
+          "name": "triton",
+          "version": "3.3.1"
+        },
+        {
+          "name": "truststore",
+          "version": "0.10.5"
+        },
+        {
+          "name": "typeguard",
+          "version": "4.7.0"
+        },
+        {
+          "name": "typer",
+          "version": "0.29.1"
+        },
+        {
+          "name": "typing_extensions",
+          "version": "4.16.0"
+        },
+        {
+          "name": "typing-inspection",
+          "version": "0.4.5"
+        },
+        {
+          "name": "urllib3",
+          "version": "2.8.0"
+        },
+        {
+          "name": "wheel",
+          "version": "0.48.0"
+        },
+        {
+          "name": "wrapt",
+          "version": "2.5.2"
+        }
+      ],
+      "sdk_installations": [
+        {
+          "distribution": "qbcompiler",
+          "version": "1.5.1"
+        },
+        {
+          "distribution": "mobilint_qb_runtime",
+          "version": "1.6.0"
+        },
+        {
+          "distribution": "mblt_graph",
+          "version": "0.2.1"
+        }
+      ]
+    },
+    {
+      "phase": "evaluate",
+      "image_tag": "1.5-cpu-ubuntu22.04",
+      "image_digest": "sha256:62b5bc714571dffd94fb561275767ca80d15337a433630a3ae7936305d531a7b",
+      "device": "npu",
+      "installed_packages": [
+        {
+          "name": "absl-py",
+          "version": "2.5.1"
+        },
+        {
+          "name": "annotated-doc",
+          "version": "0.0.6"
+        },
+        {
+          "name": "annotated-types",
+          "version": "0.8.0"
+        },
+        {
+          "name": "anyio",
+          "version": "4.16.0"
+        },
+        {
+          "name": "astunparse",
+          "version": "1.6.3"
+        },
+        {
+          "name": "certifi",
+          "version": "2026.11.20"
+        },
+        {
+          "name": "charset-normalizer",
+          "version": "3.5.3"
+        },
+        {
+          "name": "click",
+          "version": "8.5.1"
+        },
+        {
+          "name": "coloredlogs",
+          "version": "15.0.1"
+        },
+        {
+          "name": "exceptiongroup",
+          "version": "1.3.2"
+        },
+        {
+          "name": "filelock",
+          "version": "4.1.0"
+        },
+        {
+          "name": "flatbuffers",
+          "version": "25.12.19"
+        },
+        {
+          "name": "fsspec",
+          "version": "2026.9.0"
+        },
+        {
+          "name": "gast",
+          "version": "0.7.0"
+        },
+        {
+          "name": "google-pasta",
+          "version": "0.2.0"
+        },
+        {
+          "name": "grpcio",
+          "version": "1.86.0"
+        },
+        {
+          "name": "h11",
+          "version": "0.16.0"
+        },
+        {
+          "name": "h5py",
+          "version": "3.14.0"
+        },
+        {
+          "name": "hf-xet",
+          "version": "1.8.2"
+        },
+        {
+          "name": "httpcore2",
+          "version": "2.14.0"
+        },
+        {
+          "name": "httpx2",
+          "version": "2.14.0"
+        },
+        {
+          "name": "huggingface_hub",
+          "version": "2.7.0"
+        },
+        {
+          "name": "humanfriendly",
+          "version": "10.1"
+        },
+        {
+          "name": "idna",
+          "version": "3.22"
+        },
+        {
+          "name": "Jinja2",
+          "version": "3.1.6"
+        },
+        {
+          "name": "keras",
+          "version": "3.12.4"
+        },
+        {
+          "name": "libclang",
+          "version": "18.1.1"
+        },
+        {
+          "name": "markdown-it-py",
+          "version": "4.3.0"
+        },
+        {
+          "name": "MarkupSafe",
+          "version": "3.0.4"
+        },
+        {
+          "name": "mblt-graph",
+          "version": "0.2.1"
+        },
+        {
+          "name": "mdurl",
+          "version": "0.1.2"
+        },
+        {
+          "name": "ml_dtypes",
+          "version": "0.7.0"
+        },
+        {
+          "name": "mobilint-qb-runtime",
+          "version": "1.6.0"
+        },
+        {
+          "name": "mpmath",
+          "version": "1.3.0"
+        },
+        {
+          "name": "msgpack",
+          "version": "1.2.4"
+        },
+        {
+          "name": "namex",
+          "version": "0.1.0"
+        },
+        {
+          "name": "networkx",
+          "version": "3.4.2"
+        },
+        {
+          "name": "numpy",
+          "version": "2.2.6"
+        },
+        {
+          "name": "nvidia-cublas-cu12",
+          "version": "12.8.3.14"
+        },
+        {
+          "name": "nvidia-cuda-cupti-cu12",
+          "version": "12.8.57"
+        },
+        {
+          "name": "nvidia-cuda-nvrtc-cu12",
+          "version": "12.8.61"
+        },
+        {
+          "name": "nvidia-cuda-runtime-cu12",
+          "version": "12.8.57"
+        },
+        {
+          "name": "nvidia-cudnn-cu12",
+          "version": "9.7.1.26"
+        },
+        {
+          "name": "nvidia-cufft-cu12",
+          "version": "11.3.3.41"
+        },
+        {
+          "name": "nvidia-cufile-cu12",
+          "version": "1.13.0.11"
+        },
+        {
+          "name": "nvidia-curand-cu12",
+          "version": "10.3.9.55"
+        },
+        {
+          "name": "nvidia-cusolver-cu12",
+          "version": "11.7.2.55"
+        },
+        {
+          "name": "nvidia-cusparse-cu12",
+          "version": "12.5.7.53"
+        },
+        {
+          "name": "nvidia-cusparselt-cu12",
+          "version": "0.6.3"
+        },
+        {
+          "name": "nvidia-nccl-cu12",
+          "version": "2.26.2"
+        },
+        {
+          "name": "nvidia-nvjitlink-cu12",
+          "version": "12.8.61"
+        },
+        {
+          "name": "nvidia-nvtx-cu12",
+          "version": "12.8.55"
+        },
+        {
+          "name": "onnx",
+          "version": "1.23.2"
+        },
+        {
+          "name": "onnxruntime",
+          "version": "1.23.2"
+        },
+        {
+          "name": "opencv-python",
+          "version": "5.1.0.95"
+        },
+        {
+          "name": "opt_einsum",
+          "version": "3.4.0"
+        },
+        {
+          "name": "optree",
+          "version": "0.20.0"
+        },
+        {
+          "name": "packaging",
+          "version": "26.4"
+        },
+        {
+          "name": "pillow",
+          "version": "12.3.0"
+        },
+        {
+          "name": "pip",
+          "version": "26.3"
+        },
+        {
+          "name": "protobuf",
+          "version": "7.37.0"
+        },
+        {
+          "name": "pyarrow",
+          "version": "25.0.1"
+        },
+        {
+          "name": "pycocotools",
+          "version": "2.0.11"
+        },
+        {
+          "name": "pydantic",
+          "version": "2.14.4"
+        },
+        {
+          "name": "pydantic_core",
+          "version": "2.50.5"
+        },
+        {
+          "name": "pydantic-settings",
+          "version": "2.15.0"
+        },
+        {
+          "name": "Pygments",
+          "version": "2.21.0"
+        },
+        {
+          "name": "python-dotenv",
+          "version": "1.2.4"
+        },
+        {
+          "name": "PyYAML",
+          "version": "6.0.4"
+        },
+        {
+          "name": "qbcompiler",
+          "version": "1.5.1"
+        },
+        {
+          "name": "regex",
+          "version": "2026.9.29"
+        },
+        {
+          "name": "requests",
+          "version": "2.34.2"
+        },
+        {
+          "name": "rich",
+          "version": "15.0.0"
+        },
+        {
+          "name": "safetensors",
+          "version": "0.8.0"
+        },
+        {
+          "name": "setuptools",
+          "version": "84.2.1"
+        },
+        {
+          "name": "shellingham",
+          "version": "1.5.4"
+        },
+        {
+          "name": "six",
+          "version": "1.17.0"
+        },
+        {
+          "name": "sympy",
+          "version": "1.14.0"
+        },
+        {
+          "name": "tensorflow",
+          "version": "2.22.0"
+        },
+        {
+          "name": "termcolor",
+          "version": "3.3.0"
+        },
+        {
+          "name": "thrift",
+          "version": "0.22.0"
+        },
+        {
+          "name": "tokenizers",
+          "version": "0.23.3"
+        },
+        {
+          "name": "tomli",
+          "version": "2.5.0"
+        },
+        {
+          "name": "torch",
+          "version": "2.7.1+cu128"
+        },
+        {
+          "name": "torchvision",
+          "version": "0.22.1+cu128"
+        },
+        {
+          "name": "tqdm",
+          "version": "4.70.1"
+        },
+        {
+          "name": "transformers",
+          "version": "5.20.2"
+        },
+        {
+          "name": "triton",
+          "version": "3.3.1"
+        },
+        {
+          "name": "truststore",
+          "version": "0.10.5"
+        },
+        {
+          "name": "typeguard",
+          "version": "4.7.0"
+        },
+        {
+          "name": "typer",
+          "version": "0.29.1"
+        },
+        {
+          "name": "typing_extensions",
+          "version": "4.16.0"
+        },
+        {
+          "name": "typing-inspection",
+          "version": "0.4.5"
+        },
+        {
+          "name": "urllib3",
+          "version": "2.8.0"
+        },
+        {
+          "name": "wheel",
+          "version": "0.48.0"
+        },
+        {
+          "name": "wrapt",
+          "version": "2.5.2"
+        }
+      ],
+      "sdk_installations": [
+        {
+          "distribution": "qbcompiler",
+          "version": "1.5.1"
+        },
+        {
+          "distribution": "mobilint_qb_runtime",
+          "version": "1.6.0"
+        },
+        {
+          "distribution": "mblt_graph",
+          "version": "0.2.1"
+        }
+      ]
+    }
+  ],
+  "payload": [
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/README.ko.md",
+      "mode": "100644",
+      "sha256": "fc4161255785bf0c7e7d94e040a93db58ba6ee44d18dd690de1646dfccc24779"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/README.md",
+      "mode": "100644",
+      "sha256": "98eac2e296e60ad355be5a428db9e88a3e1958b976cfc4138ee0d9ec41d0f7f7"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/calibration_sample_locations.json",
+      "mode": "100644",
+      "sha256": "7993803e34899a5a68d05cf1136cf61467cd6b479ed3de486b9fa7baa599759a"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/calibration_sample_reader.py",
+      "mode": "100644",
+      "sha256": "fce7a90a6574bbe5d7bde21cd6affe9af9bab2565a44a0f9961e4117061d80ab"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/calibration_selection.py",
+      "mode": "100644",
+      "sha256": "a8dbdf204bf0f607b1e0e37f901bd0e3424ddf12e8d06702b22e2b5de8d74d24"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/calibration_spec.json",
+      "mode": "100644",
+      "sha256": "82f4654beb011815df5f8aa636446d0d7f8b8e4955ac9003c41feaa3fad964aa"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/compile.py",
+      "mode": "100755",
+      "sha256": "ebcdc94895a80cc5e08c8875b9a33e4c82c10f0f6bb4cdd7d06b50d9ad91178b"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/compile_config.json",
+      "mode": "100644",
+      "sha256": "fde39e72a9f387e420b56dabc92f005290c1ad371fa9a8b3d5ad2cf4bcc657e6"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/evaluate.py",
+      "mode": "100644",
+      "sha256": "3c8775a15489a319148afe1412d8fb5c81a4f3a6d4ec5c24d3b93dc52935cd17"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/export.py",
+      "mode": "100755",
+      "sha256": "053eee72756230ea88c01109c5f3329762da69576f2d49abc5e265f561f90f5a"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/exporter.py",
+      "mode": "100644",
+      "sha256": "b4ce8b317c9123a0eaac62f750902fb8640763336185290ea6b56d1eff98326b"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/inference.py",
+      "mode": "100755",
+      "sha256": "2067b765df3c2f3afd058302fefa7e8368f64c062fed87f8076ea28115047a76"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/inference_async.py",
+      "mode": "100755",
+      "sha256": "2f4eb9a3a9df863e85f60ba8a5cbc8a87bffdd304c7f89c1b15babfac32e0b89"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/inference_stream.py",
+      "mode": "100644",
+      "sha256": "75aaab687b8a1d7a3f8a863d8f05fa0c7c04f82f340d9b72a49592461d4eea83"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/inference_sync.py",
+      "mode": "100755",
+      "sha256": "6bf6ea393156cda71b7d25979fece929c130f423b45ba99972ed571c804d39fa"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/model_contract.json",
+      "mode": "100644",
+      "sha256": "27b5c03bc35b20fa22f6fc23bd7bc54d02a5a1bc7463ae6d15b7e694f5207d17"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/package_common.py",
+      "mode": "100644",
+      "sha256": "643a84fa1dd29c0fe244e3b3cc7a08e645a50426a4ae0085b51a2a40b0d64dd8"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/parquet_image_page.py",
+      "mode": "100644",
+      "sha256": "2be0c30eea892cc58d4393ea4facf292b389be95b4c34f4c9d147e6ccfb218b1"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/postprocessing.py",
+      "mode": "100644",
+      "sha256": "f375601ffa7a8136436672f3df5d7a677dcffd4477ff7275aef79f0ab2dcf8d6"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/prepare_calibration.py",
+      "mode": "100755",
+      "sha256": "6f20e174fb2cf9a946a1eb24e1cccaa60c2ad903513e8fb30691eeafef8e80f7"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/preprocessing.py",
+      "mode": "100644",
+      "sha256": "7b89b673b1ccb3c8a33acec86dd7a82a22cab2aea0510e2d016021152b9f482a"
+    },
+    {
+      "path": "models/image_classification/ResNet50_IMAGENET1K_V2/requirements.txt",
+      "mode": "100644",
+      "sha256": "0b6152f021a385bc60c2a56aa51c5db7911a2ee063bb89cc6cfb96065a4fc2cc"
+    },
+    {
+      "path": "datasets/imagenet/README.ko.md",
+      "mode": "100644",
+      "sha256": "fe5ddf8635e64aa23f1d57868902a956f22d19b133b3ad5d4e55764faa774ef5"
+    },
+    {
+      "path": "datasets/imagenet/README.md",
+      "mode": "100644",
+      "sha256": "18a7fd40474f1ce52d8efcd1b0b104bc868a71df04cef4c833a3fc93b20038b1"
+    },
+    {
+      "path": "datasets/imagenet/dataloader.py",
+      "mode": "100644",
+      "sha256": "6e22a51a521ca5c4ed2b82aebb15af44e14ebae93380d45a897fbac4bb19390f"
+    },
+    {
+      "path": "datasets/imagenet/download.py",
+      "mode": "100644",
+      "sha256": "246e23e8eb1a6044fe0d0d3651397aac8cc358a26604abd340bcfb550dd11c42"
+    },
+    {
+      "path": "datasets/imagenet/evaluator.py",
+      "mode": "100644",
+      "sha256": "d890d7fb7f9a26cf91f2b6c1b6a4112f859f7a6bec28869560df18a7edde9b72"
+    },
+    {
+      "path": "datasets/imagenet/imagenet.yaml",
+      "mode": "100644",
+      "sha256": "71b415244e7aa323746400c93902c27e4d13cf4ceac77cd2a599ad08143ee3b9"
+    },
+    {
+      "path": "datasets/imagenet/imagenet_classes.txt",
+      "mode": "100644",
+      "sha256": "ee4fa67b1dd46919ef87529b70e25bdd1ec9ebd350de3ad426e6640eb70320a1"
+    },
+    {
+      "path": "datasets/imagenet/imagenet_synsets.txt",
+      "mode": "100644",
+      "sha256": "70002b0ff5de60a3a17a82dbfcff291931f96225ddf941ad2e182fc39e183d15"
+    },
+    {
+      "path": "datasets/imagenet/prepare.py",
+      "mode": "100644",
+      "sha256": "1fddfebb7bd2c39dea280bc7d934bcfd12f021a02acd66e6f25d5b61dda8b1b2"
+    },
+    {
+      "path": "datasets/imagenet/score.py",
+      "mode": "100644",
+      "sha256": "2c5dcbbd8ab8770bef6817100d7b11d2aa68e848991871d854b487b6bc2cc375"
+    }
+  ]
+}
