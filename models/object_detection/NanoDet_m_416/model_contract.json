@@ -1,0 +1,128 @@
+{
+  "calibration": {
+    "public_dataset_folder": "coco"
+  },
+  "compile": {
+    "adapter": "qbcompiler-preprocessed.v1",
+    "config_version": "1.0.0",
+    "target_device": "aries-rb"
+  },
+  "evaluation": {
+    "comparison_key": {
+      "kind": "set_path",
+      "value": "coco/val2017/all"
+    },
+    "dataset": "coco",
+    "dataset_code": "../../../datasets/coco",
+    "evaluation_set": "coco/val2017/all",
+    "legacy": false,
+    "onnx": {
+      "comparison_key": {
+        "kind": "set_path",
+        "value": "coco/val2017/all"
+      },
+      "evaluation_set": "coco/val2017/all",
+      "primary": {
+        "map50_95": 0.23494
+      },
+      "quality_protocol": {
+        "benchmark": "coco",
+        "name": "coco-bbox-map",
+        "task": "object_detection",
+        "version": 1
+      },
+      "sample_count": 5000,
+      "secondary": {
+        "map50": 0.3839
+      }
+    },
+    "primary": {
+      "map50_95": 0.23268
+    },
+    "quality_protocol": {
+      "benchmark": "coco",
+      "name": "coco-bbox-map",
+      "task": "object_detection",
+      "version": 1
+    },
+    "recorded_with": null,
+    "sample_count": 5000,
+    "secondary": {
+      "map50": 0.38193
+    },
+    "task": "object_detection"
+  },
+  "export": {
+    "checkpoint_sha256": "1dc2b6381647c9d3bed6fe2db74bdae3e183e41a389e4ef5b9a2b3c5ed89b9d0",
+    "opset": 11,
+    "weights": "https://drive.usercontent.google.com/download?id=1jY-Um2VDDEhuVhluP9lE70rG83eXQYhV&export=download&confirm=t"
+  },
+  "inference": {
+    "params": {
+      "center_offset": 0.5,
+      "conf_thres": 0.05,
+      "iou_thres": 0.6,
+      "max_det": 100,
+      "n_classes": 80,
+      "reg_max": 7,
+      "strides": [
+        8,
+        16,
+        32
+      ]
+    }
+  },
+  "input": {
+    "dtype": "float32",
+    "dynamic_axes": {},
+    "layout": "NCHW",
+    "name": "data",
+    "shape": [
+      1,
+      3,
+      416,
+      416
+    ]
+  },
+  "model": "NanoDet_m_416",
+  "outputs": [
+    {
+      "name": "raw_s8",
+      "semantics": "nanodet-gfl-raw-heads",
+      "shape": [
+        1,
+        112,
+        52,
+        52
+      ]
+    },
+    {
+      "name": "raw_s16",
+      "semantics": "nanodet-gfl-raw-heads",
+      "shape": [
+        1,
+        112,
+        26,
+        26
+      ]
+    },
+    {
+      "name": "raw_s32",
+      "semantics": "nanodet-gfl-raw-heads",
+      "shape": [
+        1,
+        112,
+        13,
+        13
+      ]
+    }
+  ],
+  "preprocessing": {
+    "params": {
+      "keep_ratio": true,
+      "normalization": "imagenet",
+      "size": 416
+    }
+  },
+  "task": "object_detection"
+}

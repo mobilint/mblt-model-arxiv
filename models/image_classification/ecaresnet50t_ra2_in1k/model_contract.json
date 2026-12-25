@@ -1,0 +1,98 @@
+{
+  "calibration": {
+    "public_dataset_folder": "imagenet"
+  },
+  "compile": {
+    "adapter": "qbcompiler-preprocessed.v1",
+    "config_version": "1.0.0",
+    "target_device": "aries-rb"
+  },
+  "evaluation": {
+    "comparison_key": {
+      "kind": "set_path",
+      "value": "imagenet/val/all-50000"
+    },
+    "dataset": "imagenet",
+    "dataset_code": "../../../datasets/imagenet",
+    "legacy": false,
+    "onnx": {
+      "primary": {
+        "top1_accuracy": 0.82368
+      },
+      "sample_count": 50000,
+      "secondary": {
+        "top5_accuracy": 0.9614
+      }
+    },
+    "primary": {
+      "top1_accuracy": 0.81516
+    },
+    "quality_protocol": {
+      "benchmark": "imagenet",
+      "name": "imagenet-top1",
+      "task": "image_classification",
+      "version": 1
+    },
+    "recorded_with": null,
+    "sample_count": 50000,
+    "secondary": {
+      "top5_accuracy": 0.95856
+    },
+    "task": "image_classification"
+  },
+  "export": {
+    "architecture": "ecaresnet50t.ra2_in1k",
+    "checkpoint_sha256": "9c12846cb107f346a37effe14d8c23e8460e8a8dd4c30a97974d6768568b47ae",
+    "opset": 17,
+    "weights": "https://huggingface.co/timm/ecaresnet50t.ra2_in1k/resolve/6875a28e2b3790b9b9552d228103444c81d9a837/model.safetensors"
+  },
+  "inference": {
+    "params": {
+      "topk": 5
+    }
+  },
+  "input": {
+    "dtype": "float32",
+    "dynamic_axes": {},
+    "layout": "NCHW",
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ]
+  },
+  "model": "ecaresnet50t_ra2_in1k",
+  "outputs": [
+    {
+      "name": "logits",
+      "semantics": "class-logits",
+      "shape": [
+        1,
+        1000
+      ]
+    }
+  ],
+  "preprocessing": {
+    "params": {
+      "crop": [
+        320,
+        320
+      ],
+      "interpolation": "bicubic",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "resize_shorter_side": 336,
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  },
+  "task": "image_classification"
+}

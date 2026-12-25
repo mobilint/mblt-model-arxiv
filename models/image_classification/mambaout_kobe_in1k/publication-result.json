@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T17:09:11.503748Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.8086,
+    "floating_score": 0.81058,
+    "run_id": "20261205T111608Z-da704f6c"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/mambaout_kobe_in1k",
+    "path": "aries-rb/mambaout_kobe_in1k.mxq",
+    "sha256": "2b8b8cb7450b5261a2393eb8754b3ced5995f96ab88beafc8ec82e0c705aef47"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "ad0fb247fe14735a00881f54cb39fe206a2813bf0aa9c5ec8f0ff074eb35db9c"
+  }
+}

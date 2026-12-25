@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T20:07:33.222316Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.82972,
+    "floating_score": 0.83138,
+    "run_id": "20261205T111608Z-127e8078"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/xception65p_ra3_in1k",
+    "path": "aries-rb/xception65p_ra3_in1k.mxq",
+    "sha256": "9102a9aef2d17c853942e5d4ea34431997f80e5e4f768e0efaf0a521dcf84b04"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "a0fa585eab145a4bd127ba775bf0f08eb2c438c882b4007235d1acd83c8cb498"
+  }
+}

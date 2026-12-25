@@ -1,0 +1,535 @@
+{
+  "dataset": "coco",
+  "expected_sample_count": 128,
+  "layout": {
+    "adapter": "flat-directory.v1",
+    "image_suffixes": [
+      ".jpg",
+      ".jpeg"
+    ]
+  },
+  "profile": "train2017/seed0-128",
+  "selection": {
+    "adapter": "fixed-files.v1",
+    "files": [
+      {
+        "name": "train2017/000000544826.jpg",
+        "sha256": "6cd022e856a39bec4aa070de5366a3800fd44b62748b5b856a0ab5158126034e"
+      },
+      {
+        "name": "train2017/000000248956.jpg",
+        "sha256": "8d1370541d48f7fc245a308e0ef4973c534ed48f2e1d30315160b30126b0a293"
+      },
+      {
+        "name": "train2017/000000488553.jpg",
+        "sha256": "67c8f16fcdc6cce5e4b5327c530ddeeffb0ab7e59c76f7a5e25dce462ac6c764"
+      },
+      {
+        "name": "train2017/000000574211.jpg",
+        "sha256": "0ef4fa7554ebef3c023864f9dd8af3a2e2c4c02a21450e58778920edf250e855"
+      },
+      {
+        "name": "train2017/000000271934.jpg",
+        "sha256": "9fd583f55f6b6bc26c625ef75e56cb1dce85b2b62bb230a17faa45a122d652b9"
+      },
+      {
+        "name": "train2017/000000026129.jpg",
+        "sha256": "ebb9eaef6bd7c7d4c0c414b763244e29d61f3637917cbeec79c5022059f46b01"
+      },
+      {
+        "name": "train2017/000000166750.jpg",
+        "sha256": "00579b467d21333450add26c162becff7460ccdafcf88a782025bc4c422e09ca"
+      },
+      {
+        "name": "train2017/000000329903.jpg",
+        "sha256": "84709aed287a1f14417de1e1203b9d37d002758e1b2ea217c1c4f01c0ffcefff"
+      },
+      {
+        "name": "train2017/000000313768.jpg",
+        "sha256": "6e2f3a32e7001fdf50650d96bc70015a11f22f8a1b817371becc37c88bcc102c"
+      },
+      {
+        "name": "train2017/000000261696.jpg",
+        "sha256": "a08ea98fd050d95a0bd7249654c9ee2147b740e42a4c8e3dfff13514c938ccb2"
+      },
+      {
+        "name": "train2017/000000505288.jpg",
+        "sha256": "56fc2f7bb76ef6483a1ca894f2e520f301880002c5a638885cf1c52533a24ab2"
+      },
+      {
+        "name": "train2017/000000535355.jpg",
+        "sha256": "f86c097429f13db54b9bc2cca876a8d7e6ea9122a2b9fccf3366d47628d54884"
+      },
+      {
+        "name": "train2017/000000195725.jpg",
+        "sha256": "1ffa83f56b3848d9a63f3fb6bede4a6ec11f1a4b34e5a84e8374878cd9ad588d"
+      },
+      {
+        "name": "train2017/000000307847.jpg",
+        "sha256": "feef4e8b994446f8230ae7945fd4901751748e5a3181c19079c121d9c363ae15"
+      },
+      {
+        "name": "train2017/000000231240.jpg",
+        "sha256": "b8d456c1d5f9c714b08f34866c9c4dfe4b17a659052ae038d887145fc0ccc167"
+      },
+      {
+        "name": "train2017/000000375826.jpg",
+        "sha256": "54ba536793f67736629743d4ec964bf6fe6ba9350b8d3df912c724ebe5de9192"
+      },
+      {
+        "name": "train2017/000000575060.jpg",
+        "sha256": "a4c902b48cfd5d085bf195eb31cb4fda36c9b71017400274e2dc613995e0dd92"
+      },
+      {
+        "name": "train2017/000000140322.jpg",
+        "sha256": "185d204ca591d7aefc9ab1ec46e244c140edc6076de99abc6101173d8d85cc2f"
+      },
+      {
+        "name": "train2017/000000325710.jpg",
+        "sha256": "a56de975df0a3f947f9acc729aee55b0e621ac2b029a1f9f41f85b5945ecc519"
+      },
+      {
+        "name": "train2017/000000089820.jpg",
+        "sha256": "93ffd9a869f54573aaa2aae58da6242422d8176a2650f5cf55328b06dace0e47"
+      },
+      {
+        "name": "train2017/000000181885.jpg",
+        "sha256": "441e277060cda07e1fef7278534f1f36b07211b607982c67a94f2ae7ecd2c174"
+      },
+      {
+        "name": "train2017/000000090125.jpg",
+        "sha256": "ace4e8ee1faba83abfdc231a028ae628d2dced0d04f65c3d8ee80b0992835f63"
+      },
+      {
+        "name": "train2017/000000487244.jpg",
+        "sha256": "e824da2efe9acef138c75d8c52da2529313a6ef9f993d2437af2096b0dbd3ab1"
+      },
+      {
+        "name": "train2017/000000060959.jpg",
+        "sha256": "395420196e459f1038ce5fa6b80cce2bc51c6b647425cef24d9bbd481e0b00d9"
+      },
+      {
+        "name": "train2017/000000398493.jpg",
+        "sha256": "41fa974f8409db2618958b835405afe16157ae79ed87ddfbc1bd1e437ed93330"
+      },
+      {
+        "name": "train2017/000000515719.jpg",
+        "sha256": "c149f41dd7b23b6cc8c11c6e4331bd07febfd44a1cc43d660299d60a64332531"
+      },
+      {
+        "name": "train2017/000000161060.jpg",
+        "sha256": "85d8069ace6cba1338f16557192e624973b89649e7c7991c52baabb60f6019d8"
+      },
+      {
+        "name": "train2017/000000343257.jpg",
+        "sha256": "cb00563c5df1497c8b83639854e2253d8b44043696cfb4074ef39b1b8dda34a3"
+      },
+      {
+        "name": "train2017/000000454751.jpg",
+        "sha256": "77dcadbf1c25a73e0dd5d903d775b83533162ad8f7107cbf7d9a61139330aef7"
+      },
+      {
+        "name": "train2017/000000522579.jpg",
+        "sha256": "4643b64c79c54bd1f92f2a68be88ba43f8559368c0a353a6680286e5a07a9402"
+      },
+      {
+        "name": "train2017/000000387849.jpg",
+        "sha256": "e658c24636b4609433b7a29e0a60caacba9a583d8c4ac1b155ad9fc748ab5852"
+      },
+      {
+        "name": "train2017/000000581731.jpg",
+        "sha256": "05b37c0690221bf3bb6cd99939914ca6db455ee5a71955ab9a9cbe895f026a07"
+      },
+      {
+        "name": "train2017/000000094625.jpg",
+        "sha256": "129cfae034468e6b0d51f961d75fd7991177b946fe071212bb354573f0da56d5"
+      },
+      {
+        "name": "train2017/000000200311.jpg",
+        "sha256": "a9bf676aa35cbcf6b4fabd7150b7f12430c3bc1c2864bba943c95794437d82e4"
+      },
+      {
+        "name": "train2017/000000063486.jpg",
+        "sha256": "d0c6cf498fef637663f37dbad3f8856407876834c6a0584f73fe9e903ba1a96a"
+      },
+      {
+        "name": "train2017/000000470487.jpg",
+        "sha256": "05ff35bb0047d24f9d1ff6f12cf14551ec244e0ff57e5df8fa6917087aab1e36"
+      },
+      {
+        "name": "train2017/000000047225.jpg",
+        "sha256": "c8f7b482849f7d59022bb5d2d62dd97af98f075328997ba62f5fad997f53d4eb"
+      },
+      {
+        "name": "train2017/000000579438.jpg",
+        "sha256": "e727417e032f1784a57a2635472fb608d735ee6fc4b97650702ac96c47bdf30e"
+      },
+      {
+        "name": "train2017/000000548979.jpg",
+        "sha256": "3856bd4c5098ada1e64a4c4e58850cea1430509fb35c3c7187ebcfa7bf2d1402"
+      },
+      {
+        "name": "train2017/000000440783.jpg",
+        "sha256": "5490cd1bf393c25bb612f5a2e37c4ecf0f6ba6987585afcc7f5a4a7ea925e96c"
+      },
+      {
+        "name": "train2017/000000213181.jpg",
+        "sha256": "dcabd1ee11969b4a436e3427eab71f594df483597088fc0037af06c6c027bcba"
+      },
+      {
+        "name": "train2017/000000304973.jpg",
+        "sha256": "5b0582b6fed60a8fca0d03f121b9d6769b5edd55850a34aabd5eb0f3e0a59241"
+      },
+      {
+        "name": "train2017/000000360660.jpg",
+        "sha256": "201d58a243813ddc4906d656494f2cd3000f8c8faf96996f8a184fb26ed3a98a"
+      },
+      {
+        "name": "train2017/000000064704.jpg",
+        "sha256": "fc5395a4a99652c870a2c4025f3e035a95583399aa2ddd91fb64ada91528f270"
+      },
+      {
+        "name": "train2017/000000228461.jpg",
+        "sha256": "8aa107a2b87e227d05706de4d1e7148da168685e050b4c83e9a0b1718a016361"
+      },
+      {
+        "name": "train2017/000000280823.jpg",
+        "sha256": "82fad25b656652f74edabb5ae9fec9c7122d6a1ec40a1e745c66e719ea761c20"
+      },
+      {
+        "name": "train2017/000000204311.jpg",
+        "sha256": "b376b978c4755b612b212ebbe6c4b54fc40290e798f452bad15853725b8fd570"
+      },
+      {
+        "name": "train2017/000000393593.jpg",
+        "sha256": "d7da01661dd64cae4e9aec70ff838f515db9da2ab938c2af84db4256b3493b5f"
+      },
+      {
+        "name": "train2017/000000412356.jpg",
+        "sha256": "1f4be73af5650986bc2e5380b1864944cc3d47e44df0031a9eaf587bfd8539f9"
+      },
+      {
+        "name": "train2017/000000131494.jpg",
+        "sha256": "b3d0d2cf5ac5239f43abefe3740e50ad34045b38e65d45cb5b3bf3babc8a584c"
+      },
+      {
+        "name": "train2017/000000356091.jpg",
+        "sha256": "33931ad27993f4a4f9b084bf1fe6af581ef67bbe373b0275c341ba41cfa7aea9"
+      },
+      {
+        "name": "train2017/000000308103.jpg",
+        "sha256": "75c7aa3ba005c657c574031b529b730bf803036338292c6dd741df8e9412045b"
+      },
+      {
+        "name": "train2017/000000286001.jpg",
+        "sha256": "87946b1975e6cb7b34d00d100d234dbbc0148a89e8db201a659555236bc8072d"
+      },
+      {
+        "name": "train2017/000000558436.jpg",
+        "sha256": "fea88d9c812eae170b9037ea5c949fa72c409734bcd158006d3bd859d4f26895"
+      },
+      {
+        "name": "train2017/000000335955.jpg",
+        "sha256": "778e53842ad30d7ba211a8383b531f3b0a7cd9a2dfed751470fc7c22836e8e34"
+      },
+      {
+        "name": "train2017/000000167743.jpg",
+        "sha256": "3f150edcef8e0613d1edab17752cdf09ba7f3009d64076ca514b69f9a6247cba"
+      },
+      {
+        "name": "train2017/000000039844.jpg",
+        "sha256": "27c7ea0b7ee04e17833040d61f276e7b4785c2033fb324ba3018590b93627716"
+      },
+      {
+        "name": "train2017/000000519319.jpg",
+        "sha256": "c9553a1a12e4874c1d959bb3026d7317fd3535b6965da0c92453931c57c71dbe"
+      },
+      {
+        "name": "train2017/000000353716.jpg",
+        "sha256": "70e1b3df64a035b156d9ac140358e99f4fb482d5716391015f9b6b5b592b17a1"
+      },
+      {
+        "name": "train2017/000000009287.jpg",
+        "sha256": "f184aaadcc4d58d958b003ada2ae76eac97a1ed4ec8e632667e8ac7deb0d50d1"
+      },
+      {
+        "name": "train2017/000000059870.jpg",
+        "sha256": "4960ec8ae73c31f0d54ecea387deed579709a8d53f8a552a2ef9e55170dd1a2b"
+      },
+      {
+        "name": "train2017/000000463913.jpg",
+        "sha256": "8228630f71b9c84e33d6577a33dfc41569fa6851984a3640bec028da6105f05c"
+      },
+      {
+        "name": "train2017/000000542060.jpg",
+        "sha256": "1893cc0ed3bb6854342386ae7ef63593f44acd9b959041605cdcc703e8688cf9"
+      },
+      {
+        "name": "train2017/000000257690.jpg",
+        "sha256": "6b166a33fa39438286787113b27415fcdfb15972a936921d7cb7c56ed126cefb"
+      },
+      {
+        "name": "train2017/000000457868.jpg",
+        "sha256": "1d4009ad2eb966aa3af7e6bd08ea30ac5ed4323d38e66a0a62df5144f92fb769"
+      },
+      {
+        "name": "train2017/000000532247.jpg",
+        "sha256": "a441daae01ed64480f3d70fb02f0381f7816d3bca5bbabcfb723e2784c4598b2"
+      },
+      {
+        "name": "train2017/000000506061.jpg",
+        "sha256": "864843174307a743eb86ea9bc78895dc701362923d1b5dec6bd9c2df30bd1ee1"
+      },
+      {
+        "name": "train2017/000000430555.jpg",
+        "sha256": "a27f7030afbe9daeef50b59e09d08430ec493267154c9db967e2294d660769b4"
+      },
+      {
+        "name": "train2017/000000402668.jpg",
+        "sha256": "228a6214d7b5969153e831ac2a9bee6676bc2df55a100467ee3d04653554e3b3"
+      },
+      {
+        "name": "train2017/000000000731.jpg",
+        "sha256": "92345aaec1fc8045268c92fbefc7c4e21f0175a3af711f849f353be8615e7e4f"
+      },
+      {
+        "name": "train2017/000000394210.jpg",
+        "sha256": "ce63d2a8b4a33282d0611d8d6770bc6ea9e2493a32732c9ba471ea1af927b88b"
+      },
+      {
+        "name": "train2017/000000318594.jpg",
+        "sha256": "9b793e9069c9f93d569172e88354b0d2c8b7143c398d67b8ab62689eb3a25c0d"
+      },
+      {
+        "name": "train2017/000000534259.jpg",
+        "sha256": "cc8c0b7c3b814e083eaf35d270dea6cce517417b420f3c965fa2e45cd9d48925"
+      },
+      {
+        "name": "train2017/000000559935.jpg",
+        "sha256": "942aaf04c236416708c34f601a7230f020d4bc6371b05dcf46e14f61a53f4f9f"
+      },
+      {
+        "name": "train2017/000000215134.jpg",
+        "sha256": "44d2aa307f22feb199fe9bf969f16f597d679d5c389e4406beee33f7a9ba2d1a"
+      },
+      {
+        "name": "train2017/000000157016.jpg",
+        "sha256": "e6bf2b3ac4ffbcebeb76deebd55e53a74b21b6da658b213f27d37eca6337d78b"
+      },
+      {
+        "name": "train2017/000000470798.jpg",
+        "sha256": "3b5db2cf803d6bb03219ad04a331d593751a395cd05e8d13055071f00296a230"
+      },
+      {
+        "name": "train2017/000000209931.jpg",
+        "sha256": "d9dd6fafbcb30103819f73169545c057a712bc9390a1cb760d65bea09f0a29d2"
+      },
+      {
+        "name": "train2017/000000453644.jpg",
+        "sha256": "f627ba9b1fcd27422e85b1e5ad8d5da9681f7de1a0505326f16e486170b96bd1"
+      },
+      {
+        "name": "train2017/000000561616.jpg",
+        "sha256": "fc81cbbbced87a4f8cc1d0345b3753b40bfd275bf58b6f961a0ab46760adf9d7"
+      },
+      {
+        "name": "train2017/000000040335.jpg",
+        "sha256": "85aef4161477f14c24c69db02e648c7d731769c94d73dc4c92301cbfcc884b00"
+      },
+      {
+        "name": "train2017/000000122982.jpg",
+        "sha256": "f8c60f085228113a36f5cdbd0a5182464889e646fd80ffcbefe8de0f4957e314"
+      },
+      {
+        "name": "train2017/000000365458.jpg",
+        "sha256": "683ecb70d867b8887cd6fc17d414ba8f4efd3676bf9f619211e662acdff487c9"
+      },
+      {
+        "name": "train2017/000000142510.jpg",
+        "sha256": "fc8a722a877f23134b70ccacadcf3f19640f9af74ddb728feabd788b640ca850"
+      },
+      {
+        "name": "train2017/000000153481.jpg",
+        "sha256": "6ec57a233b9daca929e8d1d4833ff601fcc56a03c2ce72cb97a6f6e0f728c060"
+      },
+      {
+        "name": "train2017/000000518199.jpg",
+        "sha256": "ebd9b793317548c3b2505e2b806910594ddd77e96103048bbf9c527e0961fc3d"
+      },
+      {
+        "name": "train2017/000000091902.jpg",
+        "sha256": "a0b86c676a80a11f3bff1f19edb860e62cfbebfd2b9e440d0177df58f519051b"
+      },
+      {
+        "name": "train2017/000000518110.jpg",
+        "sha256": "726396a6bb4eae2a72898866498ecd942a75ecf89c5dbe90d7829e796aa020bf"
+      },
+      {
+        "name": "train2017/000000350067.jpg",
+        "sha256": "df8a18e0d14ab180e7d73f73b915b65deebac2fce4ae142f0430c960dc98921e"
+      },
+      {
+        "name": "train2017/000000289382.jpg",
+        "sha256": "3990acbb1d5a9d7eedd284fcfdac159edb3260cbb61d422270f3aaaaba42a439"
+      },
+      {
+        "name": "train2017/000000058554.jpg",
+        "sha256": "1fd442b14612a5db231ca4414627a33801edc69f82d2498367af28342abe0d6d"
+      },
+      {
+        "name": "train2017/000000051550.jpg",
+        "sha256": "330a18d87e12d8899e5429a7fed4c46e4a55c6700a5d456f362191300e4a229a"
+      },
+      {
+        "name": "train2017/000000206757.jpg",
+        "sha256": "a442c76611c1c1ad8cd4bf1eed3907e38e8412b8a3fda1a1dbe2815b75122e00"
+      },
+      {
+        "name": "train2017/000000564459.jpg",
+        "sha256": "78425605030ca4ef59fe27b7d2854bcc6b5792a5fbfc391d14c436265dcb3c86"
+      },
+      {
+        "name": "train2017/000000327735.jpg",
+        "sha256": "ab2247c0261a090c1bec5c09e8d61121adf39b6cf84f0d1219e69edf25f63484"
+      },
+      {
+        "name": "train2017/000000315812.jpg",
+        "sha256": "f0fc17656eccab02ecb701800d898f6d52fadbd164eaca513d723a205fb93aac"
+      },
+      {
+        "name": "train2017/000000070014.jpg",
+        "sha256": "cffe1718ef033ca99ff2f5272c4a7bfc0dddcea0d7cc564826d127f0a07a3679"
+      },
+      {
+        "name": "train2017/000000194438.jpg",
+        "sha256": "c7139073fd175c5230eb39e555b90a187829437a543e2704a8387a5eeebce497"
+      },
+      {
+        "name": "train2017/000000355291.jpg",
+        "sha256": "59784f91bb7aa1836b8ea534af328fbd717faf70797c25c1ca692922c5a0dfb3"
+      },
+      {
+        "name": "train2017/000000187765.jpg",
+        "sha256": "816c56e96804c907599b5c609a1c285d154142f81567aa4d1eedd6f16f7b1a89"
+      },
+      {
+        "name": "train2017/000000455614.jpg",
+        "sha256": "f5f8ead6c68852ebc7d80897f3f91d97dd469f27717564eb10b9e1e08bd3524e"
+      },
+      {
+        "name": "train2017/000000080385.jpg",
+        "sha256": "1c68d31fad827bb9b3035e1467259381ed096cae22441636cb1d59b6acce3546"
+      },
+      {
+        "name": "train2017/000000352861.jpg",
+        "sha256": "0408aa9c4e2f9b1b97d743d02b6f81f79a9fb63b312bd5d1af00d71d76d282e1"
+      },
+      {
+        "name": "train2017/000000214856.jpg",
+        "sha256": "e19c63b32d305d81f8a80456e0460835873b820b051a987af02baa770d7c9cf0"
+      },
+      {
+        "name": "train2017/000000525405.jpg",
+        "sha256": "456335e328cc85b9c90bb2123a6a9cbca3abd9d532d00465290b4e0d1e803345"
+      },
+      {
+        "name": "train2017/000000348299.jpg",
+        "sha256": "adbf6918b2c31cb2aa26e9f078e824747c62fbf3185d104989e97ab9b83c8bc5"
+      },
+      {
+        "name": "train2017/000000130637.jpg",
+        "sha256": "09e15ae39cb40e8d2f14c691c676cd50ab6fc9d5bd17a18871faf22b07d82ee4"
+      },
+      {
+        "name": "train2017/000000515729.jpg",
+        "sha256": "3882e1b710e7d045333faa6a7d9c2f8319f4286ca9528a1e50a082a116ba1bfa"
+      },
+      {
+        "name": "train2017/000000388616.jpg",
+        "sha256": "eba24d3e6a387b6f1cb28ed6418dd5e71a43c1d830a65f1b0c7183ab2740d2e9"
+      },
+      {
+        "name": "train2017/000000352734.jpg",
+        "sha256": "567de5583987b24083e0db2ac3253ebbb42100f1ff249d6684b5194ec604165e"
+      },
+      {
+        "name": "train2017/000000378659.jpg",
+        "sha256": "2a4466ec4957b7f35d78f433d75ad53d3921fbcee410670cf89fe60824da725d"
+      },
+      {
+        "name": "train2017/000000185591.jpg",
+        "sha256": "47cf56d9758e02dad69d2a15569ef03241432d25ced0b96ddd386d81cf3da2a3"
+      },
+      {
+        "name": "train2017/000000287434.jpg",
+        "sha256": "6b137dd35501a91110bbab40128f63aff629dff01eef6983a25ad4a75a078109"
+      },
+      {
+        "name": "train2017/000000058800.jpg",
+        "sha256": "2a3474df1d673257ada7c4ee370485264f8973a0f361512a8eff052692cc22cf"
+      },
+      {
+        "name": "train2017/000000384173.jpg",
+        "sha256": "bf8414e60f611a18edd71c4dbc07aba1c0002010b4111089c279911c8b411ab6"
+      },
+      {
+        "name": "train2017/000000514731.jpg",
+        "sha256": "9aac34d3ba0daf77854de667af67c4b3b04b887f586654c4613b13eb9c16861b"
+      },
+      {
+        "name": "train2017/000000248767.jpg",
+        "sha256": "726e06fde1e95fe6f1bcb53bdf915105409995ddd27982cf4761f5de7ca2894f"
+      },
+      {
+        "name": "train2017/000000204863.jpg",
+        "sha256": "181e217c45e2fe5a03b5a8b1c5f76176c77530a831b336c3dce967c82b587b5d"
+      },
+      {
+        "name": "train2017/000000370741.jpg",
+        "sha256": "9feeabd2056a991762c03dfb956c882584c775cf2f38573279844e2e53f1a77f"
+      },
+      {
+        "name": "train2017/000000155806.jpg",
+        "sha256": "b0cd67cfef1b32d1f4c98997de2a7146607690ee9946829de3fe86f0c08309ce"
+      },
+      {
+        "name": "train2017/000000187324.jpg",
+        "sha256": "16543f487d5e53c830e21bef0b330a1fb217f12c92af468876cc987ec306cb30"
+      },
+      {
+        "name": "train2017/000000118320.jpg",
+        "sha256": "fea4a7777c01afa7cd625d5618808783d3ae1bd4964f4a9e23f7979eac1e6b44"
+      },
+      {
+        "name": "train2017/000000121876.jpg",
+        "sha256": "0f4d6435ee022fcb76368286525956bbfbca0db9d7b35de2016fd584498ca863"
+      },
+      {
+        "name": "train2017/000000530117.jpg",
+        "sha256": "fa1dd8e051fb8a384f53e31bbeec79cce02f235d3ae195f30c8594d09f38a3d7"
+      },
+      {
+        "name": "train2017/000000120088.jpg",
+        "sha256": "422c8b3a57d8bd95d78a622e253a33c8eb47a22018b06256c1bfbf514d5d96fe"
+      },
+      {
+        "name": "train2017/000000021365.jpg",
+        "sha256": "d8de0ba6e7698e8499c4b3b8c5bce04e0a4d1f9692336c75c23d40a2098f00bd"
+      },
+      {
+        "name": "train2017/000000394841.jpg",
+        "sha256": "ef3b4f33e622ba1d4ed7f6931d06bb0d125d9853b4f3152804b252106536152e"
+      },
+      {
+        "name": "train2017/000000422982.jpg",
+        "sha256": "845e5e2283348a5cbf8da640b7e1fdf0e9bb98b17794fbb012fc64661169e5ef"
+      }
+    ],
+    "sample_size": 128,
+    "seed": 0
+  },
+  "source": {
+    "description": "Licensed original coco source images for coco/train2017/seed0-128",
+    "redistributable": false
+  }
+}

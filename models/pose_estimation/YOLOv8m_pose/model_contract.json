@@ -1,0 +1,101 @@
+{
+  "calibration": {
+    "public_dataset_folder": "coco"
+  },
+  "compile": {
+    "config_version": "1.0.0",
+    "target_device": "aries-rb"
+  },
+  "evaluation": {
+    "comparison_key": {
+      "kind": "set_path",
+      "value": "coco/val2017/all"
+    },
+    "dataset": "coco",
+    "dataset_code": "../../../datasets/coco",
+    "evaluation_set": "coco/val2017/all",
+    "legacy": false,
+    "onnx": {
+      "comparison_key": {
+        "kind": "set_path",
+        "value": "coco/val2017/all"
+      },
+      "evaluation_set": "coco/val2017/all",
+      "primary": {
+        "map50_95": 0.64497
+      },
+      "quality_protocol": {
+        "benchmark": "coco",
+        "name": "coco-keypoint-map",
+        "task": "pose_estimation",
+        "version": 1
+      },
+      "sample_count": 5000,
+      "secondary": {
+        "map50": 0.88025
+      }
+    },
+    "primary": {
+      "map50_95": 0.63688
+    },
+    "quality_protocol": {
+      "benchmark": "coco",
+      "name": "coco-keypoint-map",
+      "task": "pose_estimation",
+      "version": 1
+    },
+    "recorded_with": null,
+    "sample_count": 5000,
+    "secondary": {
+      "map50": 0.88106
+    },
+    "task": "pose_estimation"
+  },
+  "export": {
+    "opset": 17,
+    "weights": "yolov8m-pose.pt"
+  },
+  "inference": {
+    "params": {
+      "conf_thres": 0.001,
+      "iou_thres": 0.7,
+      "n_extra": 51,
+      "reg_max": 16
+    }
+  },
+  "input": {
+    "dtype": "float32",
+    "dynamic_axes": {
+      "input": {
+        "0": "batch"
+      }
+    },
+    "layout": "NCHW",
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      640,
+      640
+    ]
+  },
+  "model": "YOLOv8m_pose",
+  "outputs": [
+    {
+      "name": "output0",
+      "semantics": "yolo-pose-heads",
+      "shape": null
+    }
+  ],
+  "preprocessing": {
+    "params": {
+      "pad_value": 114,
+      "scale": 255,
+      "size": [
+        640,
+        640
+      ]
+    }
+  },
+  "task": "pose_estimation"
+}

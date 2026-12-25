@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T20:07:24.997824Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "hard_ap",
+    "evaluation_set": "widerface/val/all-3226",
+    "score": 0.49927,
+    "floating_score": 0.50219,
+    "run_id": "20261205T101741Z-ab187620"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/ULFG_Slim_640",
+    "path": "aries-rb/ulfg_slim_640.mxq",
+    "sha256": "4a0e69c2cd47bb9edcd338feb7b809292ddbc033d8ef826017c99e744b2964bc"
+  },
+  "code": {
+    "group_key": "c43302b38a77863050596f955c76671a8138f30486e0438615084534c40f72ee",
+    "content_sha256": "9ab44f419ff58c566474fbb8e3bc6d653f4cc56cc783b5bb7d3d92d72b73c611"
+  }
+}

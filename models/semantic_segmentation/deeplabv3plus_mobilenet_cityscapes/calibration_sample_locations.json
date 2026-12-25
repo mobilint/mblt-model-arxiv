@@ -1,0 +1,398 @@
+{
+  "allowed_image_root_relative_paths": [
+    "leftImg8bit/train",
+    "train/images"
+  ],
+  "kind": "calibration-sample-locations",
+  "locations_by_name": {
+    "aachen/aachen_000004_000019_leftImg8bit.png": {
+      "image_relative_path": "aachen/aachen_000004_000019_leftImg8bit.png"
+    },
+    "aachen/aachen_000057_000019_leftImg8bit.png": {
+      "image_relative_path": "aachen/aachen_000057_000019_leftImg8bit.png"
+    },
+    "aachen/aachen_000135_000019_leftImg8bit.png": {
+      "image_relative_path": "aachen/aachen_000135_000019_leftImg8bit.png"
+    },
+    "aachen/aachen_000158_000019_leftImg8bit.png": {
+      "image_relative_path": "aachen/aachen_000158_000019_leftImg8bit.png"
+    },
+    "aachen/aachen_000165_000019_leftImg8bit.png": {
+      "image_relative_path": "aachen/aachen_000165_000019_leftImg8bit.png"
+    },
+    "bochum/bochum_000000_031687_leftImg8bit.png": {
+      "image_relative_path": "bochum/bochum_000000_031687_leftImg8bit.png"
+    },
+    "bochum/bochum_000000_032169_leftImg8bit.png": {
+      "image_relative_path": "bochum/bochum_000000_032169_leftImg8bit.png"
+    },
+    "bremen/bremen_000012_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000012_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000032_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000032_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000058_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000058_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000059_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000059_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000097_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000097_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000103_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000103_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000105_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000105_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000112_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000112_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000118_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000118_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000134_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000134_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000142_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000142_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000176_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000176_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000241_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000241_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000263_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000263_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000300_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000300_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000302_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000302_000019_leftImg8bit.png"
+    },
+    "bremen/bremen_000313_000019_leftImg8bit.png": {
+      "image_relative_path": "bremen/bremen_000313_000019_leftImg8bit.png"
+    },
+    "cologne/cologne_000015_000019_leftImg8bit.png": {
+      "image_relative_path": "cologne/cologne_000015_000019_leftImg8bit.png"
+    },
+    "cologne/cologne_000026_000019_leftImg8bit.png": {
+      "image_relative_path": "cologne/cologne_000026_000019_leftImg8bit.png"
+    },
+    "darmstadt/darmstadt_000013_000019_leftImg8bit.png": {
+      "image_relative_path": "darmstadt/darmstadt_000013_000019_leftImg8bit.png"
+    },
+    "darmstadt/darmstadt_000024_000019_leftImg8bit.png": {
+      "image_relative_path": "darmstadt/darmstadt_000024_000019_leftImg8bit.png"
+    },
+    "darmstadt/darmstadt_000035_000019_leftImg8bit.png": {
+      "image_relative_path": "darmstadt/darmstadt_000035_000019_leftImg8bit.png"
+    },
+    "darmstadt/darmstadt_000042_000019_leftImg8bit.png": {
+      "image_relative_path": "darmstadt/darmstadt_000042_000019_leftImg8bit.png"
+    },
+    "dusseldorf/dusseldorf_000007_000019_leftImg8bit.png": {
+      "image_relative_path": "dusseldorf/dusseldorf_000007_000019_leftImg8bit.png"
+    },
+    "dusseldorf/dusseldorf_000012_000019_leftImg8bit.png": {
+      "image_relative_path": "dusseldorf/dusseldorf_000012_000019_leftImg8bit.png"
+    },
+    "dusseldorf/dusseldorf_000056_000019_leftImg8bit.png": {
+      "image_relative_path": "dusseldorf/dusseldorf_000056_000019_leftImg8bit.png"
+    },
+    "dusseldorf/dusseldorf_000069_000019_leftImg8bit.png": {
+      "image_relative_path": "dusseldorf/dusseldorf_000069_000019_leftImg8bit.png"
+    },
+    "dusseldorf/dusseldorf_000083_000019_leftImg8bit.png": {
+      "image_relative_path": "dusseldorf/dusseldorf_000083_000019_leftImg8bit.png"
+    },
+    "dusseldorf/dusseldorf_000139_000019_leftImg8bit.png": {
+      "image_relative_path": "dusseldorf/dusseldorf_000139_000019_leftImg8bit.png"
+    },
+    "dusseldorf/dusseldorf_000152_000019_leftImg8bit.png": {
+      "image_relative_path": "dusseldorf/dusseldorf_000152_000019_leftImg8bit.png"
+    },
+    "dusseldorf/dusseldorf_000166_000019_leftImg8bit.png": {
+      "image_relative_path": "dusseldorf/dusseldorf_000166_000019_leftImg8bit.png"
+    },
+    "dusseldorf/dusseldorf_000174_000019_leftImg8bit.png": {
+      "image_relative_path": "dusseldorf/dusseldorf_000174_000019_leftImg8bit.png"
+    },
+    "dusseldorf/dusseldorf_000201_000019_leftImg8bit.png": {
+      "image_relative_path": "dusseldorf/dusseldorf_000201_000019_leftImg8bit.png"
+    },
+    "erfurt/erfurt_000014_000019_leftImg8bit.png": {
+      "image_relative_path": "erfurt/erfurt_000014_000019_leftImg8bit.png"
+    },
+    "erfurt/erfurt_000019_000019_leftImg8bit.png": {
+      "image_relative_path": "erfurt/erfurt_000019_000019_leftImg8bit.png"
+    },
+    "erfurt/erfurt_000020_000019_leftImg8bit.png": {
+      "image_relative_path": "erfurt/erfurt_000020_000019_leftImg8bit.png"
+    },
+    "erfurt/erfurt_000081_000019_leftImg8bit.png": {
+      "image_relative_path": "erfurt/erfurt_000081_000019_leftImg8bit.png"
+    },
+    "erfurt/erfurt_000082_000019_leftImg8bit.png": {
+      "image_relative_path": "erfurt/erfurt_000082_000019_leftImg8bit.png"
+    },
+    "erfurt/erfurt_000108_000019_leftImg8bit.png": {
+      "image_relative_path": "erfurt/erfurt_000108_000019_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_018592_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_018592_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_024251_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_024251_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_026675_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_026675_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_045437_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_045437_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_047057_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_047057_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_057487_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_057487_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_066706_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_066706_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_067338_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_067338_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_071150_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_071150_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_078842_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_078842_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_086636_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_086636_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_089696_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_089696_leftImg8bit.png"
+    },
+    "hamburg/hamburg_000000_090742_leftImg8bit.png": {
+      "image_relative_path": "hamburg/hamburg_000000_090742_leftImg8bit.png"
+    },
+    "hanover/hanover_000000_016558_leftImg8bit.png": {
+      "image_relative_path": "hanover/hanover_000000_016558_leftImg8bit.png"
+    },
+    "hanover/hanover_000000_023239_leftImg8bit.png": {
+      "image_relative_path": "hanover/hanover_000000_023239_leftImg8bit.png"
+    },
+    "hanover/hanover_000000_023881_leftImg8bit.png": {
+      "image_relative_path": "hanover/hanover_000000_023881_leftImg8bit.png"
+    },
+    "hanover/hanover_000000_051842_leftImg8bit.png": {
+      "image_relative_path": "hanover/hanover_000000_051842_leftImg8bit.png"
+    },
+    "hanover/hanover_000000_052013_leftImg8bit.png": {
+      "image_relative_path": "hanover/hanover_000000_052013_leftImg8bit.png"
+    },
+    "jena/jena_000003_000019_leftImg8bit.png": {
+      "image_relative_path": "jena/jena_000003_000019_leftImg8bit.png"
+    },
+    "jena/jena_000034_000019_leftImg8bit.png": {
+      "image_relative_path": "jena/jena_000034_000019_leftImg8bit.png"
+    },
+    "jena/jena_000059_000019_leftImg8bit.png": {
+      "image_relative_path": "jena/jena_000059_000019_leftImg8bit.png"
+    },
+    "jena/jena_000118_000019_leftImg8bit.png": {
+      "image_relative_path": "jena/jena_000118_000019_leftImg8bit.png"
+    },
+    "krefeld/krefeld_000000_001566_leftImg8bit.png": {
+      "image_relative_path": "krefeld/krefeld_000000_001566_leftImg8bit.png"
+    },
+    "krefeld/krefeld_000000_021814_leftImg8bit.png": {
+      "image_relative_path": "krefeld/krefeld_000000_021814_leftImg8bit.png"
+    },
+    "krefeld/krefeld_000000_034686_leftImg8bit.png": {
+      "image_relative_path": "krefeld/krefeld_000000_034686_leftImg8bit.png"
+    },
+    "monchengladbach/monchengladbach_000000_002478_leftImg8bit.png": {
+      "image_relative_path": "monchengladbach/monchengladbach_000000_002478_leftImg8bit.png"
+    },
+    "monchengladbach/monchengladbach_000000_009191_leftImg8bit.png": {
+      "image_relative_path": "monchengladbach/monchengladbach_000000_009191_leftImg8bit.png"
+    },
+    "monchengladbach/monchengladbach_000000_013228_leftImg8bit.png": {
+      "image_relative_path": "monchengladbach/monchengladbach_000000_013228_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000000_007727_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000000_007727_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000000_013863_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000000_013863_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000000_013944_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000000_013944_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000000_014066_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000000_014066_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000000_022489_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000000_022489_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000000_026611_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000000_026611_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000000_029051_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000000_029051_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000000_029400_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000000_029400_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_002644_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_002644_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_005876_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_005876_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_009333_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_009333_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_022836_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_022836_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_023515_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_023515_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_028379_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_028379_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_037090_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_037090_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_047755_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_047755_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_047955_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_047955_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_051448_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_051448_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_054639_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_054639_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_055273_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_055273_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_056330_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_056330_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_059433_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_059433_leftImg8bit.png"
+    },
+    "strasbourg/strasbourg_000001_061285_leftImg8bit.png": {
+      "image_relative_path": "strasbourg/strasbourg_000001_061285_leftImg8bit.png"
+    },
+    "stuttgart/stuttgart_000016_000019_leftImg8bit.png": {
+      "image_relative_path": "stuttgart/stuttgart_000016_000019_leftImg8bit.png"
+    },
+    "stuttgart/stuttgart_000048_000019_leftImg8bit.png": {
+      "image_relative_path": "stuttgart/stuttgart_000048_000019_leftImg8bit.png"
+    },
+    "stuttgart/stuttgart_000081_000019_leftImg8bit.png": {
+      "image_relative_path": "stuttgart/stuttgart_000081_000019_leftImg8bit.png"
+    },
+    "stuttgart/stuttgart_000098_000019_leftImg8bit.png": {
+      "image_relative_path": "stuttgart/stuttgart_000098_000019_leftImg8bit.png"
+    },
+    "stuttgart/stuttgart_000113_000019_leftImg8bit.png": {
+      "image_relative_path": "stuttgart/stuttgart_000113_000019_leftImg8bit.png"
+    },
+    "stuttgart/stuttgart_000130_000019_leftImg8bit.png": {
+      "image_relative_path": "stuttgart/stuttgart_000130_000019_leftImg8bit.png"
+    },
+    "stuttgart/stuttgart_000139_000019_leftImg8bit.png": {
+      "image_relative_path": "stuttgart/stuttgart_000139_000019_leftImg8bit.png"
+    },
+    "stuttgart/stuttgart_000166_000019_leftImg8bit.png": {
+      "image_relative_path": "stuttgart/stuttgart_000166_000019_leftImg8bit.png"
+    },
+    "stuttgart/stuttgart_000189_000019_leftImg8bit.png": {
+      "image_relative_path": "stuttgart/stuttgart_000189_000019_leftImg8bit.png"
+    },
+    "stuttgart/stuttgart_000194_000019_leftImg8bit.png": {
+      "image_relative_path": "stuttgart/stuttgart_000194_000019_leftImg8bit.png"
+    },
+    "tubingen/tubingen_000030_000019_leftImg8bit.png": {
+      "image_relative_path": "tubingen/tubingen_000030_000019_leftImg8bit.png"
+    },
+    "tubingen/tubingen_000034_000019_leftImg8bit.png": {
+      "image_relative_path": "tubingen/tubingen_000034_000019_leftImg8bit.png"
+    },
+    "tubingen/tubingen_000037_000019_leftImg8bit.png": {
+      "image_relative_path": "tubingen/tubingen_000037_000019_leftImg8bit.png"
+    },
+    "tubingen/tubingen_000060_000019_leftImg8bit.png": {
+      "image_relative_path": "tubingen/tubingen_000060_000019_leftImg8bit.png"
+    },
+    "tubingen/tubingen_000089_000019_leftImg8bit.png": {
+      "image_relative_path": "tubingen/tubingen_000089_000019_leftImg8bit.png"
+    },
+    "ulm/ulm_000007_000019_leftImg8bit.png": {
+      "image_relative_path": "ulm/ulm_000007_000019_leftImg8bit.png"
+    },
+    "ulm/ulm_000010_000019_leftImg8bit.png": {
+      "image_relative_path": "ulm/ulm_000010_000019_leftImg8bit.png"
+    },
+    "ulm/ulm_000073_000019_leftImg8bit.png": {
+      "image_relative_path": "ulm/ulm_000073_000019_leftImg8bit.png"
+    },
+    "ulm/ulm_000088_000019_leftImg8bit.png": {
+      "image_relative_path": "ulm/ulm_000088_000019_leftImg8bit.png"
+    },
+    "weimar/weimar_000025_000019_leftImg8bit.png": {
+      "image_relative_path": "weimar/weimar_000025_000019_leftImg8bit.png"
+    },
+    "weimar/weimar_000069_000019_leftImg8bit.png": {
+      "image_relative_path": "weimar/weimar_000069_000019_leftImg8bit.png"
+    },
+    "weimar/weimar_000072_000019_leftImg8bit.png": {
+      "image_relative_path": "weimar/weimar_000072_000019_leftImg8bit.png"
+    },
+    "weimar/weimar_000088_000019_leftImg8bit.png": {
+      "image_relative_path": "weimar/weimar_000088_000019_leftImg8bit.png"
+    },
+    "weimar/weimar_000090_000019_leftImg8bit.png": {
+      "image_relative_path": "weimar/weimar_000090_000019_leftImg8bit.png"
+    },
+    "zurich/zurich_000011_000019_leftImg8bit.png": {
+      "image_relative_path": "zurich/zurich_000011_000019_leftImg8bit.png"
+    },
+    "zurich/zurich_000015_000019_leftImg8bit.png": {
+      "image_relative_path": "zurich/zurich_000015_000019_leftImg8bit.png"
+    },
+    "zurich/zurich_000029_000019_leftImg8bit.png": {
+      "image_relative_path": "zurich/zurich_000029_000019_leftImg8bit.png"
+    },
+    "zurich/zurich_000035_000019_leftImg8bit.png": {
+      "image_relative_path": "zurich/zurich_000035_000019_leftImg8bit.png"
+    },
+    "zurich/zurich_000041_000019_leftImg8bit.png": {
+      "image_relative_path": "zurich/zurich_000041_000019_leftImg8bit.png"
+    },
+    "zurich/zurich_000056_000019_leftImg8bit.png": {
+      "image_relative_path": "zurich/zurich_000056_000019_leftImg8bit.png"
+    },
+    "zurich/zurich_000094_000019_leftImg8bit.png": {
+      "image_relative_path": "zurich/zurich_000094_000019_leftImg8bit.png"
+    }
+  },
+  "schema_version": 1,
+  "set_id": "cityscapes/train/seed0-128",
+  "set_samples_sha256": "31eb75cd5f9a71eced39264be4f4c5e8ee2a4aa70625b3234b304910c15d280d",
+  "source_format": "image-files",
+  "source_revision": "sha256:179a875a74f5ee1cfb8f8010ae665a9d392969ec1eafbb6d113fe81264ce6d3f"
+}

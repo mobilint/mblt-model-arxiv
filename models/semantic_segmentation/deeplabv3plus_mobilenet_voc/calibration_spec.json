@@ -1,0 +1,535 @@
+{
+  "dataset": "pascal_voc2012",
+  "expected_sample_count": 128,
+  "layout": {
+    "adapter": "flat-directory.v1",
+    "image_suffixes": [
+      ".jpg",
+      ".jpeg"
+    ]
+  },
+  "profile": "train/seed0-128",
+  "selection": {
+    "adapter": "fixed-files.v1",
+    "files": [
+      {
+        "name": "2009_002567.jpg",
+        "sha256": "faff7c0a07d9acbb9eb79a0dae3b1128c57fefc6ea8806c4d15e0e7ae960d0c9"
+      },
+      {
+        "name": "2009_003768.jpg",
+        "sha256": "99a34757d61a27c779ddd3c9b24b3352e85ae41da63f7e59d1e3470cd8cb92f3"
+      },
+      {
+        "name": "2007_002639.jpg",
+        "sha256": "da36e9c945c6713c9f37a615c714222a06425b27fd7b765dcd2b7b27cc6c7bb2"
+      },
+      {
+        "name": "2008_004841.jpg",
+        "sha256": "9f4b2c75be66ef79225465bc8462e488b806b2e299bcdc0d31001a54a20c7010"
+      },
+      {
+        "name": "2010_002020.jpg",
+        "sha256": "590293e945f682aa875ea38db13b360cc7459f4cd983e0135403635affa402bc"
+      },
+      {
+        "name": "2010_000986.jpg",
+        "sha256": "f6dfbb5856f822762d5adc23a737e2ec29446b4362032871ac7dc5401933e25b"
+      },
+      {
+        "name": "2009_003090.jpg",
+        "sha256": "6b35c2fd86ac38eecf88df5951a534d56cea52b2a3f6c19705668566bff9f660"
+      },
+      {
+        "name": "2008_008106.jpg",
+        "sha256": "1582f8696fcd0a6da040a1815bbd71683db7db39e5232808fb20fcaf62fc372d"
+      },
+      {
+        "name": "2010_000503.jpg",
+        "sha256": "82d5819aca516a60431f0c0416c7ed1a56b2adf2174a9b09ceb70af782645396"
+      },
+      {
+        "name": "2009_001651.jpg",
+        "sha256": "e908e8770971a44a2559432641fb86104303f3a6fc955bfcd33d53ec60e45950"
+      },
+      {
+        "name": "2010_004805.jpg",
+        "sha256": "11ee48f95dfd72004db7548c724dc08e746c51f5295da22d115035fbcc252195"
+      },
+      {
+        "name": "2008_002411.jpg",
+        "sha256": "6312bb11ee6db188df697581e7b373b34ff85db55a40de11aad5f564ddeb7564"
+      },
+      {
+        "name": "2010_001732.jpg",
+        "sha256": "46b5ca1f8b04f5ff5a57c25c831d70b8b24274c250a29b3a298a3ad498649507"
+      },
+      {
+        "name": "2007_009464.jpg",
+        "sha256": "71a6528e71b02c807a040915f39f796c60d3e3e412f969ab6f27087d243f893b"
+      },
+      {
+        "name": "2008_006213.jpg",
+        "sha256": "80275455322d1fb0c764297294fae18f1feb3e143f9de442827d2b6c99b1a958"
+      },
+      {
+        "name": "2007_009527.jpg",
+        "sha256": "4c418172599123833930014b19a38b3495246f3246448ba3d98ccc02f42d3fb4"
+      },
+      {
+        "name": "2007_006483.jpg",
+        "sha256": "8a450e5b7f5a3e9ffc8c61b2e99a7b54af42b9901ecbf57e339aaa5cbe8dca3e"
+      },
+      {
+        "name": "2010_005951.jpg",
+        "sha256": "63280720f6a65b18883e5c7ad041581c8e4c6c0a33b49ab363847ee34b2fcbf6"
+      },
+      {
+        "name": "2008_004259.jpg",
+        "sha256": "69bb184f9ff2e35764f24cb62be11a202d592d12d38e9bcd2dfcf5801dd409b4"
+      },
+      {
+        "name": "2010_002811.jpg",
+        "sha256": "48f2632a2e78f449eb9753c3c585f330939c8f6a610522c40b68fe80d9edfdf4"
+      },
+      {
+        "name": "2011_002873.jpg",
+        "sha256": "9e7ac3a71bb4832b8437d02d0c75c4089799de26a2c9bbf0ff6d8e443db0a592"
+      },
+      {
+        "name": "2010_005519.jpg",
+        "sha256": "395f0bacbc6cbd38d9524b2f2ba87d50c5446b94c19473f4faaabc0815251797"
+      },
+      {
+        "name": "2007_009724.jpg",
+        "sha256": "72c610b584a9e5a7433ea20f0465f15c6f05d192ea553a5bba6e81865cde2c7f"
+      },
+      {
+        "name": "2008_008770.jpg",
+        "sha256": "4f5a329299f610659c5ed5c5dcf83cf6119d3fec10623e58eb490b9dddbcc42c"
+      },
+      {
+        "name": "2007_006660.jpg",
+        "sha256": "a448a7e6e0249db41157ccbd4877db9cef39c109565d3bd197ce1227cca61404"
+      },
+      {
+        "name": "2007_005064.jpg",
+        "sha256": "32e1b450d230eb92046646a7db858a5a548d76048c150a9c38e9927b346712af"
+      },
+      {
+        "name": "2011_002114.jpg",
+        "sha256": "cae4086dc5845eb3f00b99e80693e453176a663f24b9a9768ed877a0fe596bf5"
+      },
+      {
+        "name": "2009_000746.jpg",
+        "sha256": "223b1fd5b746f82b91478ba3deb16bd48fcbc73693ef5ea823d21a8a43a2aaf7"
+      },
+      {
+        "name": "2010_000285.jpg",
+        "sha256": "1c67a658039cd7fa951ec4cccbe2e13225475e9cf4ebdb8b894f2aa485f10743"
+      },
+      {
+        "name": "2010_003958.jpg",
+        "sha256": "c6c49bea93e982dea94e26062c5bd1e4a348d2d4c0f3f69a069df83931e0bc32"
+      },
+      {
+        "name": "2007_006704.jpg",
+        "sha256": "42146dbef69dd9fdff8b2d747067e019f709bfadf9cdeb433f95b91206f13d43"
+      },
+      {
+        "name": "2009_001481.jpg",
+        "sha256": "9846147e9fb1bee39fe5b6fb2a4d36c99108a42f60a9a1187a99a62c2aea83e5"
+      },
+      {
+        "name": "2009_004301.jpg",
+        "sha256": "3c11428806c597764b3db72eaf1fc919a4104303b15228358e1b1e24c59f7276"
+      },
+      {
+        "name": "2009_000177.jpg",
+        "sha256": "770f9f975466c9f0f68af797f4e74cbeecc68b2ed9806d740f0710d0e246a6e9"
+      },
+      {
+        "name": "2010_005791.jpg",
+        "sha256": "bd3f27f3c38ef7fd2c26957bb6f660507896e9c9b821aa02b6a14f2a2bc734ec"
+      },
+      {
+        "name": "2011_000542.jpg",
+        "sha256": "95c28f3f43ccccc985d78dc3c169dd4963adada8812fdc364213b491b21610e1"
+      },
+      {
+        "name": "2008_001829.jpg",
+        "sha256": "45d269414621685605403566bdfc36e9458d52ae9d39e25300e8a1b136d172ed"
+      },
+      {
+        "name": "2010_003670.jpg",
+        "sha256": "58966b0f619e60fc7462c4d29f816bbd4355082ebf8d9ffd7dbc916eb07cfd4d"
+      },
+      {
+        "name": "2009_004519.jpg",
+        "sha256": "922723c46aaeeb1322036775fdcaa0b035aaa254694708f63edd1248af9f1214"
+      },
+      {
+        "name": "2010_002382.jpg",
+        "sha256": "4bf34bc08b989d2fd21b84aa6a56074e61bc988780023f02353091cb7bc8a42a"
+      },
+      {
+        "name": "2008_004911.jpg",
+        "sha256": "28caa9066c5807f502cb0fdfba01502feb4c556b7e23efe2548edb7ea449aa28"
+      },
+      {
+        "name": "2007_004166.jpg",
+        "sha256": "8cf425b78eeb16d8d180b7f5b47cfbfa94f1896cae891e691bee330d68714932"
+      },
+      {
+        "name": "2010_003383.jpg",
+        "sha256": "a24a00e8bf4d28f50c83b963c0ade22cc035af8a4eadf8b1e4c1e781e1b3204c"
+      },
+      {
+        "name": "2007_000822.jpg",
+        "sha256": "d07cb892331cf63e7cb70484e08cdf8d89ee2aa1ea81c1ff2919b6cea07e775a"
+      },
+      {
+        "name": "2007_006409.jpg",
+        "sha256": "ecb4ee999eca201bcd0d48be29ca2b02b36f5239fb0b9e6a7c66d1d8038446a9"
+      },
+      {
+        "name": "2009_002988.jpg",
+        "sha256": "146f856bacd9b3557fe036fc6fbbff9184d0807d164e8afad128a9ca9babc651"
+      },
+      {
+        "name": "2011_003066.jpg",
+        "sha256": "6de013be7ecc55ff258b5bc82d772b44952106de090fe714c86a69679ffe0015"
+      },
+      {
+        "name": "2011_001621.jpg",
+        "sha256": "fa6d1114eb3d513345e36a57afbb13a2dcbb0cf2fd4e87c82cdea34e15ab2ead"
+      },
+      {
+        "name": "2011_000122.jpg",
+        "sha256": "2074e27020d910b7063f4531eab36893cc77c7f054d5b909e840e34b7ebc4bc5"
+      },
+      {
+        "name": "2007_000063.jpg",
+        "sha256": "6ee5be668f116fdd6fb3d5693037bf24ed19051e0923064d76a5d505d9b1dc90"
+      },
+      {
+        "name": "2010_005800.jpg",
+        "sha256": "46edb6d6d6867acd5fb157e0c83261aa166e4b78175ab2199eb61a5f3e87ee48"
+      },
+      {
+        "name": "2010_001282.jpg",
+        "sha256": "de988d589e1826abd1bf96544933e2c9df1e1017b5f8adc8db8b83228a4259cd"
+      },
+      {
+        "name": "2009_000906.jpg",
+        "sha256": "50f7fcd623bf7cea4306ba0c7388860778216fa71f15dc086b0df5c5ac3f753a"
+      },
+      {
+        "name": "2008_003774.jpg",
+        "sha256": "625b6480db8b0b25fa12d5194ceffd9049e8500c2211218a8c194e69df699de8"
+      },
+      {
+        "name": "2009_000603.jpg",
+        "sha256": "442aa735b7656d4846e32bb95a807a9227323aa053bd4f865f34da32f3c2ecc8"
+      },
+      {
+        "name": "2011_002834.jpg",
+        "sha256": "e856808250f8f0729a25f84854d7920f4b9ab80f9458e9fa164ffe9e2b12ad25"
+      },
+      {
+        "name": "2007_004289.jpg",
+        "sha256": "a073f5c1425b66777498dfd487504219160e510fa7da5a8426b58846bc870294"
+      },
+      {
+        "name": "2008_001263.jpg",
+        "sha256": "bbd2fa8376c0bbbc5730d1bb2d13312833d9bfd97c4decb5df4e3324d0379463"
+      },
+      {
+        "name": "2010_004210.jpg",
+        "sha256": "0afede26a9e5fbebe5a60cc8fb5af4fbc92541e4a286014bca3f7203a649bf19"
+      },
+      {
+        "name": "2008_002697.jpg",
+        "sha256": "689948f76f1e3acde3028bbfe2d1c8b91d946ed59b00a9e2d5c7a7f34b86929f"
+      },
+      {
+        "name": "2008_003480.jpg",
+        "sha256": "1e843db2f7125f2aec2990c45ac4c064ff33f03e8e6334291353957adbaf6d19"
+      },
+      {
+        "name": "2007_009594.jpg",
+        "sha256": "7e2e6da68c8e4ed42add2ce20a2a840ed16028056d86c73436db23130b56518e"
+      },
+      {
+        "name": "2010_003170.jpg",
+        "sha256": "77a802e1e995d2b522cbb97dd79ff35bfaf92dbfccec358b37fa863143462cf0"
+      },
+      {
+        "name": "2009_004805.jpg",
+        "sha256": "db3a0d813a28d12483fadd8b67751b75f7e398d7d63fc322d75de60cd669caf0"
+      },
+      {
+        "name": "2007_006254.jpg",
+        "sha256": "79582b31a1e705d4cc7fb5fe46c146f9bc634c734c50b8280b4432f7f80c003a"
+      },
+      {
+        "name": "2007_005314.jpg",
+        "sha256": "f770287a17af3e58ef37961747cc94f3983c3c20f08ac71ef0607bfd54962d50"
+      },
+      {
+        "name": "2009_000409.jpg",
+        "sha256": "0167bddc012c90a937c82289a12c3dd463fc6a05742518fa85ce36a8f4b5abee"
+      },
+      {
+        "name": "2010_001860.jpg",
+        "sha256": "7255497db3962a396d924c1d69c77ec7cef8a7b1ef1b623a3cb2cf6099d32970"
+      },
+      {
+        "name": "2010_001183.jpg",
+        "sha256": "3138a416fb48c4e00b0e58dad4ada59c57470e685bffc034079c2051948bb76e"
+      },
+      {
+        "name": "2007_007415.jpg",
+        "sha256": "bf1da37b65e682bf12a6e3e172b633732197dce7af4a55c27c64646060265049"
+      },
+      {
+        "name": "2008_007691.jpg",
+        "sha256": "f463625d021884016953d3de7c1c37b9105f779345fcf817c30a3d9d8a28fa72"
+      },
+      {
+        "name": "2010_003634.jpg",
+        "sha256": "a8e7a79b26bad4e38ab7e1864da55cd911c709cfa90cde59a20812717063b077"
+      },
+      {
+        "name": "2008_006873.jpg",
+        "sha256": "4e30e4d7502c09d0f09845743ac9fcc74a9dcaa6238d0815600e5fb6e1666991"
+      },
+      {
+        "name": "2011_002935.jpg",
+        "sha256": "57e22f0c754f857d6c03fd52b4acc22ecca7cc1251f1f0796038f962bc13a4f2"
+      },
+      {
+        "name": "2007_008307.jpg",
+        "sha256": "38ec7f44c27d420fee5692f2708c11e643cac2ab6abea49b012a794a12170f25"
+      },
+      {
+        "name": "2010_003345.jpg",
+        "sha256": "5bd2deee92bcdefd520b5a961cf1810e2c3751de4712d92871d588b767fc799c"
+      },
+      {
+        "name": "2009_000895.jpg",
+        "sha256": "e52e54f0fe7e539ed3b10d0e3a13cb965fdca7341b1d5e72945182664a495ff9"
+      },
+      {
+        "name": "2010_003093.jpg",
+        "sha256": "05d0030e7c48b33f5734e5f77c71619bbbdde45bd5598f62159e40337ba19418"
+      },
+      {
+        "name": "2008_001761.jpg",
+        "sha256": "f5b4c0cb2e12400f5acc591c35afeb1844139a07aa775b7af3df462a23cb6aef"
+      },
+      {
+        "name": "2010_005627.jpg",
+        "sha256": "d8017694fb760e03b8d6fcfb1a7c8c098c507ff2b7aef276602241bdd1849317"
+      },
+      {
+        "name": "2010_003342.jpg",
+        "sha256": "8b5f5931dfc4bb662d645c1445b9c2890bfe4c07f469a1fbf87e92cdec9c8184"
+      },
+      {
+        "name": "2010_005016.jpg",
+        "sha256": "239d176cdd1a273dce9ec69a9f191318a30325fef4ef32a0e264d886fab6a64d"
+      },
+      {
+        "name": "2008_006490.jpg",
+        "sha256": "48caac75755357015a8f37f07cdd38db3cdfb4d855fe38e6424bd8a1c5459784"
+      },
+      {
+        "name": "2009_004643.jpg",
+        "sha256": "e19aa54b17b8e0549a3808c72aba6363b319ef015bd8e51d7705becf77e85da4"
+      },
+      {
+        "name": "2007_006281.jpg",
+        "sha256": "b090867d06e62931287e8dd6432d3b83f75d5a11b7675ccea18897331eb88840"
+      },
+      {
+        "name": "2010_005419.jpg",
+        "sha256": "5f16b52f65f665bc73a4c0da85943dfe9e051a1ac1f38f59d17ef36dcdce553e"
+      },
+      {
+        "name": "2009_000285.jpg",
+        "sha256": "1020e59e28cd47ba0920a2ed22a6ad6adaf55a7d71ec513468cbc2b81bba6ebf"
+      },
+      {
+        "name": "2010_004499.jpg",
+        "sha256": "7b0cac17c3120710fd4dd3fa7cc315bdf9d5833d5d5affb600f3b88e28f2d807"
+      },
+      {
+        "name": "2008_003701.jpg",
+        "sha256": "5e8c523aa6698f8c3aad3a9bb0026a80f50a041be51fa5922c72c897a4781e35"
+      },
+      {
+        "name": "2008_006751.jpg",
+        "sha256": "2d5e791009b7a4216493167e8d98237a40b1dbc86de5569a84556eae26a5c4a5"
+      },
+      {
+        "name": "2008_001030.jpg",
+        "sha256": "f98206937a9cb46af83ee9e3d028b5fed2acbc4adb0969d608136c8c4e962749"
+      },
+      {
+        "name": "2008_001208.jpg",
+        "sha256": "314aee4bde54b479e33669991c435ee8056a7df3efc98be8a34853c0b4691133"
+      },
+      {
+        "name": "2008_001137.jpg",
+        "sha256": "12fd4b2ce9a5433098b36ba7e39029e258ce4f7fa3c70b16e1961717444233bb"
+      },
+      {
+        "name": "2007_002212.jpg",
+        "sha256": "2c790beece0ce7da25b25a649617935ff12473e6949687036af584921ab35b0d"
+      },
+      {
+        "name": "2010_005805.jpg",
+        "sha256": "dc005f2f17c13c81164e201085cf146073dffb5643fd8f10843f5dbe4325d196"
+      },
+      {
+        "name": "2011_001015.jpg",
+        "sha256": "d80f557b8adf5f0206d48ce9cc4638884a1669e51dca973bced3b726ef7a3d46"
+      },
+      {
+        "name": "2008_004892.jpg",
+        "sha256": "63c422e0359e5c0fd49b415223dfc19358a3ea77e0f623bbba3c5f1df2d63a33"
+      },
+      {
+        "name": "2010_000498.jpg",
+        "sha256": "9b9c494658e73d5b9dd6cba0001a8afde7da5e8f3ce09263969185ae1d34cb55"
+      },
+      {
+        "name": "2007_004768.jpg",
+        "sha256": "db7c3701f50fba2759d6eae0f6332a9141ead32b1dd12f8252903f0093449f09"
+      },
+      {
+        "name": "2007_006151.jpg",
+        "sha256": "b0d7a27739f5dff019c25737e80f15acfb22fb1b89a11c4d22122eb639515e20"
+      },
+      {
+        "name": "2011_001928.jpg",
+        "sha256": "e975cb4502de84d90b8121269cc49716f4ed3db8a5bb6b744f1830e3028bdf26"
+      },
+      {
+        "name": "2007_008821.jpg",
+        "sha256": "39134d4f953d66b27bbcf9a54cbed2d0412e018d7ee4f348ff95d8c6bac21ff2"
+      },
+      {
+        "name": "2007_009889.jpg",
+        "sha256": "3f2184eefe0249c63d8417afd06c9d2f9278a3ad8341dcd50cd1f5b4c9d6aff2"
+      },
+      {
+        "name": "2007_002488.jpg",
+        "sha256": "6c1561d034394271fae5dd5ca30d78e0fa66945f5bb1588994f9a1729a409f4e"
+      },
+      {
+        "name": "2011_002590.jpg",
+        "sha256": "7e48af8f8de494235a3bc922c74429730e79db02e53d258701072dbf48a854e0"
+      },
+      {
+        "name": "2010_003097.jpg",
+        "sha256": "d4a236fe296e9be0db2aab09aea86a7aad560dd990acd1831ce3921631742ed5"
+      },
+      {
+        "name": "2011_002111.jpg",
+        "sha256": "dc8cda5af069086c143e276bdf3252e2da03b2c2551f18aba7ba8ef9ad87e1e4"
+      },
+      {
+        "name": "2009_002789.jpg",
+        "sha256": "1a845ed45d621991da4d169f5fcfe18c12d4a54677d92ecca86534396dd53d58"
+      },
+      {
+        "name": "2010_002499.jpg",
+        "sha256": "b744cf6e2663246296e522e340f332f8554018bc4bae5433ca0ca09f7c1c8535"
+      },
+      {
+        "name": "2008_005839.jpg",
+        "sha256": "0cf2187359d292b849dd47427c593e366013556293c9d4a4e273eef8192f5d84"
+      },
+      {
+        "name": "2010_002387.jpg",
+        "sha256": "2d7f0635b172bf837b869ddc4f115c1fe5a6ac6861f0e9a0dacc26721f185995"
+      },
+      {
+        "name": "2008_003329.jpg",
+        "sha256": "9072b294778cc06d859c5a38d9dcbeebd29ff4bc03ca5b255ff61a87f1650101"
+      },
+      {
+        "name": "2008_002221.jpg",
+        "sha256": "3a67cfec8081c2030c3d60e735345c93f94169d7ed24429565a72ec2a95da0d1"
+      },
+      {
+        "name": "2011_001959.jpg",
+        "sha256": "8bb000d701070534e06c0d9753d4806bf3dfdd806d7b99c76e5cc2ad9bfee828"
+      },
+      {
+        "name": "2010_005098.jpg",
+        "sha256": "9b211bcd05b696e1c2af88ff34f94be8fc01e8bcd6bc81bb1b63654fb2aee2c1"
+      },
+      {
+        "name": "2009_003734.jpg",
+        "sha256": "b6c67eb00bb21cb52ff112d14e786ee447b71dbd0bdabcbb9b1c9da4e8b70ab1"
+      },
+      {
+        "name": "2010_004683.jpg",
+        "sha256": "8a18c0c787ccd99eedc24d64af1977c3c21eb8262d24fe58109e2b9ed32931ab"
+      },
+      {
+        "name": "2008_005770.jpg",
+        "sha256": "35e7a89b160e6f3850e12818ac02e1c03df0bbd9355645032772613302abb6cb"
+      },
+      {
+        "name": "2009_004901.jpg",
+        "sha256": "ac5c6a116fdda384130a18b8eef71f799edbb4769b2ea587d43bc58b88f72e75"
+      },
+      {
+        "name": "2010_001273.jpg",
+        "sha256": "234c08a83de661c774c998e2a8bfec9e076c5837cc8225a93b58c56a7f7e7666"
+      },
+      {
+        "name": "2011_001211.jpg",
+        "sha256": "c38c9df1ecff78ce723cc1ab65249c5bc164b5b90d269a9598fc6c778bd9b985"
+      },
+      {
+        "name": "2011_000551.jpg",
+        "sha256": "968bdeac33a82f67db249adf45364e61fa149c8adca3dbf72938fe9152d183a0"
+      },
+      {
+        "name": "2011_002656.jpg",
+        "sha256": "e122406f83fb4b5353acf7646e2cdc4143b1b06b5a4ee0908fb48d150804902f"
+      },
+      {
+        "name": "2009_001636.jpg",
+        "sha256": "fafe85c4ae38cf6ca381455c861324892edd8bf470fda838db31bd49b0613e50"
+      },
+      {
+        "name": "2007_005647.jpg",
+        "sha256": "c4ae25b327c8983ac4249c5ec84f25407d111fafe83183465fcebfeee400f794"
+      },
+      {
+        "name": "2009_000553.jpg",
+        "sha256": "b1dd73d4405132b60ac8b627d3cae01485364456e37709ae40fdfee808c4a733"
+      },
+      {
+        "name": "2007_007772.jpg",
+        "sha256": "913ddff237133d44d33add5e09b2a7605d49c094e1237dcf57784ef77cf55f35"
+      },
+      {
+        "name": "2010_001043.jpg",
+        "sha256": "621ac8d2b305590b41ab1e34cf0d7c59b2566c3efe50b0ef3f3994b16b6144ce"
+      }
+    ],
+    "sample_size": 128,
+    "seed": 0
+  },
+  "source": {
+    "description": "Licensed original pascal_voc2012 source images for pascal_voc2012/train/seed0-128",
+    "redistributable": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-25T18:01:39.539557Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "hard_ap",
+    "evaluation_set": "widerface/val/all-3226",
+    "score": 0.58407,
+    "floating_score": 0.58832,
+    "run_id": "20261205T091459Z-0b7b7e5d"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/CenterFace",
+    "path": "aries-rb/centerface.mxq",
+    "sha256": "b6c8cba3b7e5539ffb515fce0f339931385c889335cdd3f1d39e36666babbfca"
+  },
+  "code": {
+    "group_key": "64b43279280d155903423cee5ce63bec4a8cb70896aa3d52a6a58edd1018b788",
+    "content_sha256": "37f0d731b6b5bd40595c0c961e31bacb36e4671d2dc957f44e25a4fb902a877c"
+  },
+  "reproduced_score": 0.58407
+}

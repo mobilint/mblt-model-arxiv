@@ -1,0 +1,34 @@
+# pascal-voc2012 benchmark definition: labels, layout, and download sources.
+name: pascal-voc2012
+title: Pascal VOC2012 validation crop513
+calib: calib
+val: eval/JPEGImages
+tasks:
+- semantic_segmentation
+nc: 21
+names:
+- background
+- aeroplane
+- bicycle
+- bird
+- boat
+- bottle
+- bus
+- car
+- cat
+- chair
+- cow
+- diningtable
+- dog
+- horse
+- motorbike
+- person
+- pottedplant
+- sheep
+- sofa
+- train
+- tvmonitor
+download:
+  type: archive
+  source: https://thor.robots.ox.ac.uk/pascal/VOC/voc2012/VOCtrainval_11-May-2012.tar
+  sha256: e14f763270cf193d0b5f74b169f44157a4b0c6efa708f4dd0ff78ee691763bcb

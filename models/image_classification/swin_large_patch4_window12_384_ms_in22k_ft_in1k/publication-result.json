@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T18:14:40.614318Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.87166,
+    "floating_score": 0.87134,
+    "run_id": "20261205T111608Z-9e7acb42"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/swin_large_patch4_window12_384_ms_in22k_ft_in1k",
+    "path": "aries-rb/swin_large_patch4_window12_384_ms_in22k_ft_in1k.mxq",
+    "sha256": "41829d492650215505a712c83482bd67400c7c8e9fa5e7fd394a6f839dea7be6"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "bb9b81b1392395a5b95c7c6d3a75baf0c40dc08c81bc19fe822976e449ef187b"
+  }
+}

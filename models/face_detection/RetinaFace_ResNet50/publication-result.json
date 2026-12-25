@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T20:07:24.523782Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "hard_ap",
+    "evaluation_set": "widerface/val/all-3226",
+    "score": 0.67019,
+    "floating_score": 0.67085,
+    "run_id": "20261205T091500Z-0252c00b"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/RetinaFace_ResNet50",
+    "path": "aries-rb/retinaface_resnet50.mxq",
+    "sha256": "c24e91fbad8dc0c5d454eb08e39d8594c641236c6271d0e11c26cd2de94dcdfc"
+  },
+  "code": {
+    "group_key": "ac47013dd92ab54f8117b80da5cb259229aa7be44c896e19ecdc4c0045043d9e",
+    "content_sha256": "91ed2185041cb620e38dabfd5395d603173f3e5e74ca5e19e23394e2560c7fb6"
+  }
+}

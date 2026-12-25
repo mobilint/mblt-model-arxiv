@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-24T21:16:08.233737Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.79478,
+    "floating_score": 0.80152,
+    "run_id": "20261205T101932Z-861dad1f"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/RepViT_M1_0",
+    "path": "aries-rb/repvit_m1_0.mxq",
+    "sha256": "d8a3f774f979965b77e12baeb5880048eb9aad7a6cc7751699d74729a3a61dfb"
+  },
+  "code": {
+    "group_key": "7fa789b767e2397f51017772f9dd083aa05a9d58feb579a41f4a9a1f98cd7e26",
+    "content_sha256": "f2daed870ce85e105bcb66d2b09cf51bc19d459f366262e25a699ba5ae5d7239"
+  }
+}

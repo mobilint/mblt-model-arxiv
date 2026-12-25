@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-24T21:15:59.077280Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.7678,
+    "floating_score": 0.76884,
+    "run_id": "20261205T091500Z-0b28b38c"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/DenseNet201",
+    "path": "aries-rb/densenet201_IMAGENET1K_V1.mxq",
+    "sha256": "963df9f1d7cd6bbffa6ed0441cc8b7ec8408e00a09d772415c5a3951faabcc2f"
+  },
+  "code": {
+    "group_key": "4cf774d6e95a0022a9d043558eb61eba99bd78404768fc81186ca223e7d21c70",
+    "content_sha256": "a1ac7ff103ba374dcd2bf933506b52de85a337a48b0277657130c70dc93a3d6b"
+  }
+}

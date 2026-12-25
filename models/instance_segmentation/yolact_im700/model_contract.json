@@ -1,0 +1,126 @@
+{
+  "calibration": {
+    "public_dataset_folder": "coco"
+  },
+  "compile": {
+    "config_version": "1.0.0",
+    "target_device": "aries-rb"
+  },
+  "evaluation": {
+    "comparison_key": {
+      "kind": "set_path",
+      "value": "coco/val2017/all"
+    },
+    "dataset": "coco",
+    "dataset_code": "../../../datasets/coco",
+    "evaluation_set": "coco/val2017/all",
+    "legacy": false,
+    "onnx": {
+      "comparison_key": {
+        "kind": "set_path",
+        "value": "coco/val2017/all"
+      },
+      "evaluation_set": "coco/val2017/all",
+      "primary": {
+        "map50_95": 0.30926
+      },
+      "quality_protocol": {
+        "benchmark": "coco",
+        "name": "coco-mask-map",
+        "task": "instance_segmentation",
+        "version": 1
+      },
+      "sample_count": 5000,
+      "secondary": {
+        "map50": 0.49828
+      }
+    },
+    "primary": {
+      "map50_95": 0.30906
+    },
+    "quality_protocol": {
+      "benchmark": "coco",
+      "name": "coco-mask-map",
+      "task": "instance_segmentation",
+      "version": 1
+    },
+    "recorded_with": null,
+    "sample_count": 5000,
+    "secondary": {
+      "map50": 0.49859
+    },
+    "task": "instance_segmentation"
+  },
+  "export": {
+    "opset": 17,
+    "weights": "https://huggingface.co/dbolya/yolact-im700/resolve/63c74edfcd3d0b334552943f7d912d0570d7e075/yolact_im700_54_800000.pth?download=true"
+  },
+  "inference": {
+    "params": {
+      "backbone": "resnet",
+      "conf_thres": 0.05,
+      "crop_padding": 1,
+      "cross_class_nms": false,
+      "iou_thres": 0.5,
+      "max_detections": 100,
+      "score_threshold": 0.0,
+      "size": 700,
+      "top_k": 200
+    }
+  },
+  "input": {
+    "dtype": "float32",
+    "dynamic_axes": {},
+    "layout": "NCHW",
+    "name": "images",
+    "shape": [
+      1,
+      3,
+      700,
+      700
+    ]
+  },
+  "model": "yolact_im700",
+  "outputs": [
+    {
+      "name": "loc",
+      "semantics": "yolact-loc",
+      "shape": null
+    },
+    {
+      "name": "conf",
+      "semantics": "yolact-class-probabilities",
+      "shape": null
+    },
+    {
+      "name": "mask",
+      "semantics": "yolact-mask-coefficients",
+      "shape": null
+    },
+    {
+      "name": "proto",
+      "semantics": "yolact-prototypes",
+      "shape": null
+    }
+  ],
+  "preprocessing": {
+    "params": {
+      "align_corners": false,
+      "backbone": "resnet",
+      "channel_order": "RGB",
+      "interpolation": "bilinear",
+      "mean_bgr": [
+        103.94,
+        116.78,
+        123.68
+      ],
+      "size": 700,
+      "std_bgr": [
+        57.38,
+        57.12,
+        58.4
+      ]
+    }
+  },
+  "task": "instance_segmentation"
+}

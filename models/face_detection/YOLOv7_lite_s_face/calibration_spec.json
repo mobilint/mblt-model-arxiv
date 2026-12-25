@@ -1,0 +1,534 @@
+{
+  "dataset": "widerface",
+  "expected_sample_count": 128,
+  "layout": {
+    "adapter": "flat-directory.v1",
+    "image_suffixes": [
+      ".jpg"
+    ]
+  },
+  "profile": "train/seed0-128",
+  "selection": {
+    "adapter": "fixed-files.v1",
+    "files": [
+      {
+        "name": "33--Running/33_Running_Running_33_593.jpg",
+        "sha256": "5f88ba5061bff47d96b5c3da431397881a7e0649c35be5c58cb3b91db60daa2d"
+      },
+      {
+        "name": "7--Cheering/7_Cheering_Cheering_7_826.jpg",
+        "sha256": "68952643abf7ef27aec6717f5ae2753fff656c393e20b271bfdc3ead994ad35e"
+      },
+      {
+        "name": "35--Basketball/35_Basketball_playingbasketball_35_587.jpg",
+        "sha256": "d250e59113b7e4cb7a9090247d208656b36badc60aa6ffaff0b0259504489e30"
+      },
+      {
+        "name": "10--People_Marching/10_People_Marching_People_Marching_10_People_Marching_People_Marching_10_People_Marching_People_Marching_10_916.jpg",
+        "sha256": "f8ebc5ec3403c89980e2f71043900d02b0c72187a50a0df8305396344c739dfd"
+      },
+      {
+        "name": "21--Festival/21_Festival_Festival_21_516.jpg",
+        "sha256": "e1b1df7ad2a9c81234893e394649bf9e2a429e79853f62429786ecb176d345b1"
+      },
+      {
+        "name": "41--Swimming/41_Swimming_Swimmer_41_650.jpg",
+        "sha256": "0bbf13f9839568fbd4d474601e77b3ed7993cbb55ea494d29bb5abbfa752c96b"
+      },
+      {
+        "name": "4--Dancing/4_Dancing_Dancing_4_860.jpg",
+        "sha256": "b1b16544c6715f35b7ff5d70f3d490236a5ab930b6d2cbcc451896b4552b4a0d"
+      },
+      {
+        "name": "35--Basketball/35_Basketball_basketballgame_ball_35_394.jpg",
+        "sha256": "4224a336e2b66104bb0dcf85346058ce1b5a9d44c7214fbc053c59f558259253"
+      },
+      {
+        "name": "9--Press_Conference/9_Press_Conference_Press_Conference_9_861.jpg",
+        "sha256": "80c93c3f010ff652e1e79877bb794e710a969ecf1df08703d34fd3aa81afb9c4"
+      },
+      {
+        "name": "26--Soldier_Drilling/26_Soldier_Drilling_Soldiers_Drilling_26_351.jpg",
+        "sha256": "bdd98161f4eb378862fe436baea7448da334f4b5d8698e567106093ff2b2f4c2"
+      },
+      {
+        "name": "39--Ice_Skating/39_Ice_Skating_iceskiing_39_95.jpg",
+        "sha256": "2ddc5f3ae7e7d1eb85f542fbb94741bce09dd3a5b6f1b0591a7cd0096ce53044"
+      },
+      {
+        "name": "30--Surgeons/30_Surgeons_Surgeons_30_984.jpg",
+        "sha256": "c7c2ab6e2d156b522a5c2d429eceeb21ad991019d4e06a400d6a4852488b570f"
+      },
+      {
+        "name": "48--Parachutist_Paratrooper/48_Parachutist_Paratrooper_Parachutist_Paratrooper_48_329.jpg",
+        "sha256": "8131407fd35a5971b644ab753234bdfedf7456bf7798894249c595bdc2679762"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Political_Rally_2_667.jpg",
+        "sha256": "171f1989a0a747d048937490357b6e4b32b219728db86bc17571d5331f47c792"
+      },
+      {
+        "name": "41--Swimming/41_Swimming_Swimmer_41_166.jpg",
+        "sha256": "9b0d38cbe0caa604e86e6d77b24806672a8f5f067f4fe3596e2eee7a46133dd1"
+      },
+      {
+        "name": "16--Award_Ceremony/16_Award_Ceremony_Awards_Ceremony_16_244.jpg",
+        "sha256": "0da036283616037e63bfee0e053b5046edd02d7985f0a72e8a55782330e8b054"
+      },
+      {
+        "name": "24--Soldier_Firing/24_Soldier_Firing_Soldier_Firing_24_224.jpg",
+        "sha256": "73c3b6568ceaaaeea503fb03c87c3cd9703122d369d1da50fdc8865f2c2d3526"
+      },
+      {
+        "name": "16--Award_Ceremony/16_Award_Ceremony_Awards_Ceremony_16_266.jpg",
+        "sha256": "d472971f8f4f93d9b694d3b0d4cb813ac9f91be9ea00bd056ddb0b01bd648de5"
+      },
+      {
+        "name": "7--Cheering/7_Cheering_Cheering_7_683.jpg",
+        "sha256": "e54f11068649fe4b632088b3ac112c3b1dc4b88ed1f8194caf942ad95fe039da"
+      },
+      {
+        "name": "13--Interview/13_Interview_Interview_2_People_Visible_13_258.jpg",
+        "sha256": "e529dd51ba0d5cb27711abc8eff739f6541aa9e71430daf4e6bfe0a59d7db9c3"
+      },
+      {
+        "name": "50--Celebration_Or_Party/50_Celebration_Or_Party_houseparty_50_79.jpg",
+        "sha256": "ccf68aee30a729f7c4051c91a6e9fa30cd8ecec6afb986919c1492f923eefb2f"
+      },
+      {
+        "name": "20--Family_Group/20_Family_Group_Family_Group_20_752.jpg",
+        "sha256": "5ecb481a9e069d2b08087137fee8f8c8a25e5878c1e65a2251d1513033b8fafe"
+      },
+      {
+        "name": "43--Row_Boat/43_Row_Boat_Canoe_43_822.jpg",
+        "sha256": "d906c29595ab2c76214033305777810ed31aca6591fa53744f86883017291668"
+      },
+      {
+        "name": "57--Angler/57_Angler_peoplefishing_57_303.jpg",
+        "sha256": "161eb38c751f77b6a9acbd248fda3d79790e61cc31d2d98b18fedaf916450f4d"
+      },
+      {
+        "name": "5--Car_Accident/5_Car_Accident_Accident_5_810.jpg",
+        "sha256": "765c63a19c85657785375ce4cf92063428113b230bd2d44995510145acf0d589"
+      },
+      {
+        "name": "16--Award_Ceremony/16_Award_Ceremony_Awards_Ceremony_16_673.jpg",
+        "sha256": "13a932b90f76b8ffc1364437087c5b86f0d54d936b277b21ff4da69755bb20f7"
+      },
+      {
+        "name": "27--Spa/27_Spa_Spa_27_165.jpg",
+        "sha256": "164e8b71a1b1b85200d80dfb97086718d153365aa627c82f2c9824fe1228b728"
+      },
+      {
+        "name": "13--Interview/13_Interview_Interview_2_People_Visible_13_66.jpg",
+        "sha256": "9992eeef6abb9fd8b46ca3cbc0e8a302fef14a9530c101f8a9bde797ca4dabfc"
+      },
+      {
+        "name": "59--people--driving--car/59_peopledrivingcar_peopledrivingcar_59_76.jpg",
+        "sha256": "25da54027e5cdf73ff51b8bfcef73f2acd0765838116ab438581d0f23c0fb5db"
+      },
+      {
+        "name": "12--Group/12_Group_Large_Group_12_Group_Large_Group_12_261.jpg",
+        "sha256": "dce59b6dac321d5fad795f06c7dd05fd78aadcf9270ad4931e589e1d8870f136"
+      },
+      {
+        "name": "55--Sports_Coach_Trainer/55_Sports_Coach_Trainer_sportcoaching_55_584.jpg",
+        "sha256": "5e8208ce92278bee08c7c9f516d63273c30db4bec38476515b3dcb794c2393f1"
+      },
+      {
+        "name": "29--Students_Schoolkids/29_Students_Schoolkids_Students_Schoolkids_29_349.jpg",
+        "sha256": "963d9b8783dc89074629e95c24bdd74702a795f2f62a6edc7da9c103f2edfbd4"
+      },
+      {
+        "name": "39--Ice_Skating/39_Ice_Skating_iceskiing_39_383.jpg",
+        "sha256": "3731ea6213be821d4f4760f6f096425e39580fe00c1abe4c2d9ebbbb5dbeaa6f"
+      },
+      {
+        "name": "46--Jockey/46_Jockey_Jockey_46_100.jpg",
+        "sha256": "aa53795b88dbecc34e8784f3ed6724191a11566e9e9ed7085b930b5ff09118d3"
+      },
+      {
+        "name": "13--Interview/13_Interview_Interview_On_Location_13_180.jpg",
+        "sha256": "aa2cd45cb7e89b5dadf1dfd86ae89a30d3de2a6cec0564c7c3ea7cbc8363f088"
+      },
+      {
+        "name": "30--Surgeons/30_Surgeons_Surgeons_30_535.jpg",
+        "sha256": "d19bc748d180e1a6c59d997a8cc1957f325ebe1f24dce6308492a1fb3ab0847d"
+      },
+      {
+        "name": "36--Football/36_Football_americanfootball_ball_36_807.jpg",
+        "sha256": "8c3e6f9b47bc4a062e326a68dbc38128bd5752dfe1274fe3293792ada2031260"
+      },
+      {
+        "name": "28--Sports_Fan/28_Sports_Fan_Sports_Fan_28_169.jpg",
+        "sha256": "da18eeca9cec8880552be93ab0a0a0ff91d9ffafe32c498dd023266ecce8f6fc"
+      },
+      {
+        "name": "50--Celebration_Or_Party/50_Celebration_Or_Party_birthdayparty_50_55.jpg",
+        "sha256": "9b3d5d341521e70962f46914b72611428c05c83c8ccaf19e3493c1a37313c4b3"
+      },
+      {
+        "name": "52--Photographers/52_Photographers_photographertakingphoto_52_246.jpg",
+        "sha256": "6f15813fd7bbe9a9cbd30240eafdcb10ec76fb295a87cca4288ee90abacf9c5e"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Demonstrators_2_61.jpg",
+        "sha256": "65a6511ace055c1cbcf4e0138461a16016d383c438b56930ca2a45df9bdcf61f"
+      },
+      {
+        "name": "45--Balloonist/45_Balloonist_Balloonist_45_147.jpg",
+        "sha256": "4218414acfb888f4eb66e32a2965401999bfe0e6271b6658ef2784f02b617bba"
+      },
+      {
+        "name": "4--Dancing/4_Dancing_Dancing_4_1025.jpg",
+        "sha256": "81b70b8658a31d4ccfcc7539a08469f8f20f90da129b32a0bcb9d77ceecd883d"
+      },
+      {
+        "name": "37--Soccer/37_Soccer_soccer_ball_37_425.jpg",
+        "sha256": "57e7fbfdabc412d9ee880115d00b84e612ad00718aab921d4e20ac2f39fe76e6"
+      },
+      {
+        "name": "41--Swimming/41_Swimming_Swimming_41_628.jpg",
+        "sha256": "994e5a5bdc624f7e1a799a0a3b9f069c6ba4fca32ce60e50e9a9b85632836e44"
+      },
+      {
+        "name": "21--Festival/21_Festival_Festival_21_678.jpg",
+        "sha256": "30fb85cee7e7595498a926f8067b574ffa924f42be4e89c5da79bf7e9e0ff12e"
+      },
+      {
+        "name": "12--Group/12_Group_Group_12_Group_Group_12_319.jpg",
+        "sha256": "4de067bf0ec112808cc13535bfe3e586f48b10c55a523e02004aaa3d8138921f"
+      },
+      {
+        "name": "44--Aerobics/44_Aerobics_Aerobics_44_768.jpg",
+        "sha256": "9f0dd3b2401a3d0a7897559846e922e02c5c9ee50dc0870f4a546c04992a5264"
+      },
+      {
+        "name": "0--Parade/0_Parade_Parade_0_912.jpg",
+        "sha256": "10ea7837bdc880d600d2cb4e4a0687b8da5bc40f0b13473b80596cb6ec06fcb2"
+      },
+      {
+        "name": "13--Interview/13_Interview_Interview_2_People_Visible_13_136.jpg",
+        "sha256": "9bf432389699b796adc2344688ce508610a7a3ff143924ec65e08a573b21c0ff"
+      },
+      {
+        "name": "58--Hockey/58_Hockey_icehockey_puck_58_596.jpg",
+        "sha256": "5f70c09f8b297ef6093d5611dd8a0c6879c614dec5043add1ef19d79c4962ce9"
+      },
+      {
+        "name": "35--Basketball/35_Basketball_Basketball_35_811.jpg",
+        "sha256": "5e09a37bb2ff287e2d0502cc53b758f9de0dde7ced670a58da550057ceafeb95"
+      },
+      {
+        "name": "57--Angler/57_Angler_peoplefishing_57_766.jpg",
+        "sha256": "6af3bf98c9866432de911f7c2dfd6462c1ed62209e5443f5f04f82aa9c0f4224"
+      },
+      {
+        "name": "9--Press_Conference/9_Press_Conference_Press_Conference_9_91.jpg",
+        "sha256": "1aad53d47e74c5658972a1f58c69a0a95ec5d975cab3361d62b25e48762d5493"
+      },
+      {
+        "name": "54--Rescue/54_Rescue_rescuepeople_54_141.jpg",
+        "sha256": "50914c26c2feb803d190b0b0ea9d6598ed92cc3d5d9d6da167c040607c3a71c4"
+      },
+      {
+        "name": "51--Dresses/51_Dresses_wearingdress_51_323.jpg",
+        "sha256": "d4626968eaff9d42a9c4af5d292a8239df6cdf540ded58229592d021820805ef"
+      },
+      {
+        "name": "0--Parade/0_Parade_Parade_0_145.jpg",
+        "sha256": "95f46d68886198264eb8151c0010f133f95685b8650dafef2d9b3a63b0c9f87a"
+      },
+      {
+        "name": "50--Celebration_Or_Party/50_Celebration_Or_Party_houseparty_50_133.jpg",
+        "sha256": "f28490b17cb8f4d0b8083c6f009afb8b93fa3d144b9726a53618974fc30058d7"
+      },
+      {
+        "name": "40--Gymnastics/40_Gymnastics_Gymnastics_40_388.jpg",
+        "sha256": "984bd6656e3629f79b85281ce3221b859ea71857e9cac00c4bf24669c4b60ce1"
+      },
+      {
+        "name": "29--Students_Schoolkids/29_Students_Schoolkids_Students_Schoolkids_29_559.jpg",
+        "sha256": "2699b6613075125b2298eabee41e49255f51154506bd29dc874ffd8d1be7bc3f"
+      },
+      {
+        "name": "20--Family_Group/20_Family_Group_Family_Group_20_35.jpg",
+        "sha256": "5a8d6eb747849b28fc2dd56884137afc94dd611cb660072d0e926579d0bce56e"
+      },
+      {
+        "name": "59--people--driving--car/59_peopledrivingcar_peopledrivingcar_59_81.jpg",
+        "sha256": "9d50068a2524bb399d755aa92b6bd6709d0faf55ab22b6543717bfe92062b2cd"
+      },
+      {
+        "name": "28--Sports_Fan/28_Sports_Fan_Sports_Fan_28_890.jpg",
+        "sha256": "6e4d35a3f2700091926cd242108c6d20de2af9bb69227dd106b63d6b78376f3f"
+      },
+      {
+        "name": "57--Angler/57_Angler_peoplefishing_57_143.jpg",
+        "sha256": "74ff498694bf629b05dd94e0f54558b6de9bbe56549b8eff3ca632899824ae8a"
+      },
+      {
+        "name": "12--Group/12_Group_Group_12_Group_Group_12_350.jpg",
+        "sha256": "7a8ecb763a727592222bd9c1a354d1d78ab7d5284c68e1363bee7eaf710e803c"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Demonstration_Or_Protest_2_763.jpg",
+        "sha256": "f00664323406e2096caad8b0e640145c89ff9399471c727fc4a8935709da7113"
+      },
+      {
+        "name": "47--Matador_Bullfighter/47_Matador_Bullfighter_Matador_Bullfighter_47_132.jpg",
+        "sha256": "c3f6d90f1fda9c1fd3936433955902dfc41c95e8188de33d2e9e4a4ec7f2fe9d"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Political_Rally_2_856.jpg",
+        "sha256": "88f11837cdcef080efe53084c774af847d3a97c1ba184837e12418590f36d3e4"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Protesters_2_913.jpg",
+        "sha256": "60dfb8491584775d85b3ff7f773d7b00973f40f88cf6031167d4667e9e502c90"
+      },
+      {
+        "name": "16--Award_Ceremony/16_Award_Ceremony_Awards_Ceremony_16_413.jpg",
+        "sha256": "2de73ee06f82085b9302f02097622003bb8a9dbbe17c33dab55bbf1c9cfafebe"
+      },
+      {
+        "name": "44--Aerobics/44_Aerobics_Aerobics_44_38.jpg",
+        "sha256": "eaa8bf2e48971286ba308bbbda0521350b4144d92572a657f165da2e6d484661"
+      },
+      {
+        "name": "37--Soccer/37_Soccer_soccer_ball_37_875.jpg",
+        "sha256": "ec1d902b02895b16ae85cb83e648bd958f5fb5f2d2721f4f0f4ee19918f9a7d9"
+      },
+      {
+        "name": "12--Group/12_Group_Team_Organized_Group_12_Group_Team_Organized_Group_12_864.jpg",
+        "sha256": "3c3407c6fb583fc90183f10196f623d7a11760188ed7d9f2c7cac001986ec99e"
+      },
+      {
+        "name": "12--Group/12_Group_Team_Organized_Group_12_Group_Team_Organized_Group_12_1032.jpg",
+        "sha256": "f31cf1942cef7153a4bf3a364e0d7259105e84468a33397c51b1fb0732edc5b4"
+      },
+      {
+        "name": "28--Sports_Fan/28_Sports_Fan_Sports_Fan_28_442.jpg",
+        "sha256": "3b6b346d3568bfdf041d3485e0a61c27afe04276dee316b591325d76316b4db6"
+      },
+      {
+        "name": "41--Swimming/41_Swimming_Swimmer_41_374.jpg",
+        "sha256": "1eeec55955c885c4a2e203767c05d8e28fc14ec71d3c727fa3961d48ec8724ca"
+      },
+      {
+        "name": "40--Gymnastics/40_Gymnastics_Gymnastics_40_164.jpg",
+        "sha256": "b9f55a6d959229908e6ebba1cd556009598b0ddd201cdde63df64e268adc41a2"
+      },
+      {
+        "name": "13--Interview/13_Interview_Interview_On_Location_13_757.jpg",
+        "sha256": "36b40dcf26bc86872faf5ef07387711f19848344b71d949267e4d529d4f83b5d"
+      },
+      {
+        "name": "26--Soldier_Drilling/26_Soldier_Drilling_Soldiers_Drilling_26_215.jpg",
+        "sha256": "23a0226c90525537480f5ca723d53c86e0825cd73856b1ba6c92865d1176cd45"
+      },
+      {
+        "name": "44--Aerobics/44_Aerobics_Aerobics_44_946.jpg",
+        "sha256": "c24d99b570263175b705ea4b619b91d7ef2218df925f08fa4f20196a4c3d2426"
+      },
+      {
+        "name": "25--Soldier_Patrol/25_Soldier_Patrol_Soldier_Patrol_25_261.jpg",
+        "sha256": "673d5fb1a5d09f999e97a20276506fd8d4c92a8c763ec3beb7a704fd22e228c9"
+      },
+      {
+        "name": "57--Angler/57_Angler_peoplefishing_57_416.jpg",
+        "sha256": "c30c89ea4822f75f2e23b1466436341d08b0081c3f099425a1abb1fe220bee05"
+      },
+      {
+        "name": "13--Interview/13_Interview_Interview_Sequences_13_816.jpg",
+        "sha256": "016360664c8d6f47747a946710d5325744ed7345e144933cb1b10cd5da19c1fa"
+      },
+      {
+        "name": "44--Aerobics/44_Aerobics_Aerobics_44_665.jpg",
+        "sha256": "b85e2762b096613436fe1e02681463951b148a57a254329eac147b12b3fc53be"
+      },
+      {
+        "name": "29--Students_Schoolkids/29_Students_Schoolkids_Students_Schoolkids_29_54.jpg",
+        "sha256": "8952915808348ebe083a200f70a6d1d8cb4ac0f5f92c0b18bc692ca6daab9c75"
+      },
+      {
+        "name": "44--Aerobics/44_Aerobics_Aerobics_44_203.jpg",
+        "sha256": "e324f37cf7a0af4027ffa82a6a21260dc5c0f6ee096e379dff33c4e2e9dd33d1"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Demonstrators_2_513.jpg",
+        "sha256": "12b7121a3af96045314f38837f144efa267f4257e7c5baa0a62320de3515fc10"
+      },
+      {
+        "name": "5--Car_Accident/5_Car_Accident_Accident_5_947.jpg",
+        "sha256": "d7fbf6e0f8fea2cb991c77d116398439db49e7c8c8210379b06a694d23d1ad88"
+      },
+      {
+        "name": "44--Aerobics/44_Aerobics_Aerobics_44_660.jpg",
+        "sha256": "ffc3ad62e77734e1b1f57b07e019e951a717b17dede26803ff376702011a0e44"
+      },
+      {
+        "name": "49--Greeting/49_Greeting_peoplegreeting_49_14.jpg",
+        "sha256": "d5092875d1500e16b522fb5c34dba811c32d2b14f3435a40a5d37b556ede82c1"
+      },
+      {
+        "name": "24--Soldier_Firing/24_Soldier_Firing_Soldier_Firing_24_818.jpg",
+        "sha256": "a5669614d34ac08df511acf273e7ae99bd604d60ba64a0483b33a88b80d70b4a"
+      },
+      {
+        "name": "37--Soccer/37_Soccer_soccer_ball_37_639.jpg",
+        "sha256": "0749b14a3b13352520665930080d9ddd8ae90e0529babae9bd26e809d19cc402"
+      },
+      {
+        "name": "12--Group/12_Group_Team_Organized_Group_12_Group_Team_Organized_Group_12_905.jpg",
+        "sha256": "d4d3a3fa0e585c591baa57aa837b460ade021e1a2ef7c7ecff92bf5062684405"
+      },
+      {
+        "name": "49--Greeting/49_Greeting_peoplegreeting_49_905.jpg",
+        "sha256": "62901d0ca53d19c8bb609320db830592a9f1df751f316aeac1241966ebb154a2"
+      },
+      {
+        "name": "33--Running/33_Running_Running_33_556.jpg",
+        "sha256": "a04297cf46e9a888d4e9dcbc3ba18792a4995629f821379747f2fd0fc198604b"
+      },
+      {
+        "name": "28--Sports_Fan/28_Sports_Fan_Sports_Fan_28_216.jpg",
+        "sha256": "4336d3f85195275e86c7ecad471a8cdfd92feea6934c6a7ddde1231dbf64afbb"
+      },
+      {
+        "name": "47--Matador_Bullfighter/47_Matador_Bullfighter_matadorbullfighting_47_280.jpg",
+        "sha256": "67ccc3219a0a71f9dfca85d289eedf535645a21692a2893a1b6adc1dde4f68c9"
+      },
+      {
+        "name": "20--Family_Group/20_Family_Group_Family_Group_20_235.jpg",
+        "sha256": "cfbadcc05b9d88fb10411cca72e67176e74fae3cde39aab87d4d0bb369a003ce"
+      },
+      {
+        "name": "25--Soldier_Patrol/25_Soldier_Patrol_Soldier_Patrol_25_21.jpg",
+        "sha256": "0f58b4bc2ab7535dfb3609c4994f44de339a71e5202ac6e1c178548bc1963ec9"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Demonstration_Or_Protest_2_339.jpg",
+        "sha256": "67aaee0a4fcd3ec1623c9430b8fa40fac0c502673605e44f7c032cf64d3d460e"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Demonstration_Or_Protest_2_690.jpg",
+        "sha256": "101ba073a16276d46959ae09d34ecdbf19c3cb99d471c97d2222f064d0b4d7e5"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Demonstration_Or_Protest_2_505.jpg",
+        "sha256": "7cef909ed9a33bacd4ed6c5d4721cbf0f7ff80831feb3d86227697f20fc9333d"
+      },
+      {
+        "name": "1--Handshaking/1_Handshaking_Handshaking_1_642.jpg",
+        "sha256": "c7ea93d0e94c5f8f525b3d4845c7baf1f0670c554c3734a755572fa8e84196b9"
+      },
+      {
+        "name": "50--Celebration_Or_Party/50_Celebration_Or_Party_houseparty_50_225.jpg",
+        "sha256": "ede53d5bbd8225995d82829079bdf7d96008843f28a74143f16b8b3021ba19c3"
+      },
+      {
+        "name": "53--Raid/53_Raid_policeraid_53_404.jpg",
+        "sha256": "51f9d099875fb07a8b0c73051c142b48cea1f20f1e2c5f5308216eb6cc1a3bf0"
+      },
+      {
+        "name": "21--Festival/21_Festival_Festival_21_627.jpg",
+        "sha256": "57e75ae142cab80d443b10ff5db6abc1d11942fed88d325bd4c3b0cd19634dbe"
+      },
+      {
+        "name": "39--Ice_Skating/39_Ice_Skating_iceskiing_39_933.jpg",
+        "sha256": "655e051fe167ada2ab01b7a277a7c92b153b6fb622e123796556a847680bf82e"
+      },
+      {
+        "name": "12--Group/12_Group_Group_12_Group_Group_12_802.jpg",
+        "sha256": "fec23b0db35164f01cfd33a61efd71e34d88a22267e41808b793ae8f3a5c76ae"
+      },
+      {
+        "name": "12--Group/12_Group_Team_Organized_Group_12_Group_Team_Organized_Group_12_776.jpg",
+        "sha256": "2428fbafb35f784fd73d135664149b3f5b949d3813a1f40ff6964beb9d53ce82"
+      },
+      {
+        "name": "55--Sports_Coach_Trainer/55_Sports_Coach_Trainer_sportcoaching_55_233.jpg",
+        "sha256": "8a9a5a7be666f9118cec09f1af9496e7a66228f1f309853f99769bc2ef363a41"
+      },
+      {
+        "name": "7--Cheering/7_Cheering_Cheering_7_805.jpg",
+        "sha256": "1050dd2c4b96b4efd8af09ad8ae16393c96409f2741c6bc9f7d43bdb488f935e"
+      },
+      {
+        "name": "14--Traffic/14_Traffic_Traffic_14_687.jpg",
+        "sha256": "273eebba3569f7d3347e5e1b1dc12fd2b0c8474dd0916ee25f0bc96b17e72dd4"
+      },
+      {
+        "name": "17--Ceremony/17_Ceremony_Ceremony_17_28.jpg",
+        "sha256": "ee1a47e5ce4ba2e3e4a53241ca5b2cbc8bc8b61e91843b804eb703eda11ebdd4"
+      },
+      {
+        "name": "10--People_Marching/10_People_Marching_People_Marching_10_People_Marching_People_Marching_10_People_Marching_People_Marching_10_389.jpg",
+        "sha256": "d66668161e916cf197a701336f19f569a715aba7fa04d566ea63fc1b504284c2"
+      },
+      {
+        "name": "12--Group/12_Group_Team_Organized_Group_12_Group_Team_Organized_Group_12_1000.jpg",
+        "sha256": "613968a81a5cc685cdea415b376e6f6d694458b3b68d6e6a3fa015e756c37451"
+      },
+      {
+        "name": "56--Voter/56_Voter_peoplevoting_56_745.jpg",
+        "sha256": "af797def07725c3ada059fcdbb7509a243b08b1364c3b32055b212b3523ed963"
+      },
+      {
+        "name": "44--Aerobics/44_Aerobics_Aerobics_44_214.jpg",
+        "sha256": "6093799574df2a5a5db8be90d2a5888981badb25751b5557499c7316c978ddba"
+      },
+      {
+        "name": "55--Sports_Coach_Trainer/55_Sports_Coach_Trainer_sportcoaching_55_542.jpg",
+        "sha256": "9095dc911228fcdf2b08df85b46a920bc2bac03149fab798fa82aeed2e0ff48e"
+      },
+      {
+        "name": "34--Baseball/34_Baseball_Baseball_34_59.jpg",
+        "sha256": "d53bdf9d3e1b0cddc68f97aa6243346441abebeabf0ebb276fef1fdcf847bafe"
+      },
+      {
+        "name": "57--Angler/57_Angler_peoplefishing_57_305.jpg",
+        "sha256": "8657f7191a63accdb9a482ccb27988e73e3a4447f60170cbedeb3af5db59fdf1"
+      },
+      {
+        "name": "42--Car_Racing/42_Car_Racing_Car_Racing_42_822.jpg",
+        "sha256": "8011ca5b9565108d3d08710e805cda26c93a0f11da0dfed1f21e0a3bc5a17a59"
+      },
+      {
+        "name": "23--Shoppers/23_Shoppers_Shoppers_23_53.jpg",
+        "sha256": "a9212f931da8c7bcc12807b8442d8c8d6a854919cec636ce1bb48b775f662c08"
+      },
+      {
+        "name": "41--Swimming/41_Swimming_Swimming_41_709.jpg",
+        "sha256": "5c0e07d5d8cf2a65f34fe9e19aa8317c2da82e3d85014e32405eb1dddb81c4fd"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Protesters_2_70.jpg",
+        "sha256": "b5efc2759f4fea889f1c7bbfd004f3ad2841cc5bfc3747a4081f1db26f6f8b93"
+      },
+      {
+        "name": "2--Demonstration/2_Demonstration_Political_Rally_2_494.jpg",
+        "sha256": "d3a1c96f13f8fd12b1da58551b0463a27c66a3b7c087158fae905f65828218d0"
+      },
+      {
+        "name": "55--Sports_Coach_Trainer/55_Sports_Coach_Trainer_sportcoaching_55_285.jpg",
+        "sha256": "c3eea46e697c56575648da560e475a9e5b700dc679eb574054f5e90449678998"
+      },
+      {
+        "name": "49--Greeting/49_Greeting_peoplegreeting_49_282.jpg",
+        "sha256": "bd2fd72e7196fc0ea81cf06472a5d7d12bba83ef0e38fa2f97668b70fb2e3142"
+      },
+      {
+        "name": "35--Basketball/35_Basketball_playingbasketball_35_481.jpg",
+        "sha256": "58141892ba70eb0b29e2bb083d72568d0c7aecb74d45090b771bf1861d44a132"
+      }
+    ],
+    "sample_size": 128,
+    "seed": 0
+  },
+  "source": {
+    "description": "Licensed original widerface source images for widerface/train/seed0-128",
+    "redistributable": false
+  }
+}

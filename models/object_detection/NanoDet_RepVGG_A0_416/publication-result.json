@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T15:08:08.570120Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "map50_95",
+    "evaluation_set": "coco/val2017/all",
+    "score": 0.25522,
+    "floating_score": 0.25769,
+    "run_id": "20261205T091500Z-b991c368"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/NanoDet_RepVGG_A0_416",
+    "path": "aries-rb/nanodet_repvgg_a0_416.mxq",
+    "sha256": "632f6d05585e8c48ec49baec6491e17cfcc51caf6005a36491329d34531f1ae3"
+  },
+  "code": {
+    "group_key": "0d9aeaf8694599de1ab21c6c6adb19a7e66e1c5cbff2298c78a1bba00dc25933",
+    "content_sha256": "ae6e6ccc46683aebccf6995d50d59e374e51d8253646b76f9209ea974f329791"
+  },
+  "reproduced_score": 0.25554
+}

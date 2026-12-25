@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T16:41:44.647655Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.80484,
+    "floating_score": 0.814,
+    "run_id": "20261205T111608Z-adc8fd3d"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/ecaresnetlight_miil_in1k",
+    "path": "aries-rb/ecaresnetlight_miil_in1k.mxq",
+    "sha256": "137b98f4e900d1efca3b5b265de4038610a8d89c0e9b9be5352df2245e1bca2c"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "0053a677979b18dbe892e102c503fff42da95f6902667f5cf09ffcf5a2a7a315"
+  }
+}

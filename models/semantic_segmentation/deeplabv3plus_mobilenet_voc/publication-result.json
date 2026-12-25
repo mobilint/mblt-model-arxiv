@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T15:31:15.683412Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "miou",
+    "evaluation_set": "pascal_voc2012/val/all-1449",
+    "score": 0.70616,
+    "floating_score": 0.7108,
+    "run_id": "20261205T101839Z-c6e94d25"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/deeplabv3plus_mobilenet_voc",
+    "path": "aries-rb/deeplabv3plus_mobilenet_voc.mxq",
+    "sha256": "5e7769b5ffdabc5b1dd53eb1e52b395bb44847ddbc275c8a973ad48e6643611c"
+  },
+  "code": {
+    "group_key": "5511215cfa41f5b381f0f46c40e056743edfdc18291f2fc55aa472dc59778910",
+    "content_sha256": "0e2ca4c0ba4e74156190efa0aff029d8994645c49c32f3bf9666ba7ed4bd1921"
+  }
+}

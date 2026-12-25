@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T16:41:42.271042Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.67728,
+    "floating_score": 0.67928,
+    "run_id": "20261205T111608Z-4502821e"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/dla60x_c_in1k",
+    "path": "aries-rb/dla60x_c_in1k.mxq",
+    "sha256": "65f172fa530e8bbda426cf2ead05d4ebde1d9d311c6d2738ea8b66ddc0683e16"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "ac63aa10061f05a499d4e640f10e0d1feaefdc7bd3549db8b51314b3284ac85d"
+  }
+}

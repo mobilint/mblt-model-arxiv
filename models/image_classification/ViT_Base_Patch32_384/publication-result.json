@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T19:04:49.018752Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.8337,
+    "floating_score": 0.8335,
+    "run_id": "20261205T091501Z-5d36e9d7"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/ViT_Base_Patch32_384",
+    "path": "aries-rb/vit_base_patch32_384.mxq",
+    "sha256": "2fbc643aa808a3edcc1102a607fcf4ecf6244b058aeefd69b62333f981217a58"
+  },
+  "code": {
+    "group_key": "7fa789b767e2397f51017772f9dd083aa05a9d58feb579a41f4a9a1f98cd7e26",
+    "content_sha256": "9488e2fa50b845e4d083b50a85f68caaa4b0bdb901d489ebafb55650b51c4fc5"
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "allowed_image_root_relative_paths": [
+    "VOCdevkit/VOC2012/JPEGImages",
+    "VOC2012/JPEGImages",
+    "JPEGImages"
+  ],
+  "kind": "calibration-sample-locations",
+  "locations_by_name": {
+    "2007_000063.jpg": {
+      "image_relative_path": "2007_000063.jpg"
+    },
+    "2007_000822.jpg": {
+      "image_relative_path": "2007_000822.jpg"
+    },
+    "2007_002212.jpg": {
+      "image_relative_path": "2007_002212.jpg"
+    },
+    "2007_002488.jpg": {
+      "image_relative_path": "2007_002488.jpg"
+    },
+    "2007_002639.jpg": {
+      "image_relative_path": "2007_002639.jpg"
+    },
+    "2007_004166.jpg": {
+      "image_relative_path": "2007_004166.jpg"
+    },
+    "2007_004289.jpg": {
+      "image_relative_path": "2007_004289.jpg"
+    },
+    "2007_004768.jpg": {
+      "image_relative_path": "2007_004768.jpg"
+    },
+    "2007_005064.jpg": {
+      "image_relative_path": "2007_005064.jpg"
+    },
+    "2007_005314.jpg": {
+      "image_relative_path": "2007_005314.jpg"
+    },
+    "2007_005647.jpg": {
+      "image_relative_path": "2007_005647.jpg"
+    },
+    "2007_006151.jpg": {
+      "image_relative_path": "2007_006151.jpg"
+    },
+    "2007_006254.jpg": {
+      "image_relative_path": "2007_006254.jpg"
+    },
+    "2007_006281.jpg": {
+      "image_relative_path": "2007_006281.jpg"
+    },
+    "2007_006409.jpg": {
+      "image_relative_path": "2007_006409.jpg"
+    },
+    "2007_006483.jpg": {
+      "image_relative_path": "2007_006483.jpg"
+    },
+    "2007_006660.jpg": {
+      "image_relative_path": "2007_006660.jpg"
+    },
+    "2007_006704.jpg": {
+      "image_relative_path": "2007_006704.jpg"
+    },
+    "2007_007415.jpg": {
+      "image_relative_path": "2007_007415.jpg"
+    },
+    "2007_007772.jpg": {
+      "image_relative_path": "2007_007772.jpg"
+    },
+    "2007_008307.jpg": {
+      "image_relative_path": "2007_008307.jpg"
+    },
+    "2007_008821.jpg": {
+      "image_relative_path": "2007_008821.jpg"
+    },
+    "2007_009464.jpg": {
+      "image_relative_path": "2007_009464.jpg"
+    },
+    "2007_009527.jpg": {
+      "image_relative_path": "2007_009527.jpg"
+    },
+    "2007_009594.jpg": {
+      "image_relative_path": "2007_009594.jpg"
+    },
+    "2007_009724.jpg": {
+      "image_relative_path": "2007_009724.jpg"
+    },
+    "2007_009889.jpg": {
+      "image_relative_path": "2007_009889.jpg"
+    },
+    "2008_001030.jpg": {
+      "image_relative_path": "2008_001030.jpg"
+    },
+    "2008_001137.jpg": {
+      "image_relative_path": "2008_001137.jpg"
+    },
+    "2008_001208.jpg": {
+      "image_relative_path": "2008_001208.jpg"
+    },
+    "2008_001263.jpg": {
+      "image_relative_path": "2008_001263.jpg"
+    },
+    "2008_001761.jpg": {
+      "image_relative_path": "2008_001761.jpg"
+    },
+    "2008_001829.jpg": {
+      "image_relative_path": "2008_001829.jpg"
+    },
+    "2008_002221.jpg": {
+      "image_relative_path": "2008_002221.jpg"
+    },
+    "2008_002411.jpg": {
+      "image_relative_path": "2008_002411.jpg"
+    },
+    "2008_002697.jpg": {
+      "image_relative_path": "2008_002697.jpg"
+    },
+    "2008_003329.jpg": {
+      "image_relative_path": "2008_003329.jpg"
+    },
+    "2008_003480.jpg": {
+      "image_relative_path": "2008_003480.jpg"
+    },
+    "2008_003701.jpg": {
+      "image_relative_path": "2008_003701.jpg"
+    },
+    "2008_003774.jpg": {
+      "image_relative_path": "2008_003774.jpg"
+    },
+    "2008_004259.jpg": {
+      "image_relative_path": "2008_004259.jpg"
+    },
+    "2008_004841.jpg": {
+      "image_relative_path": "2008_004841.jpg"
+    },
+    "2008_004892.jpg": {
+      "image_relative_path": "2008_004892.jpg"
+    },
+    "2008_004911.jpg": {
+      "image_relative_path": "2008_004911.jpg"
+    },
+    "2008_005770.jpg": {
+      "image_relative_path": "2008_005770.jpg"
+    },
+    "2008_005839.jpg": {
+      "image_relative_path": "2008_005839.jpg"
+    },
+    "2008_006213.jpg": {
+      "image_relative_path": "2008_006213.jpg"
+    },
+    "2008_006490.jpg": {
+      "image_relative_path": "2008_006490.jpg"
+    },
+    "2008_006751.jpg": {
+      "image_relative_path": "2008_006751.jpg"
+    },
+    "2008_006873.jpg": {
+      "image_relative_path": "2008_006873.jpg"
+    },
+    "2008_007691.jpg": {
+      "image_relative_path": "2008_007691.jpg"
+    },
+    "2008_008106.jpg": {
+      "image_relative_path": "2008_008106.jpg"
+    },
+    "2008_008770.jpg": {
+      "image_relative_path": "2008_008770.jpg"
+    },
+    "2009_000177.jpg": {
+      "image_relative_path": "2009_000177.jpg"
+    },
+    "2009_000285.jpg": {
+      "image_relative_path": "2009_000285.jpg"
+    },
+    "2009_000409.jpg": {
+      "image_relative_path": "2009_000409.jpg"
+    },
+    "2009_000553.jpg": {
+      "image_relative_path": "2009_000553.jpg"
+    },
+    "2009_000603.jpg": {
+      "image_relative_path": "2009_000603.jpg"
+    },
+    "2009_000746.jpg": {
+      "image_relative_path": "2009_000746.jpg"
+    },
+    "2009_000895.jpg": {
+      "image_relative_path": "2009_000895.jpg"
+    },
+    "2009_000906.jpg": {
+      "image_relative_path": "2009_000906.jpg"
+    },
+    "2009_001481.jpg": {
+      "image_relative_path": "2009_001481.jpg"
+    },
+    "2009_001636.jpg": {
+      "image_relative_path": "2009_001636.jpg"
+    },
+    "2009_001651.jpg": {
+      "image_relative_path": "2009_001651.jpg"
+    },
+    "2009_002567.jpg": {
+      "image_relative_path": "2009_002567.jpg"
+    },
+    "2009_002789.jpg": {
+      "image_relative_path": "2009_002789.jpg"
+    },
+    "2009_002988.jpg": {
+      "image_relative_path": "2009_002988.jpg"
+    },
+    "2009_003090.jpg": {
+      "image_relative_path": "2009_003090.jpg"
+    },
+    "2009_003734.jpg": {
+      "image_relative_path": "2009_003734.jpg"
+    },
+    "2009_003768.jpg": {
+      "image_relative_path": "2009_003768.jpg"
+    },
+    "2009_004301.jpg": {
+      "image_relative_path": "2009_004301.jpg"
+    },
+    "2009_004519.jpg": {
+      "image_relative_path": "2009_004519.jpg"
+    },
+    "2009_004643.jpg": {
+      "image_relative_path": "2009_004643.jpg"
+    },
+    "2009_004805.jpg": {
+      "image_relative_path": "2009_004805.jpg"
+    },
+    "2009_004901.jpg": {
+      "image_relative_path": "2009_004901.jpg"
+    },
+    "2010_000285.jpg": {
+      "image_relative_path": "2010_000285.jpg"
+    },
+    "2010_000498.jpg": {
+      "image_relative_path": "2010_000498.jpg"
+    },
+    "2010_000503.jpg": {
+      "image_relative_path": "2010_000503.jpg"
+    },
+    "2010_000986.jpg": {
+      "image_relative_path": "2010_000986.jpg"
+    },
+    "2010_001043.jpg": {
+      "image_relative_path": "2010_001043.jpg"
+    },
+    "2010_001183.jpg": {
+      "image_relative_path": "2010_001183.jpg"
+    },
+    "2010_001273.jpg": {
+      "image_relative_path": "2010_001273.jpg"
+    },
+    "2010_001282.jpg": {
+      "image_relative_path": "2010_001282.jpg"
+    },
+    "2010_001732.jpg": {
+      "image_relative_path": "2010_001732.jpg"
+    },
+    "2010_001860.jpg": {
+      "image_relative_path": "2010_001860.jpg"
+    },
+    "2010_002020.jpg": {
+      "image_relative_path": "2010_002020.jpg"
+    },
+    "2010_002382.jpg": {
+      "image_relative_path": "2010_002382.jpg"
+    },
+    "2010_002387.jpg": {
+      "image_relative_path": "2010_002387.jpg"
+    },
+    "2010_002499.jpg": {
+      "image_relative_path": "2010_002499.jpg"
+    },
+    "2010_002811.jpg": {
+      "image_relative_path": "2010_002811.jpg"
+    },
+    "2010_003093.jpg": {
+      "image_relative_path": "2010_003093.jpg"
+    },
+    "2010_003097.jpg": {
+      "image_relative_path": "2010_003097.jpg"
+    },
+    "2010_003170.jpg": {
+      "image_relative_path": "2010_003170.jpg"
+    },
+    "2010_003342.jpg": {
+      "image_relative_path": "2010_003342.jpg"
+    },
+    "2010_003345.jpg": {
+      "image_relative_path": "2010_003345.jpg"
+    },
+    "2010_003383.jpg": {
+      "image_relative_path": "2010_003383.jpg"
+    },
+    "2010_003634.jpg": {
+      "image_relative_path": "2010_003634.jpg"
+    },
+    "2010_003670.jpg": {
+      "image_relative_path": "2010_003670.jpg"
+    },
+    "2010_003958.jpg": {
+      "image_relative_path": "2010_003958.jpg"
+    },
+    "2010_004210.jpg": {
+      "image_relative_path": "2010_004210.jpg"
+    },
+    "2010_004499.jpg": {
+      "image_relative_path": "2010_004499.jpg"
+    },
+    "2010_004683.jpg": {
+      "image_relative_path": "2010_004683.jpg"
+    },
+    "2010_004805.jpg": {
+      "image_relative_path": "2010_004805.jpg"
+    },
+    "2010_005016.jpg": {
+      "image_relative_path": "2010_005016.jpg"
+    },
+    "2010_005098.jpg": {
+      "image_relative_path": "2010_005098.jpg"
+    },
+    "2010_005419.jpg": {
+      "image_relative_path": "2010_005419.jpg"
+    },
+    "2010_005519.jpg": {
+      "image_relative_path": "2010_005519.jpg"
+    },
+    "2010_005627.jpg": {
+      "image_relative_path": "2010_005627.jpg"
+    },
+    "2010_005791.jpg": {
+      "image_relative_path": "2010_005791.jpg"
+    },
+    "2010_005800.jpg": {
+      "image_relative_path": "2010_005800.jpg"
+    },
+    "2010_005805.jpg": {
+      "image_relative_path": "2010_005805.jpg"
+    },
+    "2010_005951.jpg": {
+      "image_relative_path": "2010_005951.jpg"
+    },
+    "2011_000122.jpg": {
+      "image_relative_path": "2011_000122.jpg"
+    },
+    "2011_000542.jpg": {
+      "image_relative_path": "2011_000542.jpg"
+    },
+    "2011_000551.jpg": {
+      "image_relative_path": "2011_000551.jpg"
+    },
+    "2011_001015.jpg": {
+      "image_relative_path": "2011_001015.jpg"
+    },
+    "2011_001211.jpg": {
+      "image_relative_path": "2011_001211.jpg"
+    },
+    "2011_001621.jpg": {
+      "image_relative_path": "2011_001621.jpg"
+    },
+    "2011_001928.jpg": {
+      "image_relative_path": "2011_001928.jpg"
+    },
+    "2011_001959.jpg": {
+      "image_relative_path": "2011_001959.jpg"
+    },
+    "2011_002111.jpg": {
+      "image_relative_path": "2011_002111.jpg"
+    },
+    "2011_002114.jpg": {
+      "image_relative_path": "2011_002114.jpg"
+    },
+    "2011_002590.jpg": {
+      "image_relative_path": "2011_002590.jpg"
+    },
+    "2011_002656.jpg": {
+      "image_relative_path": "2011_002656.jpg"
+    },
+    "2011_002834.jpg": {
+      "image_relative_path": "2011_002834.jpg"
+    },
+    "2011_002873.jpg": {
+      "image_relative_path": "2011_002873.jpg"
+    },
+    "2011_002935.jpg": {
+      "image_relative_path": "2011_002935.jpg"
+    },
+    "2011_003066.jpg": {
+      "image_relative_path": "2011_003066.jpg"
+    }
+  },
+  "schema_version": 1,
+  "set_id": "pascal_voc2012/train/seed0-128",
+  "set_samples_sha256": "bfc942d47855bbe4aa715998863287afb4a2afb00a1722b56bc21b3620930e44",
+  "source_format": "image-files",
+  "source_revision": "sha256:b26e119263f477f302c207c1ef1a6136238b43b8bccb2b6c35c9526bd89e2f0a"
+}

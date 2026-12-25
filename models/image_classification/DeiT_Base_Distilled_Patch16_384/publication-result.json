@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-16T15:29:33.468889Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.85054,
+    "floating_score": 0.85422,
+    "run_id": "20261205T091501Z-ef2aa658"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/DeiT_Base_Distilled_Patch16_384",
+    "path": "aries-rb/deit_base_distilled_patch16_384.mxq",
+    "sha256": "9f8bfff74977316098b01fc5b5d75f367a790245770296ec78de95353c6fef14"
+  },
+  "code": {
+    "group_key": "7fa789b767e2397f51017772f9dd083aa05a9d58feb579a41f4a9a1f98cd7e26",
+    "content_sha256": "92b4298c370cfedc6e2887c1017c7be5f3d4ff476c939b2587269dddb6b597e7"
+  }
+}

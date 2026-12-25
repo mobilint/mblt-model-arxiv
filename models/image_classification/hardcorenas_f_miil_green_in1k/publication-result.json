@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T16:55:25.888517Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.77378,
+    "floating_score": 0.78102,
+    "run_id": "20261205T111608Z-b5a76d7f"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/hardcorenas_f_miil_green_in1k",
+    "path": "aries-rb/hardcorenas_f_miil_green_in1k.mxq",
+    "sha256": "9775c685bc438d17865333ae4043666a6994c1b9b4e6bd1cff96b5d138105936"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "034dbd113408d7a161d46055bdeee4afd8c5eb59e1952526a27abc7abdcedd1c"
+  }
+}

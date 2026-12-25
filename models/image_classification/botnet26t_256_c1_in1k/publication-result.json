@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-24T20:57:54.176551Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.79204,
+    "floating_score": 0.79258,
+    "run_id": "20261205T111608Z-eac3db18"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/botnet26t_256_c1_in1k",
+    "path": "aries-rb/botnet26t_256_c1_in1k.mxq",
+    "sha256": "c87e4c7680e3e7a3d7b9c69b9e1a51e9a337502c8ff7ae3050029808cd28ce7a"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "31d1614992f471c3e82f991c438a807f62200a627d6871105be9fe1c48b6bb0f"
+  }
+}

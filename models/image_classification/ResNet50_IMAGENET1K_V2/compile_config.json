@@ -1,0 +1,467 @@
+{
+  "modelPaths": [],
+  "calibDataPaths": [],
+  "savePaths": [
+    "./tmp.mxq"
+  ],
+  "useRandomCalib": false,
+  "inferenceScheme": "all",
+  "cpuOffload": false,
+  "optimizeOption": 1,
+  "bufferMode": 1,
+  "device": "gpu",
+  "dtype": "float",
+  "imageChannels": 3,
+  "configVersion": "1.0.0",
+  "splitBlocks": [],
+  "splitParts": 0,
+  "uint8Input": {
+    "apply": false,
+    "inputs": [],
+    "divisionFactor": 255.0
+  },
+  "preprocessing": {
+    "apply": true,
+    "autoConvertFormat": true,
+    "pipeline": [
+      {
+        "height": 232,
+        "mode": "bilinear",
+        "op": "resize",
+        "width": 232
+      },
+      {
+        "height": 224,
+        "op": "centerCrop",
+        "width": 224
+      },
+      {
+        "fuseIntoFirstLayer": false,
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "op": "normalize",
+        "scaleToUint8": true,
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      }
+    ],
+    "inputConfigs": {}
+  },
+  "resourceManagement": {
+    "weightDtype": "float32",
+    "gpuMemoryBudgetMB": -1,
+    "weightMemory": {
+      "methodList": [
+        "DeleteFloat",
+        "SaveFloat",
+        "MoveFloat",
+        "KeepFloat",
+        "KeepAll"
+      ],
+      "method": 0
+    }
+  },
+  "llm": {
+    "apply": false,
+    "npuParallelDegree": 1,
+    "attributes": {
+      "maxDataLength": 4096,
+      "maxSequenceLength": 4096,
+      "maxCacheLength": 4096,
+      "maxCoreDataLength": 128,
+      "calibration": {
+        "randomSeqLength": 80,
+        "useFullSeqLength": false
+      },
+      "runtime": {
+        "useGlobalCore": false,
+        "batchSize": 1,
+        "dynamicRope": false,
+        "dynamicMask": false
+      },
+      "debug": {
+        "apply": false,
+        "batchDebugBundleSize": 0
+      },
+      "prefillDecodeSplit": {
+        "modeList": [
+          "Off",
+          "On",
+          "Auto"
+        ],
+        "mode": 2,
+        "prefillStepTokens": 0,
+        "fixedPrefillStep": true,
+        "cacheSplitTokens": 0,
+        "prefillCacheLengths": [],
+        "decodeCacheLengths": [],
+        "modelPhases": []
+      },
+      "phaseParams": {
+        "shareWeights": true
+      }
+    }
+  },
+  "moe": {
+    "selectionModeList": [
+      "TopK",
+      "All",
+      "Threshold"
+    ],
+    "selectionMode": 0,
+    "scoreThreshold": 0.0
+  },
+  "runtimeOptions": {
+    "version": "0.0.0",
+    "deterministicAlgorithms": true,
+    "ioLayout": {
+      "mode": "auto",
+      "inputs": {},
+      "outputs": {}
+    }
+  },
+  "saveSample": {
+    "apply": false,
+    "mode": "infer",
+    "batchSize": 1,
+    "batchSeqLens": [],
+    "saveFolder": "sampleInout",
+    "dtype": "float"
+  },
+  "extraOutput": {
+    "apply": false,
+    "layers": []
+  },
+  "groupWise": {
+    "apply": false,
+    "groupSize": 0,
+    "gpuBudgetGb": 0,
+    "cacheDir": "",
+    "checkpoint": false
+  },
+  "quantization": {
+    "calibration": {
+      "methodList": [
+        "WChALayer",
+        "WChAMulti",
+        "WChALayerZeropoint",
+        "WChAMultiZeropoint"
+      ],
+      "method": 1,
+      "outputList": [
+        "Layer",
+        "Ch",
+        "Sigmoid"
+      ],
+      "output": 0,
+      "modeList": [
+        "Max",
+        "MaxPercentile",
+        "Histogram",
+        "GeometricSketch"
+      ],
+      "mode": 1,
+      "actScaleMin": 0.0005,
+      "act16ScaleMin": 1.953125e-06,
+      "weightScaleMin": 1e-06,
+      "minClipRatio": -1,
+      "maxCalibDataSize": -1,
+      "maxSampleSizeForQuantScheme": 16,
+      "maxPercentile": {
+        "percentile": 0.99991969880233,
+        "topKRatio": 0.0017732085721551,
+        "maxEach": 128,
+        "maxTotal": 65536,
+        "perChDivisor": 16
+      },
+      "histogram": {
+        "searchTypeList": [
+          "Percentile",
+          "MSE",
+          "KL"
+        ],
+        "searchType": 0,
+        "percentile": 0.9999,
+        "useGPU": true,
+        "numBins": 256,
+        "numSamples": 128,
+        "bufferSize": -1,
+        "minBinWidth": 1e-06,
+        "searchPercentileMin": 0.9999,
+        "searchPercentileMax": 1.0,
+        "numSearch": 128
+      },
+      "geometricSketch": {
+        "clipRatio8": 5e-06,
+        "clipRatio16": 1e-06,
+        "relativeError": 0.05,
+        "expMin": -14,
+        "expMax": 24,
+        "binBudget": 256
+      },
+      "layerOverrides": {
+        "actScaleMin": {},
+        "percentile": {},
+        "method": {}
+      },
+      "statistics": {
+        "apply": false,
+        "savePath": "",
+        "loadPath": "",
+        "percentiles": [
+          0.9999,
+          0.999,
+          0.99,
+          0.9
+        ],
+        "percentileIndex": 0
+      },
+      "groupLut": {
+        "irlsIter": 3,
+        "droEps": 0,
+        "coverFloor": 0.85
+      }
+    },
+    "bit": {
+      "transformer": {
+        "activation": {
+          "query": 8,
+          "key": 8,
+          "value": 8,
+          "output": 16,
+          "head": 8,
+          "router": 8,
+          "ffn": {
+            "up": 16,
+            "gate": 16,
+            "down": 16
+          }
+        },
+        "weight": {
+          "query": 8,
+          "key": 8,
+          "value": 8,
+          "output": 8,
+          "head": 8,
+          "router": 8,
+          "ffn": {
+            "up": 8,
+            "gate": 8,
+            "down": 8
+          }
+        },
+        "mixedPrecision": {
+          "weight": {
+            "apply": false,
+            "typeWise": true,
+            "prune": 0,
+            "bit_2": 0,
+            "bit_4": 0,
+            "bit_8": 1,
+            "importanceThreshold_low": -1,
+            "importanceThreshold_high": -1
+          },
+          "activation": {
+            "apply": false,
+            "ratio16Bit": 0.45,
+            "importanceThreshold": -1,
+            "searchRange": -1
+          }
+        }
+      },
+      "saveInfo": {
+        "savePath": "",
+        "loadPath": ""
+      },
+      "layerOverrides": {
+        "activation16Bits": [],
+        "weight16Bits": [],
+        "weight8Bits": []
+      }
+    }
+  },
+  "advancedQuantization": {
+    "hessianQuant": {
+      "apply": true,
+      "hessianDtype": "fp32",
+      "solver": "asymmetric_refit_adjusted_r2",
+      "rescomp": false,
+      "attributes": {
+        "actOrder": true,
+        "blockSize": 256,
+        "percDamp": 0.01,
+        "applyLayers": [],
+        "excludeLayers": [],
+        "alpha": 0.25
+      }
+    },
+    "biasCorrection": {
+      "apply": true,
+      "attributes": {
+        "solver": "mean_adjusted_r2",
+        "applyLayers": [],
+        "excludeLayers": []
+      }
+    },
+    "topKMsb": {
+      "apply": false
+    },
+    "mod": {
+      "apply": false,
+      "attributes": {
+        "epochs": 4,
+        "warmupEpochs": 1,
+        "lrMinRatio": 0.0001,
+        "saveDir": "",
+        "seed": 0,
+        "applyLayers": [],
+        "excludeLayers": [],
+        "modAfterLayerName": "",
+        "anchors": [],
+        "useXYXY": false,
+        "learningRates": {
+          "actScale": 0.0,
+          "zeropoint": 0.0,
+          "weightScale": 0.0,
+          "weight": 4e-06,
+          "bias": 4e-06
+        },
+        "training": {
+          "batchSize": 1,
+          "qDrop": 0.0,
+          "weightScaleInit": "MinMax",
+          "downresolMode": "STE",
+          "schedulerType": "Cosine"
+        },
+        "loss": {
+          "type": "MSE",
+          "useOutputs": false,
+          "KLTemperature": 1.0,
+          "reconProb": 1.0,
+          "reconCoeff": 1.0,
+          "lambda_0": 1.0,
+          "lambda_1": 1.0,
+          "lambda_2": 1.0,
+          "customLossJITPath": ""
+        },
+        "postProcessing": {
+          "post": "",
+          "boxConfThres": 0,
+          "boxIoUThres": 0
+        }
+      }
+    },
+    "EquivalentTransformation": {
+      "seed": 0,
+      "applyHadamardRotationMatrix": true,
+      "NormConv": {
+        "apply": false,
+        "learn": false,
+        "smoothingFactor": 0.5,
+        "minGamma": 0.0001,
+        "maxGamma": 10000.0
+      },
+      "QK": {
+        "apply": false,
+        "smoothingFactor": 0.5,
+        "minGamma": 0.0001,
+        "maxGamma": 10000.0
+      },
+      "UD": {
+        "apply": false,
+        "learn": false,
+        "smoothingFactor": 0.5,
+        "minGamma": 0.0001,
+        "maxGamma": 10000.0
+      },
+      "VO": {
+        "apply": false,
+        "smoothingFactor": 0.5,
+        "minGamma": 0.0001,
+        "maxGamma": 10000.0
+      },
+      "FeedForwardMultiLUT": {
+        "apply": false,
+        "breakpoints": [
+          -8.0,
+          -4.0,
+          0
+        ]
+      },
+      "SpinR1": {
+        "supportLayerNorm": false,
+        "apply": false,
+        "matrixPath": "",
+        "insertOutputConv": false
+      },
+      "HeadOutChRotation": {
+        "apply": false,
+        "matrixPath": ""
+      },
+      "InRotation": {
+        "apply": false,
+        "matrixPath": "",
+        "inputNames": []
+      },
+      "StateHeadGain": {
+        "apply": false,
+        "maxGain": 64.0,
+        "maxQueryGain": 16.0,
+        "minReadoutHeadSpread": 200.0
+      },
+      "SpinR2": {
+        "apply": false,
+        "learn": false,
+        "matrixPath": ""
+      },
+      "QKRotation": {
+        "apply": false,
+        "matrixPath": ""
+      },
+      "FlattenQuant": {
+        "apply": false,
+        "learn": false,
+        "applyThreshold": 0.33,
+        "maxOverhead": 0.02
+      },
+      "OptimizeFFN": {
+        "apply": false,
+        "chPerFFN": -1
+      }
+    },
+    "searchWeightScale": {
+      "apply": false,
+      "transformer": {
+        "query": true,
+        "key": true,
+        "value": true,
+        "out": true,
+        "ffn": true
+      }
+    },
+    "actScaleBalance": {
+      "apply": false
+    },
+    "loadScale": {
+      "apply": false,
+      "entries": []
+    },
+    "weightGrid": {
+      "scheme": "uniform",
+      "dstBits": 4,
+      "resolution": 0,
+      "layerTypes": [
+        "conv",
+        "specialconv",
+        "transconv"
+      ],
+      "hinvExponent": 4.0
+    }
+  }
+}

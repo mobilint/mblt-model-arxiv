@@ -1,0 +1,9 @@
+# Public dependencies. qbcompiler and qbruntime are supplied with the Mobilint SDK.
+--extra-index-url https://download.pytorch.org/whl/cu128
+numpy
+onnx
+onnxruntime
+opencv-python-headless
+pydantic>=2
+torch==2.7.1+cu128
+uv==0.13.9

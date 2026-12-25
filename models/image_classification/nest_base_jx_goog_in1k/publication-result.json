@@ -1,0 +1,21 @@
+{
+  "schema_version": 3,
+  "published_at": "2026-12-15T17:26:54.301087Z",
+  "sdk_version": "1.5.1",
+  "accuracy": {
+    "metric": "top1_accuracy",
+    "evaluation_set": "imagenet/val/all-50000",
+    "score": 0.83594,
+    "floating_score": 0.83532,
+    "run_id": "20261205T111608Z-f3137a0c"
+  },
+  "mxq": {
+    "hf_repo": "mobilint/nest_base_jx_goog_in1k",
+    "path": "aries-rb/nest_base_jx_goog_in1k.mxq",
+    "sha256": "4e78a87e658d0207095a5089791ff76fadaed2d8bf5f049308628b83517a0432"
+  },
+  "code": {
+    "group_key": "8f18d0e92a580cdf56691ca3b37a2d41071a431a6ba5b4b8a94a82163b63da65",
+    "content_sha256": "1ba704da961b31ff794a7f79c5a3688dd3b5a6950de35a462bced19513db03e7"
+  }
+}
